@@ -2281,12 +2281,6 @@
       "source": "Social_Media/Instagram/Exhaust_Wave_Story_Rev02_20261126/exports/PULSE-R02-05.png",
       "bytes": 97897,
       "sha256": "4d1803ce1ffafaffef8cc300f86d1222248cf91a5e4eccaa656de5736450e871"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/juventude-livery-rev01/JUVENTUDE-01.png",
-      "source": "Social_Media/Instagram/Juventude_Livery_Concept_Rev01_20261129/exports/JUVENTUDE-01.png",
-      "bytes": 1658760,
-      "sha256": "5b4090778c067a3ffbb0bcc2249075acb9be68c6927e554b32621fa90444e169"
     }
   ],
   "sources": [
@@ -2594,14 +2588,9 @@
       "batch": "exhaust-wave-story-rev01",
       "source": "Social_Media/Instagram/Exhaust_Wave_Story_Rev02_20261126/copy/CAMPAIGNS.json",
       "sha256": "439f48baffa99d154b7bf93378e9821fd4edfaf7cc505acc6f51f8befb4ecb65"
-    },
-    {
-      "batch": "juventude-livery-rev01",
-      "source": "Social_Media/Instagram/Juventude_Livery_Concept_Rev01_20261129/copy/CAMPAIGNS.json",
-      "sha256": "d0191d58fb10d65762f37157116e47b11979c365a335cf0ed0cdfd355e971dc0"
     }
   ],
-  "projectionSha256": "654952e01bf53782562ceca5fb73049f6405376b9ab0c60cb6b6666c5faba847",
+  "projectionSha256": "9b4dde37ed2f024d93b8ae549a9e22bdcfa92511886f5d31fb0ad380316cb489",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3000,5 +2989,5 @@
       "sha256": "ac7f4534100d00b8d5b96f998bdf125219a6286e2e277965225911833336a53b"
     }
   ],
-  "updatedDate": "2026-11-29"
+  "updatedDate": "2026-11-26"
 }
