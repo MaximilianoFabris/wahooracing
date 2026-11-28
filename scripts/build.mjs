@@ -103,6 +103,8 @@ const {rm}=await import('node:fs/promises');
 try{for(const file of JSON.parse(await readFile(path.join(out,'build-manifest.json'),'utf8'))){const dest=path.resolve(out,file);if(!dest.startsWith(out+path.sep))throw Error('Unsafe build manifest');await rm(dest,{force:true});}}catch(e){if(e.code!=='ENOENT')throw e;}
 const g033PrivateAsset=source=>source.includes(path.join('engineering','g033-commercial-simulation'))||source.includes(path.join('social-cards','images','g033-commercial-simulation-rev01'));
 await cp(path.join(root,'public'),out,{recursive:true,filter:source=>g033Enabled||!g033PrivateAsset(source)});
+// Owner withdrawal: also remove the former image from persistent build outputs.
+await rm(path.join(out,'preview/social-cards/images/juventude-livery-rev01/JUVENTUDE-01.png'),{force:true});
 if(g033Review){
  await cp(path.join(root,'drafts/g033/engineering'),path.join(out,'assets/engineering/g033-commercial-simulation'),{recursive:true});
  await cp(path.join(root,'drafts/g033/images'),path.join(out,'preview/social-cards/images/g033-commercial-simulation-rev01'),{recursive:true});
