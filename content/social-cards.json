@@ -4405,6 +4405,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "juventude-livery-rev01",
+      "title": "Wahoo in alviverde.",
+      "revision": "Rev01",
+      "posts": [
+        {
+          "id": "JUVENTUDE-LIVERY",
+          "title": "Wahoo in alviverde.",
+          "format": "Single card",
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW",
+          "caption": "Wahoo, in alviverde.\n\nA green-and-white fan livery inspired by Esporte Clube Juventude: angular racing panels, exposed carbon and the Periquito mascot integrated into the hull graphics.\n\nDeck, underside and profile explore one visual direction for Hull 01. An AI-assisted cosmetic design study using our existing three-view card as the reference; it is not a CAD change or an official collaboration.\n\nWhich detail would you carry into the next version?",
+          "hashtags": [
+            "#WahooRacing",
+            "#Juventude",
+            "#Alviverde",
+            "#JetboardDesign",
+            "#LiveryDesign"
+          ],
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/juventude-livery-rev01/JUVENTUDE-01.png",
+              "alt": "Three bow-up studio views of a Wahoo Hull 01 jetboard on a light background. The deck carries angular emerald-and-white graphics over black carbon, a Juventude crest and a small Periquito head. The underside features a large smiling green Periquito decal with green-white jersey and sharp diagonal panels. The rail has matching green-white shapes and Wahoo lettering. Grey grip pads, black straps and fins remain visible. Every side. Fan livery concept / design study."
+            }
+          ]
+        }
+      ]
     }
   ]
 }
