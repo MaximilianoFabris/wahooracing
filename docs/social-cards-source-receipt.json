@@ -2391,46 +2391,46 @@
       "sha256": "5e81ff97a5d4140f6f89529007a452a64c83630782b61d01567ffcf83664ec86"
     },
     {
-      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-MAIN.png",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-MAIN.png",
-      "bytes": 145415,
-      "sha256": "6caac262bfde10de6ebef79e19904948adb472c708fdad8c306126c2dbc344cd"
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-MAIN.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-MAIN.png",
+      "bytes": 145495,
+      "sha256": "49d3098e686f837a0926df5b64948a6beade44539903f2e329194fd9814798be"
     },
     {
-      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-01.png",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-01.png",
-      "bytes": 129778,
-      "sha256": "48ddac869ccd540baf4a7f115d3d94d1de458667044e9790f28a241b3c16c6bb"
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-01.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-01.png",
+      "bytes": 131586,
+      "sha256": "a5bb08a4ad9a6f5d8efd5c03b4c0b5420f22e4254939fffbc829d381785c7a92"
     },
     {
-      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-02.png",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-02.png",
-      "bytes": 109190,
-      "sha256": "9d559a6325cbe4d34850e7f20542dd85a70b6d2c96800f2d28c4725eb09621e3"
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-02.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-02.png",
+      "bytes": 110977,
+      "sha256": "915224de78e90a9c9b27f49a1bffb0abf9abdc9034ce7c352f61806f1650fd3f"
     },
     {
-      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-03.png",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-03.png",
-      "bytes": 107390,
-      "sha256": "8d7390aef631c6212ba3f796ad311502f86dd41e6b1309047994f482abf9b600"
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-03.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-03.png",
+      "bytes": 109783,
+      "sha256": "db2d946397bc5bad347fd36be93981aa58b8cf75b2decab39346da0cf3ff5f5c"
     },
     {
-      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-04.png",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-04.png",
-      "bytes": 125227,
-      "sha256": "62354093cfdf5f050e591306e54f405ebc3e1deb642b4e21013771fe93ea720a"
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-04.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-04.png",
+      "bytes": 126858,
+      "sha256": "ba50087d6126eb6e48b44727472d2d3302306bf8521875a961cfde3816043e4b"
     },
     {
-      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-05.png",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-05.png",
-      "bytes": 94875,
-      "sha256": "d1f9e65f0dfdc145f8217bbd9de47eb4c80276c5d54eb5b6d86bcb29b329973b"
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-05.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-05.png",
+      "bytes": 96418,
+      "sha256": "9d993f29a28c8ffed7186944b11b9e0458eac38ba30fca6643f994691ec47f17"
     },
     {
-      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-06.png",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-06.png",
-      "bytes": 84969,
-      "sha256": "35e4c3b3ebe824794467f5ab4e83070058c562086af9fa23707d961256e64213"
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-06.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-06.png",
+      "bytes": 86399,
+      "sha256": "ee85fe0e8aaf4711e60fd04a25c9dddad0caca4626404ddf19528265d47c5790"
     }
   ],
   "sources": [
@@ -2756,11 +2756,11 @@
     },
     {
       "batch": "r20-architecture-rev01",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/release/CAMPAIGNS_PUBLIC.json",
-      "sha256": "403c85cc0a206a7019cc0a8e65b7361a797b7885aa718c5632d4d38b6af82c4c"
+      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/release/CAMPAIGNS_PUBLIC.json",
+      "sha256": "a0a0c0d1fffdac1f017375f66c4bc5a663c644d9f7e10c8b7cde272d728607e0"
     }
   ],
-  "projectionSha256": "fbc2864b9a9654d639e4db21eb4997098e6dee3162208a697d26121d5df0c3c2",
+  "projectionSha256": "631bc5a244bdaf49e5f6680415639a5614fc51d63f89a206bfc27a3f216b65ce",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3157,6 +3157,48 @@
       "source": "Social_Media/Instagram/Exhaust_Wave_Story_Rev01_20261126/exports/PULSE-03.png",
       "bytes": 98024,
       "sha256": "ac7f4534100d00b8d5b96f998bdf125219a6286e2e277965225911833336a53b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-MAIN.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-MAIN.png",
+      "bytes": 145415,
+      "sha256": "6caac262bfde10de6ebef79e19904948adb472c708fdad8c306126c2dbc344cd"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-01.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-01.png",
+      "bytes": 129778,
+      "sha256": "48ddac869ccd540baf4a7f115d3d94d1de458667044e9790f28a241b3c16c6bb"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-02.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-02.png",
+      "bytes": 109190,
+      "sha256": "9d559a6325cbe4d34850e7f20542dd85a70b6d2c96800f2d28c4725eb09621e3"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-03.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-03.png",
+      "bytes": 107390,
+      "sha256": "8d7390aef631c6212ba3f796ad311502f86dd41e6b1309047994f482abf9b600"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-04.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-04.png",
+      "bytes": 125227,
+      "sha256": "62354093cfdf5f050e591306e54f405ebc3e1deb642b4e21013771fe93ea720a"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-05.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-05.png",
+      "bytes": 94875,
+      "sha256": "d1f9e65f0dfdc145f8217bbd9de47eb4c80276c5d54eb5b6d86bcb29b329973b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-06.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-06.png",
+      "bytes": 84969,
+      "sha256": "35e4c3b3ebe824794467f5ab4e83070058c562086af9fa23707d961256e64213"
     }
   ],
   "updatedDate": "2026-11-29"

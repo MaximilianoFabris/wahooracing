@@ -4554,13 +4554,13 @@
     {
       "id": "r20-architecture-rev01",
       "title": "R20 architecture · diagnostic result",
-      "revision": "Rev01",
+      "revision": "Rev02",
       "posts": [
         {
           "id": "R20-ARCHITECTURE-SINGLE",
           "title": "A new architecture. A bigger step toward 25 hp.",
-          "format": "Single image · 1080 × 1350",
-          "revision": "Rev01",
+          "format": "Single image · 1080 × 1440",
+          "revision": "Rev02",
           "reviewStatus": "OWNER_REVIEW",
           "caption": "A new architecture. A bigger step toward 25 hp.\n\nAt the same 10,000 RPM, accepted exploratory EngMod2T calculations moved from P3’s 10.17 to E05’s 11.39 mechanical hp. A controlled four-case comparison separated the exhaust and transfer configuration effects.\n\nR20-01 explores a broader architecture: five transfer windows in three groups, a 194° bridged exhaust and the complete reference exhaust configuration, while retaining 124.817 cc displacement.\n\nIt reports 24.83 mechanical hp—diagnostic simulation result, admission pending. That reported output is approximately 118.03% above E05, but several features changed together; the gain cannot yet be assigned to one component.\n\nThe calculation finished normally. Its output-format check and scavenging/model warnings still require review. Neither the 20 nor the 25 hp milestone has been formally admitted through R20. None of these values is a dyno measurement or physically validated engine rating.\n\nR20 was separately prepared by engineering, not autonomously discovered by the GA. Our independently developed simulator is a separate workstream and did not produce this result. Same displacement does not establish the same installed size.\n\nNext: complete the evidence review, use pressure and flow histories to guide refinement, qualify packaging and mechanical/thermal suitability, then establish performance on a physical engine.\n\nFollow the Wahoo engineering journey.",
           "hashtags": [
@@ -4572,16 +4572,16 @@
           ],
           "cards": [
             {
-              "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-MAIN.png",
-              "alt": "A new architecture. Source-derived reference-pipe illustration above a large reported 24.83 mechanical horsepower figure. Directly below, in large amber text: Diagnostic simulation result—admission pending. The R20-01 calculation is at 10,000 RPM and 124.817 cc. Accepted exploratory P3 and E05 results at the same RPM are 10.17 and 11.39 hp. All power came from EngMod2T. No physical validation or admitted 20 or 25 hp milestone is claimed. The illustrated pipe is not installed routing or exact engine hardware."
+              "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-MAIN.png",
+              "alt": "A new architecture. Source-derived reference-pipe illustration above a large reported 24.83 mechanical horsepower figure. Directly below, in large Wahoo-blue text: Diagnostic simulation result—admission pending. The R20-01 calculation is at 10,000 RPM and 124.817 cc. Accepted exploratory P3 and E05 results at the same RPM are 10.17 and 11.39 hp. All power came from EngMod2T. No physical validation or admitted 20 or 25 hp milestone is claimed. The illustrated pipe is not installed routing or exact engine hardware."
             }
           ]
         },
         {
           "id": "R20-ARCHITECTURE-CAROUSEL",
           "title": "Beyond port timing: a broader architecture",
-          "format": "Carousel · 6 cards · 1080 × 1350",
-          "revision": "Rev01",
+          "format": "Carousel · 6 cards · 1080 × 1440",
+          "revision": "Rev02",
           "reviewStatus": "OWNER_REVIEW",
           "caption": "A new architecture. A bigger step toward 25 hp.\n\nAt the same 10,000 RPM, accepted exploratory EngMod2T calculations moved from P3’s 10.17 to E05’s 11.39 mechanical hp. A controlled four-case comparison separated the exhaust and transfer configuration effects.\n\nR20-01 explores a broader architecture: five transfer windows in three groups, a 194° bridged exhaust and the complete reference exhaust configuration, while retaining 124.817 cc displacement.\n\nIt reports 24.83 mechanical hp—diagnostic simulation result, admission pending. That reported output is approximately 118.03% above E05, but several features changed together; the gain cannot yet be assigned to one component.\n\nThe calculation finished normally. Its output-format check and scavenging/model warnings still require review. Neither the 20 nor the 25 hp milestone has been formally admitted through R20. None of these values is a dyno measurement or physically validated engine rating.\n\nR20 was separately prepared by engineering, not autonomously discovered by the GA. Our independently developed simulator is a separate workstream and did not produce this result. Same displacement does not establish the same installed size.\n\nNext: complete the evidence review, use pressure and flow histories to guide refinement, qualify packaging and mechanical/thermal suitability, then establish performance on a physical engine.\n\nFollow the Wahoo engineering journey.",
           "hashtags": [
@@ -4593,27 +4593,27 @@
           ],
           "cards": [
             {
-              "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-01.png",
+              "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-01.png",
               "alt": "Beyond port timing. A broader architecture and a much larger reported model response. A source-derived reference-pipe illustration leads the card. The reported 24.83 mechanical hp is immediately qualified as a diagnostic simulation result, admission pending. EngMod2T at 10,000 RPM; not physically validated. R20-01 was separately prepared by engineering, rather than autonomously discovered by the genetic algorithm. Slide 1 of 6."
             },
             {
-              "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-02.png",
+              "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-02.png",
               "alt": "Configuration comparison at 10,000 RPM. Zero-based categorical bars show P3 at 10.17 and E05 at 11.39 mechanical hp in solid neon blue for accepted exploratory calculations. R20-01 at 24.83 hp is outlined and hatched, with a prominent Diagnostic—Admission pending label. A thin 25 hp line is labelled Target. These are different designs at one RPM, not an RPM sweep or physical engine measurements. Slide 2 of 6."
             },
             {
-              "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-03.png",
+              "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-03.png",
               "alt": "A controlled two-by-two comparison at 10,000 RPM crosses exhaust durations of 184 and 192 degrees with transfer durations of 128 and 132 degrees. P3 is the 10.17 hp baseline. E06, with the exhaust configuration change, gives 10.32 hp and plus 1.46 percent versus P3. E07, with the transfer configuration change, gives 11.09 hp and plus 9.05 percent. E05 combines the changes for 11.39 hp and plus 11.91 percent. All are accepted exploratory model results. E05 was evaluated before the isolation tests, so this is not a chronological sequence. Slide 3 of 6."
             },
             {
-              "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-04.png",
+              "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-04.png",
               "alt": "A functional R20-01 schematic shows five transfer-window symbols in separate count groups of two, two and one. No circumferential positions, manufacturing contours or transfer directions are represented. A separate paired-opening icon indicates a bridged exhaust, labelled 194 degrees duration. The source-derived reference-pipe illustration uses the actual listed sections without adding E05’s separate 81 mm passage. E05’s 54 mm bore, 54.5 mm stroke and 102 mm rod remain. The architecture is diagnostic, admission pending; the schematic is not to scale or a port map. Slide 4 of 6."
             },
             {
-              "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-05.png",
+              "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-05.png",
               "alt": "A bigger signal, with open questions. Three callouts distinguish more charging reported by the model, greater net output reported by the model, and unresolved charge retention and scavenging behavior. Numerical admission remains on HOLD, and physical engine validation remains ahead. No percentages or closed mass balance are implied; the native normalizations remain unresolved. Slide 5 of 6."
             },
             {
-              "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-06.png",
+              "imageURL": "/preview/social-cards/images/r20-architecture-rev02/R20-06.png",
               "alt": "Toward 25-plus mechanical horsepower is explicitly labelled a development objective, not an admitted result. The five next steps are completing evidence review, interpreting pressure and flow histories, refining architecture and packaging, qualifying thermal and mechanical suitability, and verifying a physical engine. The card invites readers to follow the Wahoo engineering journey without claiming a production-ready 25 hp engine. Slide 6 of 6."
             }
           ]

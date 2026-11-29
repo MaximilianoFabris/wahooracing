@@ -1,0 +1,14 @@
+{
+  "revision": "Rev02",
+  "posts": [
+    103,
+    104
+  ],
+  "ownerCorrection": "Restore1080x1440, no single-image bottom-right label, no yellow/amber text",
+  "article": "beyond-port-timing",
+  "r20NumericalStatus": "HOLD_NOT_ADMITTED",
+  "allEarlierPostsAndSequenceUnchanged": true,
+  "journalDecision": "UPDATE presentation palette only; scientific text unchanged",
+  "activityDecision": "NO CHANGE to curated engineering chronology; presentation correction is recorded by detailed action ledger",
+  "socialAccountPosting": false
+}

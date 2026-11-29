@@ -75,7 +75,7 @@ for(const batch of projected.batches){
       keys(card,['imageURL','alt']);assert(card.alt.length>0);assert(!urls.has(card.imageURL));urls.add(card.imageURL);count++;
       assert(/^\/preview\/social-cards\/images\/[a-z0-9-]+\/[A-Z0-9-]+\.png$/.test(card.imageURL));
       const record=receipt.files.find(f=>f.imageURL===card.imageURL);assert(record);
-      for(const base of ['public','dist']){const buffer=fs.readFileSync(base+card.imageURL);assert.equal(buffer.length,record.bytes);assert.equal(hash(buffer),record.sha256);assert.equal(buffer.readUInt32BE(16),1080);assert.equal(buffer.readUInt32BE(20),batch.id==='r20-architecture-rev01'?1350:1440);}
+      for(const base of ['public','dist']){const buffer=fs.readFileSync(base+card.imageURL);assert.equal(buffer.length,record.bytes);assert.equal(hash(buffer),record.sha256);assert.equal(buffer.readUInt32BE(16),1080);assert.equal(buffer.readUInt32BE(20),1440);}
       const originalFile=path.join(workspace,record.source);if(fs.existsSync(originalFile))assert.equal(hash(fs.readFileSync(originalFile)),record.sha256,'Original export mismatch');
       if(active){assert(html.includes(`alt="${esc(card.alt)}"`));assert(html.includes(`href="${card.imageURL}" download`));}
     }

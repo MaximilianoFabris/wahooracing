@@ -5,7 +5,7 @@
   "date": "2026-11-29",
   "dateLabel": "29 Nov 2026 · accepted comparisons and an unadmitted architecture diagnostic",
   "status": "published",
-  "revision": "R20 ARCHITECTURE / REV01 / DIAGNOSTIC ADMISSION PENDING",
+  "revision": "R20 ARCHITECTURE / REV02 / DIAGNOSTIC ADMISSION PENDING",
   "type": "Engineering development",
   "evidence": "EngMod2T exploratory outputs · R20 diagnostic only, numerical HOLD · no physical validation",
   "systems": [
@@ -13,17 +13,17 @@
     "exhaust"
   ],
   "publicationSequence": 4,
-  "hero": "engineering/r20-architecture-rev01/hero-wide.png",
+  "hero": "engineering/r20-architecture-rev02/hero-wide.png",
   "heroAlt": "Beyond port timing. A source-derived reference-pipe surface illustration, labelled R20-01 diagnostic simulation, admission pending. This is not installed routing or exact engine hardware.",
   "heroCaption": "Source-derived illustration of the R20 reference pipe; not installed routing or manufacturing CAD. R20 reports 24.83 mechanical hp at 10,000 RPM as a diagnostic simulation result, admission pending. Neither 20 nor 25 hp has been formally admitted through R20.",
-  "thumbnail": "engineering/r20-architecture-rev01/hero-16x9.png",
+  "thumbnail": "engineering/r20-architecture-rev02/hero-16x9.png",
   "thumbnailAlt": "Beyond port timing. A source-derived reference-pipe surface illustration, labelled R20-01 diagnostic simulation, admission pending. This is not installed routing or exact engine hardware.",
   "sections": [
     {
       "title": "From refinements to a broader architecture",
       "text": "Wahoo’s engine development is moving from refining a narrow set of port settings to exploring a broader architecture. The ambition is a compact engine of approximately 125 cc, developed toward 25 mechanical horsepower and beyond. The latest calculation gives that ambition a striking numerical reference: <strong>24.83 mechanical hp at 10,000 RPM</strong>. Its status must be equally prominent: <strong>diagnostic simulation result — admission pending</strong>.</p><p>That number belongs to R20-01, a separately prepared architecture candidate. It has not been accepted as a qualified performance result, and neither the 20 hp nor the 25 hp milestone has been formally admitted through it. What it provides today is a substantial reported model response and a clearer question: which features deserve further investigation, and can the result withstand the necessary numerical and physical checks?",
       "figure": {
-        "image": "engineering/r20-architecture-rev01/power-comparison-dark.svg",
+        "image": "engineering/r20-architecture-rev02/power-comparison-dark.svg",
         "alt": "Configuration comparison at 10,000 RPM. P3 10.17 hp and E05 11.39 hp are accepted exploratory EngMod2T calculations. R20-01 24.83 hp is an unadmitted diagnostic. Bars begin at zero; the 25 hp line is a target. Exact values remain in the private source sheet. This is not an RPM curve or measured engine power.",
         "caption": "Configuration comparison at 10,000 RPM. P3 10.17 hp and E05 11.39 hp are accepted exploratory EngMod2T calculations. R20-01 24.83 hp is an unadmitted diagnostic. Bars begin at zero; the 25 hp line is a target. Exact values remain in the private source sheet. This is not an RPM curve or measured engine power."
       }
@@ -32,7 +32,7 @@
       "title": "A useful improvement, on accepted evidence",
       "text": "The earlier P3 configuration produced an accepted exploratory result of <strong>10.17 mechanical hp at 10,000 RPM</strong>. E05 raised that to <strong>11.39 hp at the same speed</strong>, an approximately <strong>11.91% increase in modeled net power</strong>. Both are EngMod2T calculations, independently admitted within their exploratory scope. Neither is a dynamometer measurement.</p><p>The comparison changed exhaust duration from 184° to 192° and transfer duration from 128° to 132°. In a two-stroke engine, the piston controls when these openings connect the cylinder to the exhaust and fresh-charge passages. Changing the openings affects how gases leave and enter, while also changing the geometry and conditions represented by the model. These are configuration changes, rather than abstract timing adjustments detached from an engine.</p><p>Two additional accepted cases helped separate the modeled effects. Against P3, the exhaust configuration change alone produced approximately <strong>1.46% more power</strong>; the transfer configuration change alone produced approximately <strong>9.05% more</strong>. Combining the changes produced the <strong>11.91%</strong> E05 increase. The combined response was not simply the sum of the two individual percentages: the configurations interact.</p><p>These four cases form a controlled comparison, not four steps on a chronological improvement ladder. E05 was evaluated before the later isolation tests. Their value is the evidence they provide about this modeled comparison, rather than a universal rule that a particular port change always delivers a particular gain.",
       "figure": {
-        "image": "engineering/r20-architecture-rev01/timing-matrix-dark.svg",
+        "image": "engineering/r20-architecture-rev02/timing-matrix-dark.svg",
         "alt": "Accepted controlled four-case comparison: exhaust duration 184°/192° and transfer duration 128°/132°. Exhaust change +1.46%, transfer change +9.05%, combined +11.91%, all relative to P3. E05 was evaluated before the isolation tests. These are configuration-level modeled effects, not a chronological staircase or isolated physical mechanisms.",
         "caption": "Accepted controlled four-case comparison: exhaust duration 184°/192° and transfer duration 128°/132°. Exhaust change +1.46%, transfer change +9.05%, combined +11.91%, all relative to P3. E05 was evaluated before the isolation tests. These are configuration-level modeled effects, not a chronological staircase or isolated physical mechanisms."
       }
@@ -41,7 +41,7 @@
       "title": "Looking beyond the earlier search space",
       "text": "Wahoo’s evolutionary work has explored variations using genuine, independently admitted simulation fitness. Its generations and histories remain part of the programme. R20-01 came from a separate engineering preparation; it was not autonomously discovered by the genetic algorithm.</p><p>The broader candidate changes more than duration. E05 used two transfer windows represented in one native group. R20 uses <strong>five windows in three groups: 2 + 2 + 1</strong>. It also introduces the complete reference bridged-exhaust configuration, with <strong>194° exhaust duration</strong>, and the complete reference exhaust system.</p><p>A bridge separates parts of the exhaust opening; it is not equivalent to treating the overall width as one unobstructed window. The transfer groups also have distinct source-defined contours and passage descriptions. A functional schematic can explain those relationships, but it must not masquerade as a manufacturing port map or invent the windows’ physical positions and directions.</p><p>The underlying engine retains E05’s <strong>54 mm bore, 54.5 mm stroke and 102 mm connecting rod</strong>, giving approximately <strong>124.817 cc displacement</strong>. Its retained intake and reed source definitions do not represent a new intake upgrade. Combustion, engine and thermal inputs were preserved from E05 rather than retuned to produce the headline number.</p><p>The exhaust configuration does change. R20 uses the complete reference definition, not an illustration of the E05 pipe with extra length attached. That distinction matters because passage definitions and the rest of the pipe together shape the modeled wave behaviour.",
       "figure": {
-        "image": "engineering/r20-architecture-rev01/architecture-comparison-dark.svg",
+        "image": "engineering/r20-architecture-rev02/architecture-comparison-dark.svg",
         "alt": "Functional comparison of E05’s two transfer windows in one native group and R20’s five in groups of 2 + 2 + 1. R20 uses a 194° bridged exhaust and the complete reference exhaust configuration. Group symbols do not represent physical locations or contours. Same displacement does not establish installed size. R20 is diagnostic; admission remains pending.",
         "caption": "Functional comparison of E05’s two transfer windows in one native group and R20’s five in groups of 2 + 2 + 1. R20 uses a 194° bridged exhaust and the complete reference exhaust configuration. Group symbols do not represent physical locations or contours. Same displacement does not establish installed size. R20 is diagnostic; admission remains pending."
       }
@@ -50,7 +50,7 @@
       "title": "A much larger response, with a visible qualification",
       "text": "R20-01 reports <strong>18.512475 kW</strong>, equivalent to <strong>24.825638 mechanical hp</strong>, at the same 10,000 RPM comparison point. Displayed as <strong>24.83 hp — diagnostic, admission pending</strong>, that is approximately <strong>118.03% above E05’s accepted modeled output</strong>.</p><p>All power figures in this article are EngMod2T outputs. Wahoo’s independently developed simulator is a separate workstream and has not reproduced this result.</p><p>This is a comparison between different configurations at one speed. It is not an RPM power curve. It also cannot assign the increase to five transfer windows, the exhaust bridge, duration or the pipe individually: several features changed together. The larger response shows why architecture deserves investigation alongside small refinements within an existing search domain. It does not identify a single winning component.</p><p>The diagnostic indicators suggest greater delivery of charge and more work, alongside a reduction in the model’s trapping indicator. Sending more charge through the system and retaining a useful amount in the cylinder are different challenges. The precise definitions and consistency of several reported quantities remain unresolved, so they cannot responsibly be converted into a diagram claiming where every percentage of fresh charge went.",
       "figure": {
-        "image": "engineering/r20-architecture-rev01/reference-pipe-profile-dark.svg",
+        "image": "engineering/r20-architecture-rev02/reference-pipe-profile-dark.svg",
         "alt": "Actual R20 listed-section profile, displayed as an unfolded concatenation for explanation. Seven main sections total 789 mm and three tail sections total 320 mm; their listed sum is 1109 mm. This is not a verified installed centreline or serial path. The 81 mm E05 passage has not been appended. Axial and radial drawing scales are equal.",
         "caption": "Actual R20 listed-section profile, displayed as an unfolded concatenation for explanation. Seven main sections total 789 mm and three tail sections total 320 mm; their listed sum is 1109 mm. This is not a verified installed centreline or serial path. The 81 mm E05 passage has not been appended. Axial and radial drawing scales are equal."
       }
