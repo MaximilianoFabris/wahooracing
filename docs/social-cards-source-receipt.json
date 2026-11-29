@@ -2389,6 +2389,48 @@
       "source": "Wahoo_Intelligence/communications/Editorial_Review_Rev01_20261129/Production/exports/CFD-06.png",
       "bytes": 79837,
       "sha256": "5e81ff97a5d4140f6f89529007a452a64c83630782b61d01567ffcf83664ec86"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-MAIN.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-MAIN.png",
+      "bytes": 145415,
+      "sha256": "6caac262bfde10de6ebef79e19904948adb472c708fdad8c306126c2dbc344cd"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-01.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-01.png",
+      "bytes": 129778,
+      "sha256": "48ddac869ccd540baf4a7f115d3d94d1de458667044e9790f28a241b3c16c6bb"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-02.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-02.png",
+      "bytes": 109190,
+      "sha256": "9d559a6325cbe4d34850e7f20542dd85a70b6d2c96800f2d28c4725eb09621e3"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-03.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-03.png",
+      "bytes": 107390,
+      "sha256": "8d7390aef631c6212ba3f796ad311502f86dd41e6b1309047994f482abf9b600"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-04.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-04.png",
+      "bytes": 125227,
+      "sha256": "62354093cfdf5f050e591306e54f405ebc3e1deb642b4e21013771fe93ea720a"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-05.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-05.png",
+      "bytes": 94875,
+      "sha256": "d1f9e65f0dfdc145f8217bbd9de47eb4c80276c5d54eb5b6d86bcb29b329973b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/r20-architecture-rev01/R20-06.png",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-06.png",
+      "bytes": 84969,
+      "sha256": "35e4c3b3ebe824794467f5ab4e83070058c562086af9fa23707d961256e64213"
     }
   ],
   "sources": [
@@ -2711,9 +2753,14 @@
       "batch": "cleo-cfd-rev01",
       "source": "Wahoo_Intelligence/communications/Editorial_Review_Rev01_20261129/Release/campaigns-public.json",
       "sha256": "6f7c80c44991570a45ff94ee595df42b47df085e73c198f829c40d5f758a566d"
+    },
+    {
+      "batch": "r20-architecture-rev01",
+      "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/release/CAMPAIGNS_PUBLIC.json",
+      "sha256": "403c85cc0a206a7019cc0a8e65b7361a797b7885aa718c5632d4d38b6af82c4c"
     }
   ],
-  "projectionSha256": "70135dfdc58ffe9b5391ffe0e86e0437e4d40695dee42f648a03b227b72574b4",
+  "projectionSha256": "fbc2864b9a9654d639e4db21eb4997098e6dee3162208a697d26121d5df0c3c2",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",

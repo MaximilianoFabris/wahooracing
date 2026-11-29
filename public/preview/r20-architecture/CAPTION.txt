@@ -1,0 +1,17 @@
+A new architecture. A bigger step toward 25 hp.
+
+At the same 10,000 RPM, accepted exploratory EngMod2T calculations moved from P3’s 10.17 to E05’s 11.39 mechanical hp. A controlled four-case comparison separated the exhaust and transfer configuration effects.
+
+R20-01 explores a broader architecture: five transfer windows in three groups, a 194° bridged exhaust and the complete reference exhaust configuration, while retaining 124.817 cc displacement.
+
+It reports 24.83 mechanical hp—diagnostic simulation result, admission pending. That reported output is approximately 118.03% above E05, but several features changed together; the gain cannot yet be assigned to one component.
+
+The calculation finished normally. Its output-format check and scavenging/model warnings still require review. Neither the 20 nor the 25 hp milestone has been formally admitted through R20. None of these values is a dyno measurement or physically validated engine rating.
+
+R20 was separately prepared by engineering, not autonomously discovered by the GA. Our independently developed simulator is a separate workstream and did not produce this result. Same displacement does not establish the same installed size.
+
+Next: complete the evidence review, use pressure and flow histories to guide refinement, qualify packaging and mechanical/thermal suitability, then establish performance on a physical engine.
+
+Follow the Wahoo engineering journey.
+
+#WahooRacing #EngineDevelopment #TwoStroke #ComputationalEngineering #MotorsportEngineering

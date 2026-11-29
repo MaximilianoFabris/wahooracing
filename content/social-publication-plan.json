@@ -417,6 +417,14 @@
     {
       "key": "cleo-cfd-rev01-CLEO-CFD-01",
       "category": "engineering"
+    },
+    {
+      "key": "r20-architecture-rev01-R20-ARCHITECTURE-SINGLE",
+      "category": "engineering"
+    },
+    {
+      "key": "r20-architecture-rev01-R20-ARCHITECTURE-CAROUSEL",
+      "category": "engineering"
     }
   ]
 }

@@ -9,18 +9,18 @@
       "publication": "published",
       "version": "V2",
       "evidence": "Saved synthetic benchmarks",
-      "scope": "Numerical qualification only \u00b7 physical validation not established",
+      "scope": "Numerical qualification only · physical validation not established",
       "visual": "piston"
     },
     {
       "id": "social-cards",
       "title": "Social cards",
       "url": "/preview/social-cards/",
-      "description": "Browse 102 posts and 345 active cards. Each complete post or carousel keeps its unique publishing number. Download PNGs and copy captions with hashtags.",
+      "description": "Browse 104 posts and 352 active cards. Each complete post or carousel keeps its unique publishing number. Download PNGs and copy captions with hashtags.",
       "publication": "published",
-      "version": "Publishing sequence \u00b7 Rev15",
+      "version": "Publishing sequence · Rev16",
       "evidence": "Draft artwork and copy",
-      "scope": "Owner review \u00b7 Instagram publication not approved",
+      "scope": "Owner review · Instagram publication not approved",
       "visual": "social-cards",
       "image": "/preview/social-cards/images/relaunch-rev03/P02-01.png"
     },
@@ -30,20 +30,20 @@
       "url": "/preview/videos/",
       "description": "Browse the video collection. Open a thumbnail to watch a film, download the MP4 and copy its caption with hashtags.",
       "publication": "published",
-      "version": "Video gallery \u00b7 Rev02",
+      "version": "Video gallery · Rev02",
       "evidence": "Digital development films",
-      "scope": "Concept and numerical studies \u00b7 not physical product validation",
+      "scope": "Concept and numerical studies · not physical product validation",
       "visual": "videos"
     },
     {
       "id": "board-3d",
-      "title": "The board \u00b7 in 3D",
+      "title": "The board · in 3D",
       "url": "/preview/board-3d/",
       "description": "Rotate the development hull, explore the deck and underside, and inspect its cosmetic glossy carbon finish.",
       "publication": "published",
-      "version": "Hull explorer \u00b7 Rev01",
+      "version": "Hull explorer · Rev01",
       "evidence": "Historical H0 display geometry",
-      "scope": "Basic hull only \u00b7 cosmetic appearance proposal \u00b7 not a finished production board",
+      "scope": "Basic hull only · cosmetic appearance proposal · not a finished production board",
       "visual": "board-3d"
     },
     {
@@ -57,6 +57,18 @@
       "publication": "published",
       "visual": "social-cards",
       "image": "/preview/social-cards/images/cleo-evolution-rev01/EVO-01.png"
+    },
+    {
+      "id": "r20-architecture",
+      "title": "R20 architecture · beyond port timing",
+      "url": "/preview/r20-architecture/",
+      "description": "The main card, six-slide carousel, Journal story and source-bound technical graphics.",
+      "version": "29 November 2026 / Rev01",
+      "evidence": "EngMod2T diagnostic · numerical admission remains HOLD · no physical validation",
+      "scope": "Owner-approved website package. No social-account posting or engineering HOLD release.",
+      "publication": "published",
+      "visual": "social-cards",
+      "image": "/preview/social-cards/images/r20-architecture-rev01/R20-MAIN.png"
     }
   ]
 }
