@@ -2,8 +2,16 @@ import {agents} from '../public/intelligence-roles.js';
 
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={'completed':'Completed','in-progress':'In progress','planned':'Planned'};
-const agentName=id=>agents.find(agent=>agent.id===id)?.name??id;
+const activityAgents=[...agents,{id:'claude',name:'Claude Code'}];
+const agentName=id=>activityAgents.find(agent=>agent.id===id)?.name??id;
 const related={
+ 'cleo-evo-algorithm-20261126':[['engineering-evolution','Read the engineering story']],
+ 'cleo-evo-g1-20261128':[['engineering-evolution','Read the engineering story']],
+ 'cleo-evo-g2-g3-20261128':[['engineering-evolution','Read the engineering story']],
+ 'cleo-2tlab-v070-20261128':[['building-wahoo-2t-lab','Read the engineering story']],
+ 'cleo-cfd-v010-20261129':[['inside-wahoo-cfd','Read the engineering story']],
+ 'cleo-evo-x1-20261129':[['engineering-evolution','Read the engineering story']],
+
  'a47-a56-a52-initial-17nov':[['inside-a-digital-two-stroke-engine','Read the engineering chapter']],
  'a47-a56-leo-01':[['when-engineering-starts-learning','Read the engineering chapter']],
  'a47-a56-leo-02':[['when-engineering-starts-learning','Read the engineering chapter']],
@@ -69,7 +77,7 @@ const dateLabel=date=>/^\d{4}-\d{2}-\d{2}$/.test(date)&&Number.isFinite(Date.par
 /** Render only records already selected for public release by the caller. */
 export function intelligenceWorkBody(records=[]){
  const ordered=[...records].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
- const presentAgents=agents.filter(agent=>ordered.some(record=>record.agents.includes(agent.id)));
+ const presentAgents=activityAgents.filter(agent=>ordered.some(record=>record.agents.includes(agent.id)));
  return `<div class="wi-work-page wrap" data-work-page>
  <nav class="wi-work-breadcrumb" aria-label="Breadcrumb"><a href="/intelligence/">Wahoo Intelligence</a><span aria-hidden="true">/</span><span aria-current="page">Work record</span></nav>
  <header class="wi-work-heading"><p class="eyebrow">WAHOO INTELLIGENCE / ACTIVITY LOG</p><h1>The work,<br><em>recorded.</em></h1><p class="wi-work-lead">Reviewed updates from Wahoo’s AI team. Each entry keeps its date and evidence status.</p><p class="wi-work-context">A curated public record, updated after review. These entries describe recorded work and plans, not live agent activity.</p></header>

@@ -1310,6 +1310,82 @@
       "title": "A56 sparse commercial-model observations",
       "summary": "A56 approved commercial 9500/10500 RPM points completed at 7.441156738269/7.003380218091 kW. 10000 highest among three P3-family observations only; not power curve, optimum RPM, mechanical qualification or physical output.",
       "evidence": "Accepted source record; accepted exploratory model results. Numerical/digital scope only; not physical engine validation."
+    },
+    {
+      "id": "cleo-evo-algorithm-20261126",
+      "date": "2026-11-26",
+      "title": "Evolutionary search qualified on a known synthetic problem",
+      "summary": "Selection, crossover, mutation, elitism and reproducible generations accepted within synthetic algorithm scope. This did not establish engine power.",
+      "evidence": "ACCEPTED WITHIN SYNTHETIC SCOPE",
+      "publication": "published",
+      "status": "completed",
+      "agents": [
+        "ada",
+        "isaac"
+      ]
+    },
+    {
+      "id": "cleo-evo-g1-20261128",
+      "date": "2026-11-28",
+      "title": "First actual commercial-fitness generation completed",
+      "summary": "Two new offspring evaluated under supervision and independently admitted. Four-member selected population mean 8.410 kW at 10,000 RPM; retained best unchanged.",
+      "evidence": "ACCEPTED EXPLORATORY COMMERCIAL RESULTS",
+      "publication": "published",
+      "status": "completed",
+      "agents": [
+        "ada",
+        "isaac"
+      ]
+    },
+    {
+      "id": "cleo-evo-g2-g3-20261128",
+      "date": "2026-11-28",
+      "title": "Second generation completed; third generation prepared",
+      "summary": "Three G2 offspring admitted; original G3 automatically generated and input-mapped, without commercial evaluation. Retained E05 reference stays 8.491 kW at 10,000 RPM.",
+      "evidence": "G2 ACCEPTED WITHIN SCOPE · G3 GENERATED NOT RUN",
+      "publication": "published",
+      "status": "completed",
+      "agents": [
+        "ada",
+        "isaac"
+      ]
+    },
+    {
+      "id": "cleo-2tlab-v070-20261128",
+      "date": "2026-11-28",
+      "title": "Wahoo 2T Lab v0.7.0 investigates exhaust-wave behavior",
+      "summary": "Claude Code workstream. Contributor release improves wave definitions and diagnosis. Physical defaults and optimizer are unchanged; pipe ranking, broad RPM periodicity and thermal closure remain unresolved.",
+      "evidence": "CONTRIBUTOR SOFTWARE EVIDENCE · PHYSICAL PREDICTION UNVALIDATED",
+      "publication": "published",
+      "status": "completed",
+      "agents": [
+        "claude"
+      ]
+    },
+    {
+      "id": "cleo-cfd-v010-20261129",
+      "date": "2026-11-29",
+      "title": "Initial Wahoo CFD evidence-browser release recorded",
+      "summary": "Claude Code workstream. Stored inventory groups 68 existing evidence packages across nine case and archive categories, about 8.44 GB. Software organization of prior provisional research; no new CFD run or physical validation.",
+      "evidence": "SOURCE RECORDED PROTOTYPE · NATIVE GUI UNVERIFIED",
+      "publication": "published",
+      "status": "completed",
+      "agents": [
+        "claude"
+      ]
+    },
+    {
+      "id": "cleo-evo-x1-20261129",
+      "date": "2026-11-29",
+      "title": "Expanded X1_01 result admitted; branch reaches generation cap",
+      "summary": "X1_01 returned 8.157 kW at 10,000 RPM, below the retained reference. Separate expanded branch stopped at its cap. Reusable reference subset now 30 observations across 29 configurations.",
+      "evidence": "ACCEPTED EXPLORATORY COMMERCIAL RESULT · BRANCH CAPPED",
+      "publication": "published",
+      "status": "completed",
+      "agents": [
+        "ada",
+        "isaac"
+      ]
     }
   ]
 }

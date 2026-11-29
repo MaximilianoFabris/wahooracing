@@ -1,0 +1,17 @@
+CFD-01.png
+Beneath the surface. An original historical H0-CFD-002 free-surface rendering at alpha.water 0.5 is colored by speed, retaining its 0 to 7 metres-per-second legend. Scenario: 20 km/h inflow, free heave and pitch, constrained surge, no rider or jet thrust. The final saved transient is not stable trim, a new run or an app screenshot. Card 1 of 6.
+
+CFD-02.png
+Pressure has a pattern. The original historical hull-underside pressure field retains its colors and legend from minus 2,000 to 6,000 pascals. Pressure uses saved p and its original reference. This provisional 20 km/h snapshot establishes neither a validated pressure measurement nor a winning hull. Card 2 of 6.
+
+CFD-03.png
+Follow the hull. Separate panels plot heave relative to the initial center of gravity in millimetres and absolute bow-up pitch in degrees against elapsed release time. There are 301 selected original rows: every hundredth accepted sample plus the endpoint, with straight joins and no smoothing. Decimation can miss peaks. The historical transient is not a stability assessment. Card 3 of 6.
+
+CFD-04.png
+The wake is evidence. Original historical H0-CFD-002 speed at the y equals zero centerplane retains its scientific colors and 0 to 7 metres-per-second legend. The saved state is approximately 1.50 seconds after release and remains transient. It does not prove stable trim, a faster hull or physical validation. Card 4 of 6.
+
+CFD-05.png
+Research, connected. Category bars sum to 68 evidence packages across nine case and archive categories in the stored 29 November Dubai index. Counts include programme records, preparation, historical geometry, failures and an archive tar. They are not nine completed CFD runs or a fully hashed archive. Card 5 of 6.
+
+CFD-06.png
+One board, connected questions. A conceptual Digital Twin roadmap links engine, exhaust, hull CFD, jet pump and propulsion around Wahoo Intelligence. Dashed lines show intended integration, which is not yet complete. The new CFD application is an evidence browser, not a solver controller or optimizer. Card 6 of 6.

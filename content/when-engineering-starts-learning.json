@@ -68,6 +68,10 @@
         "alt": "Explanatory numerical-model schematic. Synthetic or conceptual scope; not physical Wahoo hardware validation.",
         "caption": "Explanatory numerical-model schematic. Synthetic or conceptual scope; not physical Wahoo hardware validation."
       }
+    },
+    {
+      "title": "Follow-up · 29 November 2026",
+      "text": "The later result-backed genetic search is described in <a class=\"text-link\" href=\"/journal/engineering-evolution/\">Engineering evolution</a>. It is a separate milestone from the adaptive prototype and predictive-model tests described in this article."
     }
   ],
   "publicationSequence": 4,

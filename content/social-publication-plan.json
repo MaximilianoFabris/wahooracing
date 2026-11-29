@@ -405,6 +405,18 @@
     {
       "key": "exhaust-wave-story-rev01-INSIDE-THE-PULSE",
       "category": "engineering"
+    },
+    {
+      "key": "cleo-evolution-rev01-CLEO-EVO-01",
+      "category": "engineering"
+    },
+    {
+      "key": "cleo-2tlab-rev01-CLEO-LAB-01",
+      "category": "engineering"
+    },
+    {
+      "key": "cleo-cfd-rev01-CLEO-CFD-01",
+      "category": "engineering"
     }
   ]
 }

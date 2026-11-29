@@ -6,6 +6,7 @@ const project=records=>publishedActivity({schema_version:1,records});
 assert.deepEqual(project([{...entry,publication:'draft',summary:'PRIVATE DRAFT'}]),[]);
 assert.deepEqual(Object.keys(project([{...entry,privateSource:'C:/private-case',chatId:'secret'}])[0]),['id','date','agents','status','title','summary','evidence']);
 assert.throws(()=>project([{...entry,agents:['unknown']}]),/agents/);
+assert.deepEqual(project([{...entry,agents:['claude']}])[0].agents,['claude'],'External contributor workstream must retain its own attribution');
 assert.throws(()=>project([{...entry,status:'running'}]),/status/);
 assert.throws(()=>project([{...entry,date:'2026-02-30'}]),/date/);
 assert.throws(()=>project([entry,entry]),/duplicate/);

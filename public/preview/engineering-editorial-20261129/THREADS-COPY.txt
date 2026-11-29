@@ -1,0 +1,10 @@
+# Threads copy / website collection
+
+## EVO-01 — Engineering evolution
+
+Our engine search now evolves through accepted simulation results: selection, crossover, mutation and elite preservation. Two generations have been evaluated. The retained best at 10,000 RPM is unchanged. The progress is a traceable search—not a new physical horsepower claim.
+
+## TWIN-01 — One board, connected questions
+
+Engine, exhaust, hull, waterjet, propulsion: connected engineering questions. Wahoo Digital Twin is our vision for bringing these tools together. Independent applications and numerical research are developing; the final integration is not complete.
+

@@ -16,9 +16,9 @@
       "id": "social-cards",
       "title": "Social cards",
       "url": "/preview/social-cards/",
-      "description": "Browse 70 posts and 195 cards. Every post has a unique consecutive number; new posts are appended at the end. Download PNGs and copy captions with hashtags.",
+      "description": "Browse 102 posts and 345 active cards. Each complete post or carousel keeps its unique publishing number. Download PNGs and copy captions with hashtags.",
       "publication": "published",
-      "version": "Publishing sequence \u00b7 Rev14",
+      "version": "Publishing sequence \u00b7 Rev15",
       "evidence": "Draft artwork and copy",
       "scope": "Owner review \u00b7 Instagram publication not approved",
       "visual": "social-cards",
@@ -45,6 +45,18 @@
       "evidence": "Historical H0 display geometry",
       "scope": "Basic hull only \u00b7 cosmetic appearance proposal \u00b7 not a finished production board",
       "visual": "board-3d"
+    },
+    {
+      "id": "engineering-editorial-20261129",
+      "title": "Engineering, made visible",
+      "url": "/preview/engineering-editorial-20261129/",
+      "description": "Three new Journal stories, three complete six-card carousels and genuine engineering graphs.",
+      "version": "29 November 2026 / Rev01",
+      "evidence": "Qualified commercial fitness, developing independent software and historical provisional CFD.",
+      "scope": "Website collection and downloads. No social account posting or scheduling.",
+      "publication": "published",
+      "visual": "social-cards",
+      "image": "/preview/social-cards/images/cleo-evolution-rev01/EVO-01.png"
     }
   ]
 }

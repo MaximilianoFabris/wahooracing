@@ -1,0 +1,17 @@
+LAB-01.png
+Building Wahoo 2T Lab. Three regional exhaust-duct temperature histories across 100 simulated cycles introduce an independent simulator under development. The source-based curves are diagnostic model outputs with unqualified thermal closure. This is neither a measurement nor an application screenshot. Card 1 of 6.
+
+LAB-02.png
+Source-based conceptual architecture connects the intake duct and two-mode reed, zero-dimensional crankcase, transfer restriction, zero-dimensional cylinder, and one-dimensional exhaust waves. Cylinder heat input uses prescribed Wiebe combustion. No hardware cutaway, software screenshot or predictive turbulent combustion is implied. Card 2 of 6.
+
+LAB-03.png
+Why does temperature matter? Three unsmoothed regional model-temperature histories are redrawn against simulated cycle, with degrees Celsius on the vertical axis. Inlet, middle and outlet thirds have different line patterns. Thermal closure remains unqualified; these are not measured or calibrated temperatures. Card 3 of 6.
+
+LAB-04.png
+Two pass, five still fail. Retained R1 periodicity checks within 60 simulated cycles pass at 9,500 and 10,000 RPM. At 9,000, 10,500 and 12,000 RPM, period-two behavior fails the criterion; 11,000 and 11,500 RPM are irregular and fail. This describes numerical qualification, not an approved operating range or power curve. Card 4 of 6.
+
+LAB-05.png
+Diagnose before optimizing. Reported pipe-ranking gate scores Q1 10 of 16 and Q4 20 of 23 both remain FAIL. These scores are not counts of physically proven designs. Version 0.7 improves wave diagnosis while physical defaults and the optimizer remain unchanged; pipe ranking is unqualified. Card 5 of 6.
+
+LAB-06.png
+From equations to physical proof. Next evidence needs are defensible thermal inputs, broader numerical convergence, and comparison with real measurements. Wahoo 2T Lab remains a separate independent-software workstream without physically validated engine predictions. Card 6 of 6.

@@ -1,0 +1,9 @@
+Building our own two-stroke simulator means connecting geometry, thermodynamics, reed motion and traveling exhaust waves—and investigating where the model still falls short.
+
+Wahoo 2T Lab brings these tools into an original application under development. Version 0.7 improves wave diagnostics; physical defaults and the optimizer remain unchanged from v0.6.
+
+The genuine diagnostic history shown here is redrawn from retained model output. It is not measured temperature or an application screenshot. Pipe ranking remains unqualified, only two of seven retained RPM checks pass periodicity, and exhaust thermal closure is unresolved. Physical prediction accuracy has not been validated.
+
+This is a separate development stream from our accepted commercial-fitness evolutionary studies. The progress is in building the tools and making their limits clearer.
+
+#WahooRacing #TwoStroke #EngineSimulation #EngineeringDevelopment #ComputationalEngineering

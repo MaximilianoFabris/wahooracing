@@ -1,7 +1,7 @@
 import {agents} from '../public/intelligence-roles.js';
 
 const fields=['id','date','agents','status','title','summary','evidence'];
-const roleIds=new Set(agents.map(a=>a.id));
+const roleIds=new Set([...agents.map(a=>a.id),'claude']);
 const statuses=new Set(['completed','in-progress','planned']);
 // Accept only the explicit public projection. Never read private coordination files.
 export function publishedActivity(data){

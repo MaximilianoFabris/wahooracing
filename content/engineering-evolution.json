@@ -1,0 +1,69 @@
+{
+  "slug": "engineering-evolution",
+  "title": "Engineering evolution: teaching Wahoo Intelligence to design better engines",
+  "summary": "Two generations evaluated, a third generated, and the retained best unchanged: how real simulation fitness now guides Wahoo’s evolutionary engine search.",
+  "date": "2026-11-29",
+  "dateLabel": "29 Nov 2026 · accepted exploratory commercial-fitness research",
+  "status": "published",
+  "revision": "CLEO EDITORIAL / REV01 / OWNER-APPROVED WEBSITE RELEASE",
+  "type": "Engineering development",
+  "evidence": "Independently admitted exploratory commercial-model fitness · not physical engine validation",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "publicationSequence": 3,
+  "hero": "engineering/cleo-editorial-20261129/engineering-evolution-wide.png",
+  "heroAlt": "Original GA fitness at 10,000 RPM. Four-member selected populations reuse historical seeds and elites. Straight joins connect recorded generations; no fitted curve. The mean changes while the retained best stays flat. Axis begins at 7.5 kW.",
+  "heroCaption": "Original GA fitness at 10,000 RPM. Four-member selected populations reuse historical seeds and elites. Straight joins connect recorded generations; no fitted curve. The mean changes while the retained best stays flat. Axis begins at 7.5 kW.",
+  "thumbnail": "engineering/cleo-editorial-20261129/engineering-evolution-16x9.png",
+  "thumbnailAlt": "Original GA fitness at 10,000 RPM. Four-member selected populations reuse historical seeds and elites. Straight joins connect recorded generations; no fitted curve. The mean changes while the retained best stays flat. Axis begins at 7.5 kW.",
+  "sections": [
+    {
+      "title": "The development milestone",
+      "text": "An evolutionary search can make progress without producing a new record. That is where Wahoo&#x27;s engine development stands today: two generations have been evaluated, a third has been generated, and the strongest accepted configuration at our controlled 10,000 RPM comparison point remains unchanged. The achievement is a working way to choose and test the next designs, with genuine simulation results feeding the decisions.</p><p>The retained reference produces approximately <strong>8.491 kW, or 11.386 mechanical horsepower</strong>, in the commercial engine model at that speed. Our evolutionary algorithm has not surpassed it. These are modeled net engine outputs, not dynamometer measurements, a production rating or power delivered to the waterjet. Keeping that distinction visible makes the new capability easier to judge. ",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/fitness-history-dark.svg",
+        "alt": "Original GA fitness at 10,000 RPM. Four-member selected populations reuse historical seeds and elites. Straight joins connect recorded generations; no fitted curve. The mean changes while the retained best stays flat. Axis begins at 7.5 kW.",
+        "caption": "Original GA fitness at 10,000 RPM. Four-member selected populations reuse historical seeds and elites. Straight joins connect recorded generations; no fitted curve. The mean changes while the retained best stays flat. Axis begins at 7.5 kW."
+      }
+    },
+    {
+      "title": "Giving a design search a memory",
+      "text": "Earlier Wahoo studies connected candidate generation to actual calculations and tested how well a small prediction model anticipated unseen results. That work established useful foundations for learning from simulation. It also exposed an important limit: selecting informative points and updating a fitted model did not, by itself, demonstrate an evolutionary search for more power.</p><p>The newer system adds an explicit genetic process. Each candidate carries a defined set of design variables. Accepted results supply its fitness: the modeled output used to compare candidates within the declared experiment. The algorithm preserves a strong candidate through elitism, selects parents, combines their variables through crossover and introduces variation through mutation. The resulting offspring form the next generation.</p><p>This gives the search a traceable memory. Parentage, fitness, generations and saved checkpoints remain connected, so a promising-looking number cannot quietly become a result for the wrong design. Missing or unaccepted outputs do not receive competitive fitness. Candidate preservation also keeps earlier work available when a later branch proves less useful."
+    },
+    {
+      "title": "Real evaluations, supervised execution",
+      "text": "The evolutionary mathematics was first checked against a synthetic problem with a known answer. That demonstrated algorithm behaviour and reproducibility. It did not predict engine power.</p><p>The engine search then used independently admitted results from the commercial two-stroke simulator. Four historical configurations supplied the initial population. Two new offspring completed the first evaluated generation; three more completed the second. Those five offspring were actual commercial calculations, with source identities and result evidence checked before their fitness entered the evolutionary state.</p><p>The calculations were supervised. Human actions remained part of starting numerical evaluation and exiting the commercial application normally. Algorithmic selection and automatic breeding therefore describe demonstrated software functions; they do not mean that an unattended commercial simulation service has been qualified.</p><p>Independent review checked both the result admission and subsequent generation advances. Saved states could be replayed to verify that the accepted fitness produced the recorded offspring, rather than a manually preferred replacement.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/evolution-loop-light.svg",
+        "alt": "Source-based process diagram. Selection and breeding are automated; actual commercial evaluations remain supervised. No unaccepted output receives competitive fitness.",
+        "caption": "Source-based process diagram. Selection and breeding are automated; actual commercial evaluations remain supervised. No unaccepted output receives competitive fitness."
+      }
+    },
+    {
+      "title": "What the fitness history actually shows",
+      "text": "The most revealing figure is the real population history. Across the original seed population and its first two evaluated generations, average fitness rises from approximately <strong>8.012 to 8.410 to 8.447 kW</strong>. Each population contains four individuals. The best-so-far line stays flat at approximately <strong>8.491 kW</strong>.</p><p>Those two lines tell different parts of the same story. The selected populations become stronger on average within this experiment, while the historical reference remains the strongest accepted individual at the comparison point. Retaining that elite is useful engineering discipline. It also prevents us from describing a higher population average as a newly discovered engine-power record.</p><p>Neither the rising mean nor the narrowing search establishes convergence to a global optimum. They describe these small populations, in this model, under the tested conditions. More candidates, more generations or a more elaborate graphic would not remove those limits.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/offspring-fitness-dark.svg",
+        "alt": "Five newly evaluated original-branch offspring, on a zero-based kW scale. Dashed marker: retained E05 reference at 10,000 RPM. These are commercial-model results, not physical measurements.",
+        "caption": "Five newly evaluated original-branch offspring, on a zero-based kW scale. Dashed marker: retained E05 reference at 10,000 RPM. These are commercial-model results, not physical measurements."
+      }
+    },
+    {
+      "title": "A third generation, and a separate branch",
+      "text": "The original search automatically bred its third generation after the second was completed. Those offspring have prepared, source-mappable inputs. They have not been commercially evaluated, so they do not yet have accepted power results.</p><p>A separate expanded branch has progressed further than preparation. Its X1_01 candidate completed an independently accepted commercial evaluation on <strong>29 November in Dubai</strong>, returning approximately <strong>8.157 kW at 10,000 RPM</strong>. That is below the retained reference. Its result was ingested into the expanded branch, which then stopped at its generation limit.</p><p>The two histories remain separate. X1_01 is not a completed third-generation result from the original search, and it should not be appended to that graph as though it were. The current reusable reference subset contains <strong>30 accepted observations across 29 configurations</strong>; that is an indexed evidence set, not a census of every historical attempt or a count of physically validated engines."
+    },
+    {
+      "title": "Better questions for the next engine",
+      "text": "The value of this milestone is a more disciplined cycle of proposing, evaluating, checking and evolving. A candidate can underperform and still add useful evidence. An unchanged best can still show that elite preservation is working. Prepared offspring can define the next question without being presented as an answer.</p><p>Wahoo&#x27;s independently developed engine simulator remains a separate workstream. It has not independently reproduced these commercial power observations, and physical engine performance remains unvalidated. The next generation of designs must earn its fitness through accepted evaluation. For now, the search has become genuinely evolutionary—and its strongest result is still the one it started with."
+    }
+  ],
+  "sources": [
+    "Original-branch G0, G1 and G2 fitness histories and result-admission decisions, source-reviewed 29 November 2026. Four-member selected populations reuse historical seeds and elites; all fitness-history points are at 10,000 RPM.",
+    "Separately admitted expanded-branch X1_01 result and capped post-advance state, 29 November Dubai time. It is not an original G3 result.",
+    "Current verified reusable reference subset: 30 modeled observations across 29 configurations. Exact inputs and commercial source files remain private.",
+    "Independent communication review checked source identity, arithmetic, qualifications and final graphics. It is not a new numerical rerun or physical validation."
+  ],
+  "changes": "Published with owner authorization on 29 November 2026. Source-bound numerical and software qualifications are retained. No engineering rerun, physical-validation or completed Digital Twin claim. Earlier related publications remain unchanged except separately dated follow-up links."
+}

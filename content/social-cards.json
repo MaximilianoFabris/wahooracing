@@ -4405,6 +4405,151 @@
           ]
         }
       ]
+    },
+    {
+      "id": "cleo-evolution-rev01",
+      "title": "Engineering evolution",
+      "revision": "Rev01",
+      "posts": [
+        {
+          "title": "Engineering evolution",
+          "caption": "Our engine search now evolves through actual simulation results.\n\nThe algorithm selects parents, combines design variables, introduces mutations and preserves strong candidates. Accepted commercial-model results supply the fitness for the next generation.\n\nTwo original generations have been evaluated. Their selected population averages increased, while the strongest accepted result at the controlled 10,000 RPM comparison point remains 8.491 kW / 11.386 mechanical hp. No new best has been found there.\n\nOriginal G3 is generated but untested. Separately, expanded-branch X1_01 completed an accepted evaluation below the retained reference. The current reusable reference subset contains 30 accepted observations across 29 configurations; it is not a count of physical engines or every historical attempt.\n\nCommercial evaluations were supervised and independently checked. This stream is separate from our independent simulator. These are exploratory numerical outputs, not measured engine power or a global optimum.\n\nFollow the engineering journey.",
+          "id": "CLEO-EVO-01",
+          "format": "Carousel · 6 cards",
+          "hashtags": [
+            "#WahooRacing",
+            "#WahooIntelligence",
+            "#GenerativeDesign",
+            "#TwoStroke",
+            "#ComputationalEngineering"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/cleo-evolution-rev01/EVO-01.png",
+              "alt": "Engineering evolution. Actual original-branch fitness history at 10,000 RPM: the four-member selected population mean changes from 8.012 to 8.410 to 8.447 kW; the retained best stays at 8.491 kW. Counts 4, 6 and 9 are cumulative unique result-backed fitness values. Historical seeds and cached elites are reused. Exploratory commercial simulation, without physical validation. Card 1 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-evolution-rev01/EVO-02.png",
+              "alt": "An explanatory diagram follows selection of parents, crossover and mutation, supervised commercial evaluation, and verified admission before fitness reuse. Elitism preserves a strong accepted candidate. Automatic breeding is distinct from unattended commercial execution. Card 2 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-evolution-rev01/EVO-03.png",
+              "alt": "Zero-based bars show five newly evaluated original-branch offspring at 10,000 RPM: G1_01 8.481, G1_02 8.396, G2_01 8.467, G2_02 8.398, and G2_03 8.433 kW. A dashed marker identifies the retained E05 reference, 8.491 kW. These are modeled outputs, not measured engine power. Card 3 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-evolution-rev01/EVO-04.png",
+              "alt": "Original G3 has three generated offspring and no commercial results. In a separate expanded branch, X1_01 was accepted on 29 November Dubai time at 8.157 kW and 10,000 RPM. That branch reached its generation cap. X1_01 is neither an original G3 result nor a new best. Card 4 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-evolution-rev01/EVO-05.png",
+              "alt": "Large numerical typography shows 30 accepted modeled observations across 29 distinct configurations in the verified reusable reference subset. These are not counts of physical engines or every historical attempt. The broader subset includes different RPM conditions. Card 5 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-evolution-rev01/EVO-06.png",
+              "alt": "A working search, with no new best yet. The retained accepted E05 reference at the controlled 10,000 RPM condition is 8.491 kW or 11.386 mechanical horsepower. This is exploratory modeled output; physical validation and any global optimum remain unproven. Card 6 of 6."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleo-2tlab-rev01",
+      "title": "Building Wahoo 2T Lab",
+      "revision": "Rev01",
+      "posts": [
+        {
+          "title": "Building Wahoo 2T Lab",
+          "caption": "Building our own two-stroke simulator means connecting geometry, thermodynamics, reed motion and traveling exhaust waves—and investigating where the model still falls short.\n\nWahoo 2T Lab brings these tools into an original application under development. Version 0.7 improves wave diagnostics; physical defaults and the optimizer remain unchanged from v0.6.\n\nThe genuine diagnostic history shown here is redrawn from retained model output. It is not measured temperature or an application screenshot. Pipe ranking remains unqualified, only two of seven retained RPM checks pass periodicity, and exhaust thermal closure is unresolved. Physical prediction accuracy has not been validated.\n\nThis is a separate development stream from our accepted commercial-fitness evolutionary studies. The progress is in building the tools and making their limits clearer.",
+          "id": "CLEO-LAB-01",
+          "format": "Carousel · 6 cards",
+          "hashtags": [
+            "#WahooRacing",
+            "#TwoStroke",
+            "#EngineSimulation",
+            "#EngineeringDevelopment",
+            "#ComputationalEngineering"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/cleo-2tlab-rev01/LAB-01.png",
+              "alt": "Building Wahoo 2T Lab. Three regional exhaust-duct temperature histories across 100 simulated cycles introduce an independent simulator under development. The source-based curves are diagnostic model outputs with unqualified thermal closure. This is neither a measurement nor an application screenshot. Card 1 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-2tlab-rev01/LAB-02.png",
+              "alt": "Source-based conceptual architecture connects the intake duct and two-mode reed, zero-dimensional crankcase, transfer restriction, zero-dimensional cylinder, and one-dimensional exhaust waves. Cylinder heat input uses prescribed Wiebe combustion. No hardware cutaway, software screenshot or predictive turbulent combustion is implied. Card 2 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-2tlab-rev01/LAB-03.png",
+              "alt": "Why does temperature matter? Three unsmoothed regional model-temperature histories are redrawn against simulated cycle, with degrees Celsius on the vertical axis. Inlet, middle and outlet thirds have different line patterns. Thermal closure remains unqualified; these are not measured or calibrated temperatures. Card 3 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-2tlab-rev01/LAB-04.png",
+              "alt": "Two pass, five still fail. Retained R1 periodicity checks within 60 simulated cycles pass at 9,500 and 10,000 RPM. At 9,000, 10,500 and 12,000 RPM, period-two behavior fails the criterion; 11,000 and 11,500 RPM are irregular and fail. This describes numerical qualification, not an approved operating range or power curve. Card 4 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-2tlab-rev01/LAB-05.png",
+              "alt": "Diagnose before optimizing. Reported pipe-ranking gate scores Q1 10 of 16 and Q4 20 of 23 both remain FAIL. These scores are not counts of physically proven designs. Version 0.7 improves wave diagnosis while physical defaults and the optimizer remain unchanged; pipe ranking is unqualified. Card 5 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-2tlab-rev01/LAB-06.png",
+              "alt": "From equations to physical proof. Next evidence needs are defensible thermal inputs, broader numerical convergence, and comparison with real measurements. Wahoo 2T Lab remains a separate independent-software workstream without physically validated engine predictions. Card 6 of 6."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cleo-cfd-rev01",
+      "title": "Inside Wahoo CFD",
+      "revision": "Rev01",
+      "posts": [
+        {
+          "title": "Inside Wahoo CFD",
+          "caption": "Engineering progress includes making the evidence easier to follow.\n\nThe initial Wahoo CFD evidence-browser prototype organizes existing OpenFOAM research: reports, hull-motion histories, forces and genuine saved surface fields. Its stored index covers 68 evidence packages across nine case and archive categories—about 8.44 GB of logical existing records. This includes preparation, historical geometry and failures; it is not nine completed simulations.\n\nThe imagery is historical H0-CFD-002: prescribed 20 km/h inflow, free heave and pitch, constrained surge, no rider and no jet thrust. The final saved state is approximately 1.50 seconds after release. The motion was still transient; physical validation is not established by this release. The motion excerpt uses decimated original samples and can miss peaks.\n\nThis software milestone does not establish stable trim, a faster hull, or an autonomous optimizer. A connected Wahoo Digital Twin remains a development vision.",
+          "id": "CLEO-CFD-01",
+          "format": "Carousel · 6 cards",
+          "hashtags": [
+            "#WahooRacing",
+            "#WahooIntelligence",
+            "#CFD",
+            "#OpenFOAM",
+            "#Hydrodynamics",
+            "#EngineeringDevelopment"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/cleo-cfd-rev01/CFD-01.png",
+              "alt": "Beneath the surface. An original historical H0-CFD-002 free-surface rendering at alpha.water 0.5 is colored by speed, retaining its 0 to 7 metres-per-second legend. Scenario: 20 km/h inflow, free heave and pitch, constrained surge, no rider or jet thrust. The final saved transient is not stable trim, a new run or an app screenshot. Card 1 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-cfd-rev01/CFD-02.png",
+              "alt": "Pressure has a pattern. The original historical hull-underside pressure field retains its colors and legend from minus 2,000 to 6,000 pascals. Pressure uses saved p and its original reference. This provisional 20 km/h snapshot establishes neither a validated pressure measurement nor a winning hull. Card 2 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-cfd-rev01/CFD-03.png",
+              "alt": "Follow the hull. Separate panels plot heave relative to the initial center of gravity in millimetres and absolute bow-up pitch in degrees against elapsed release time. There are 301 selected original rows: every hundredth accepted sample plus the endpoint, with straight joins and no smoothing. Decimation can miss peaks. The historical transient is not a stability assessment. Card 3 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-cfd-rev01/CFD-04.png",
+              "alt": "The wake is evidence. Original historical H0-CFD-002 speed at the y equals zero centerplane retains its scientific colors and 0 to 7 metres-per-second legend. The saved state is approximately 1.50 seconds after release and remains transient. It does not prove stable trim, a faster hull or physical validation. Card 4 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-cfd-rev01/CFD-05.png",
+              "alt": "Research, connected. Category bars sum to 68 evidence packages across nine case and archive categories in the stored 29 November Dubai index. Counts include programme records, preparation, historical geometry, failures and an archive tar. They are not nine completed CFD runs or a fully hashed archive. Card 5 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/cleo-cfd-rev01/CFD-06.png",
+              "alt": "One board, connected questions. A conceptual Digital Twin roadmap links engine, exhaust, hull CFD, jet pump and propulsion around Wahoo Intelligence. Dashed lines show intended integration, which is not yet complete. The new CFD application is an evidence browser, not a solver controller or optimizer. Card 6 of 6."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

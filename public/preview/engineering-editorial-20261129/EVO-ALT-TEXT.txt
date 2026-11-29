@@ -1,0 +1,17 @@
+EVO-01.png
+Engineering evolution. Actual original-branch fitness history at 10,000 RPM: the four-member selected population mean changes from 8.012 to 8.410 to 8.447 kW; the retained best stays at 8.491 kW. Counts 4, 6 and 9 are cumulative unique result-backed fitness values. Historical seeds and cached elites are reused. Exploratory commercial simulation, without physical validation. Card 1 of 6.
+
+EVO-02.png
+An explanatory diagram follows selection of parents, crossover and mutation, supervised commercial evaluation, and verified admission before fitness reuse. Elitism preserves a strong accepted candidate. Automatic breeding is distinct from unattended commercial execution. Card 2 of 6.
+
+EVO-03.png
+Zero-based bars show five newly evaluated original-branch offspring at 10,000 RPM: G1_01 8.481, G1_02 8.396, G2_01 8.467, G2_02 8.398, and G2_03 8.433 kW. A dashed marker identifies the retained E05 reference, 8.491 kW. These are modeled outputs, not measured engine power. Card 3 of 6.
+
+EVO-04.png
+Original G3 has three generated offspring and no commercial results. In a separate expanded branch, X1_01 was accepted on 29 November Dubai time at 8.157 kW and 10,000 RPM. That branch reached its generation cap. X1_01 is neither an original G3 result nor a new best. Card 4 of 6.
+
+EVO-05.png
+Large numerical typography shows 30 accepted modeled observations across 29 distinct configurations in the verified reusable reference subset. These are not counts of physical engines or every historical attempt. The broader subset includes different RPM conditions. Card 5 of 6.
+
+EVO-06.png
+A working search, with no new best yet. The retained accepted E05 reference at the controlled 10,000 RPM condition is 8.491 kW or 11.386 mechanical horsepower. This is exploratory modeled output; physical validation and any global optimum remain unproven. Card 6 of 6.

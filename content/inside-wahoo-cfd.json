@@ -1,0 +1,83 @@
+{
+  "slug": "inside-wahoo-cfd",
+  "title": "Inside Wahoo CFD: engineering the board beneath the surface",
+  "summary": "The initial Wahoo CFD evidence browser connects existing hull research, motion histories and genuine flow fields—with their qualifications intact.",
+  "date": "2026-11-29",
+  "dateLabel": "29 Nov 2026 · initial evidence browser / historical CFD context",
+  "status": "published",
+  "revision": "CLEO EDITORIAL / REV01 / OWNER-APPROVED WEBSITE RELEASE",
+  "type": "Engineering development",
+  "evidence": "Initial evidence-browser software · historical provisional CFD · no physical validation",
+  "systems": [
+    "hull"
+  ],
+  "publicationSequence": 1,
+  "hero": "engineering/cleo-editorial-20261129/inside-wahoo-cfd-wide.png",
+  "heroAlt": "Original historical H0-CFD-002 water interface, alpha.water = 0.5, colored by speed in m/s with original legend. Final release-relative time τ = 1.499980918532212 s. Scenario: 20 km/h inflow, free heave/pitch, surge constrained, no rider or jet thrust. Provisional and still transient.",
+  "heroCaption": "Original historical H0-CFD-002 water interface, alpha.water = 0.5, colored by speed in m/s with original legend. Final release-relative time τ = 1.499980918532212 s. Scenario: 20 km/h inflow, free heave/pitch, surge constrained, no rider or jet thrust. Provisional and still transient.",
+  "thumbnail": "engineering/cleo-editorial-20261129/inside-wahoo-cfd-16x9.png",
+  "thumbnailAlt": "Original historical H0-CFD-002 water interface, alpha.water = 0.5, colored by speed in m/s with original legend. Final release-relative time τ = 1.499980918532212 s. Scenario: 20 km/h inflow, free heave/pitch, surge constrained, no rider or jet thrust. Provisional and still transient.",
+  "sections": [
+    {
+      "title": "The development milestone",
+      "text": "A simulation produces more than a picture of water flowing around a hull. It produces a history: forces, motion, pressure, solver behavior, checkpoints and decisions about which results can be trusted. Keeping those records connected is part of the engineering.</p><p>The first Wahoo CFD application brings that existing evidence into a dedicated browser. Developed by Claude around our OpenFOAM research, the initial release organizes reports, numerical histories and exported three-dimensional surfaces so that an engineering question can be followed back to its source.</p><p>This is a software milestone. It does not introduce a newly validated hull, a faster board or a completed autonomous CFD design system. Its purpose is to make the work we have already done easier to inspect, compare and understand. ",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/Free_surface.png",
+        "alt": "Original historical H0-CFD-002 water interface, alpha.water = 0.5, colored by speed in m/s with original legend. Final release-relative time τ = 1.499980918532212 s. Scenario: 20 km/h inflow, free heave/pitch, surge constrained, no rider or jet thrust. Provisional and still transient.",
+        "caption": "Original historical H0-CFD-002 water interface, alpha.water = 0.5, colored by speed in m/s with original legend. Final release-relative time τ = 1.499980918532212 s. Scenario: 20 km/h inflow, free heave/pitch, surge constrained, no rider or jet thrust. Provisional and still transient."
+      }
+    },
+    {
+      "title": "Making a research archive usable",
+      "text": "The initial index covers 68 evidence packages across nine case and archive categories: approximately 8.44 GB of existing engineering records. That includes simulation outputs, preparation, historical geometry analysis, coordination records, unsuccessful attempts and an archived inactive solver tree. Nine categories therefore does not mean nine completed simulations.</p><p>Preserving that distinction matters. An abandoned attempt and an accepted numerical interval can both belong in the archive, but they cannot carry the same evidential weight. Wahoo CFD quotes package statuses with their source files and provides a curated history of the early hull cases, including stops and failures alongside completed work.</p><p>The prototype includes a case browser, plots of forces and motion, comparisons between series, engineering exports and a viewer for previously exported surface fields. Source references and file hashes help keep a chart connected to the record behind it. The release report also describes checks that the archive remained unchanged during its development. Those checks had different scopes; they were not a fresh SHA-256 verification of every byte in the archive.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/evidence-index-light.svg",
+        "alt": "The stored 29 November Dubai inventory contains 68 packages in nine case and archive categories, including programme records, historical geometry, preparation and failures. It is not nine completed CFD runs.",
+        "caption": "The stored 29 November Dubai inventory contains 68 packages in nine case and archive categories, including programme records, historical geometry, preparation and failures. It is not nine completed CFD runs."
+      }
+    },
+    {
+      "title": "What the hull histories show",
+      "text": "Our historical H0-CFD-002 study provides a useful example of why connected evidence matters. It allowed the hull to move vertically and rotate in pitch while holding other motions constrained, under prescribed inflow corresponding to 20 km/h. The modeled condition included no rider and no jet thrust.</p><p>Heave describes the hull&#x27;s vertical movement relative to its release position. Pitch describes its bow-up attitude. Plotting them together shows that the hull&#x27;s position and attitude evolve over time; adding their rates and the corresponding forces helps explain why a position can continue changing even when a load changes direction.</p><p>The accepted historical record extends to approximately 1.50 seconds after release—an actual final relative time of 1.4999809185 seconds. It contains 29,908 accepted synchronized samples, with abandoned samples excluded. The calculation completed normally, yet the motion remained a transient with a migrating mean and an unfinished heave rebound. Normal completion describes numerical execution. It does not establish stable running trim or physical validation.</p><p>These histories have already informed earlier Wahoo Journal articles. Here they illustrate what the new browser brings together; they are not being presented as new November simulation results.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/cfd-motion-dark.svg",
+        "alt": "Presentation redraw of 301 original rows, every 100th accepted sample plus the endpoint, from 29,908 samples. Heave is relative to initial CG; pitch is absolute bow-up. Straight joins do not imply smoothing; decimation can miss peaks and cannot establish extrema, damping or stable trim.",
+        "caption": "Presentation redraw of 301 original rows, every 100th accepted sample plus the endpoint, from 29,908 samples. Heave is relative to initial CG; pitch is absolute bow-up. Straight joins do not imply smoothing; decimation can miss peaks and cannot establish extrema, damping or stable trim."
+      }
+    },
+    {
+      "title": "Reading the surface fields",
+      "text": "The accompanying images are genuine historical Wahoo simulation exports from the final saved CFD-002 checkpoint. They are not generic flow illustrations or screenshots of the new application.</p><p>The free-surface view represents the modeled water–air interface and colors it by simulated velocity magnitude. The underside view colors the hull by saved pressure, in pascals, using the recorded pressure reference. A center-plane view shows the surrounding velocity field.</p><p>Together, these views provide spatial context for the motion and load histories. They help engineers investigate where flow features appear and what further evidence a particular explanation would need. A compelling pressure image alone cannot demonstrate mesh independence, identify a validated wetted support area or establish which hull is better. The original numerical results remain provisional, without physical validation established by this release.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/Hull_pressure.png",
+        "alt": "Original saved hull pressure p in Pa, with its saved pressure reference and unaltered −2,000 to 6,000 Pa legend. Historical CFD002 transient, not validated hull superiority.",
+        "caption": "Original saved hull pressure p in Pa, with its saved pressure reference and unaltered −2,000 to 6,000 Pa legend. Historical CFD002 transient, not validated hull superiority."
+      }
+    },
+    {
+      "title": "A first release with clear boundaries",
+      "text": "Wahoo CFD remains an initial prototype. The release report describes synthetic and archive-based software tests, but its author had not yet verified the native Windows window. Live WSL browsing was also untested. The viewer handles exported surfaces rather than complete volume-cell fields, and the application does not yet control solver launches, stops, monitored execution or checkpoint restarts. It does not perform evolutionary CFD optimization.</p><p>Those boundaries define the present achievement: a more coherent way to inspect existing research while retaining its qualifications and provenance.</p><p>The longer-term ambition is a Wahoo Digital Twin environment connecting hull hydrodynamics with engine, exhaust, intake, pump and propulsion behavior. That integration is a development vision. The first Wahoo CFD release contributes an evidence-browser foundation; the fully integrated digital twin is not complete.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/digital-twin-vision-dark.svg",
+        "alt": "Development vision only. Dashed links indicate intended connections among workstreams; a fully integrated Digital Twin has not been demonstrated.",
+        "caption": "Development vision only. Dashed links indicate intended connections among workstreams; a fully integrated Digital Twin has not been demonstrated."
+      }
+    },
+    {
+      "title": "Reading the wake",
+      "text": "The saved centerplane speed field adds spatial context to the transient. Its scientific colors and original 0–7 m/s scale are retained. A compelling field image does not establish stable running trim or a faster hull.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/Wake.png",
+        "alt": "Historical CFD002 speed at centerplane y=0, original 0–7 m/s scale; provisional transient.",
+        "caption": "Historical H0-CFD-002 final saved centerplane speed field. Same 20 km/h, no rider or jet-thrust scenario; not a newly computed result or app screenshot."
+      }
+    }
+  ],
+  "sources": [
+    "Wahoo CFD v0.1.0 contributor release report, manifest and stored archive inventory, dated 29 November Dubai time.",
+    "Stored inventory: 68 packages, 16,643 files, 8,442,500,005 logical bytes across nine case and archive categories. Includes historical geometry, protocols, preparation and failures; not nine completed simulations or a complete SHA verification.",
+    "Original historical H0-CFD-002 final saved fields and accepted history: 20 km/h inflow, free heave/pitch, constrained surge, no rider or jet thrust; final release-relative time 1.499980918532212 s.",
+    "Motion presentation uses 301 selected original samples from 29,908 accepted rows. Decimation can miss peaks; no extrema, damping or stability conclusion is derived from it. Native application GUI and live WSL browsing were not verified in the contributor release."
+  ],
+  "changes": "Published with owner authorization on 29 November 2026. Source-bound numerical and software qualifications are retained. No engineering rerun, physical-validation or completed Digital Twin claim. Earlier related publications remain unchanged except separately dated follow-up links."
+}

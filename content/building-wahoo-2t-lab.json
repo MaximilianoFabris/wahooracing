@@ -1,0 +1,61 @@
+{
+  "slug": "building-wahoo-2t-lab",
+  "title": "Building our own two-stroke engine simulator",
+  "summary": "An original two-stroke application connects geometry and numerical models while making unresolved wave, thermal and convergence questions visible.",
+  "date": "2026-11-29",
+  "dateLabel": "29 Nov 2026 · software development and numerical investigation",
+  "status": "published",
+  "revision": "CLEO EDITORIAL / REV01 / OWNER-APPROVED WEBSITE RELEASE",
+  "type": "Engineering development",
+  "evidence": "Contributor software-development evidence · numerical and physical qualification incomplete",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "publicationSequence": 2,
+  "hero": "engineering/cleo-editorial-20261129/building-wahoo-2t-lab-wide.png",
+  "heroAlt": "Explanatory architecture based on present source modules. Transfer passages remain 0D restrictions; combustion is prescribed. This is neither a screenshot nor released hardware geometry.",
+  "heroCaption": "Explanatory architecture based on present source modules. Transfer passages remain 0D restrictions; combustion is prescribed. This is neither a screenshot nor released hardware geometry.",
+  "thumbnail": "engineering/cleo-editorial-20261129/building-wahoo-2t-lab-16x9.png",
+  "thumbnailAlt": "Explanatory architecture based on present source modules. Transfer passages remain 0D restrictions; combustion is prescribed. This is neither a screenshot nor released hardware geometry.",
+  "sections": [
+    {
+      "title": "The development milestone",
+      "text": "A two-stroke engine completes its cycle in a single crankshaft revolution. Within that brief interval, the piston opens and closes ports, the reed valve responds to pressure, fresh charge enters, combustion releases energy and exhaust waves travel through the pipe. Improving one part can change the behavior of everything connected to it.</p><p>Wahoo 2T Lab is our developing application for exploring those interactions. Created through the Claude Code workstream, it brings engine geometry, port timing, exhaust design and original numerical models into a standalone application intended for Windows. Its ambition is to make the relationships inside the engine easier to investigate, while building an independent simulation capability we can inspect and develop.</p><p>The latest release, v0.7.0, dated 28 November 2026, represents progress in understanding an unresolved model discrepancy. It does not introduce a new physical default or an improved engine-performance result. That distinction is central to the engineering story. "
+    },
+    {
+      "title": "From geometry to a connected cycle",
+      "text": "The application includes project revisions, parameter editing, port-area calculations, expansion-chamber geometry, engineering plots and exports. These tools connect the shape of an engine and its exhaust to the quantities a simulation needs.</p><p>Its cycle model combines two forms of numerical description. The cylinder and crankcase are represented as volumes with changing mass and energy. Intake and exhaust ducts are divided along their length, allowing pressure waves to travel and reflect. Engineers call this a coupled 0D/1D model: some components describe a whole volume, while others resolve changes along a duct.</p><p>A prescribed heat-release law represents combustion. A two-mode beam model represents the reed petal&#x27;s motion. Gas flows connect the components over successive engine cycles. This is implemented software with retained numerical checks, although important simplifications remain. Transfer passages, for example, are currently represented as flow restrictions rather than ducts with their own wave dynamics.</p><p>The application also includes evolutionary exploration. Selection, crossover, mutation and elitism produce successive candidate populations, with checkpoints and a history of fitness. A simulation can supply the score. That loop demonstrates a useful software capability; its design recommendations can only become trustworthy within the demonstrated limits of the model providing those scores.</p><p>This standalone workstream is separate from Wahoo&#x27;s evolutionary experiments using independently admitted EngMod2T calculations. Results and acceptance from one cannot be transferred automatically to the other.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/coupled-architecture-light.svg",
+        "alt": "Explanatory architecture based on present source modules. Transfer passages remain 0D restrictions; combustion is prescribed. This is neither a screenshot nor released hardware geometry.",
+        "caption": "Explanatory architecture based on present source modules. Transfer passages remain 0D restrictions; combustion is prescribed. This is neither a screenshot nor released hardware geometry."
+      }
+    },
+    {
+      "title": "Following a discrepancy",
+      "text": "Exhaust design is especially demanding because a pressure wave must return at a useful moment in the cycle. Its timing and strength depend on geometry, gas state and the engine&#x27;s response. A plausible-looking trace alone cannot establish that a model will rank different pipes correctly.</p><p>Earlier work identified a missing exhaust passage in the wave path. The latest investigation went further: it aligned the definitions of outgoing and returning waves, compared numerical reflection behavior with a separate reference calculation, and examined how the cylinder and pipe respond when driven separately.</p><p>The contributor&#x27;s investigation found that each component could reproduce the direction of one pipe comparison when supplied with the corresponding commercial-reference state. Connected together, the original model settled into a weaker-wave state and lost that ranking. The discrepancy was associated with cylinder pressure during scavenging and showed a strong sensitivity to the exhaust-gas temperature calculation.</p><p>That narrows the engineering question. It does not settle it. Changing a diagnostic heat-transfer multiplier could change the direction of the pipe result, but the multiplier was not adopted. Choosing a value to match another program would not establish that the underlying thermal model represents the real Wahoo engine.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/thermal-diagnostic-dark.svg",
+        "alt": "Three regional duct-temperature histories from 100 retained simulated cycles. No smoothing, calibration or physical measurement. Exhaust thermal closure remains unqualified.",
+        "caption": "Three regional duct-temperature histories from 100 retained simulated cycles. No smoothing, calibration or physical measurement. Exhaust thermal closure remains unqualified."
+      }
+    },
+    {
+      "title": "Showing the unfinished work",
+      "text": "The retained diagnostic history provides a useful illustration: modeled duct temperatures continue changing over many cycles. A graph of that history shows what the software calculated. It is not a measurement of an operating engine, and it does not qualify the heat-transfer assumptions.</p><p>Convergence also remains incomplete. The current seven-speed periodicity check passes at two tested speeds. The other five require further investigation. This numerical check does not select Wahoo&#x27;s operating speed or prove that the real engine behaves in the same way.</p><p>Pipe-geometry ranking remains unqualified, and the application should not yet guide pipe optimization as a reliable predictor. Reed forcing, discharge coefficients and thermal behavior also retain important uncertainties. Commercial comparisons help expose those questions; they do not provide physical validation. No Wahoo 2T Lab engine prediction has yet been validated against physical measurements.</p><p>Building the application and finding where its predictions fail are both meaningful progress. The next useful gains must connect numerical behavior to defensible physical inputs, including exhaust-gas and wall-temperature evidence. Wahoo 2T Lab makes that investigation more accessible: the geometry, assumptions, calculations and unresolved questions can be examined together.</p><p>The figures here are presentation redraws of retained numerical diagnostics. A current native application window was not independently observed for this review; none of these images is presented as an application screenshot.",
+      "figure": {
+        "image": "engineering/cleo-editorial-20261129/rpm-qualification-light.svg",
+        "alt": "Retained R1 periodicity checks: two of seven speeds pass within 60 cycles. These numerical statuses do not define an approved operating range or engine power curve.",
+        "caption": "Retained R1 periodicity checks: two of seven speeds pass within 60 cycles. These numerical statuses do not define an approved operating range or engine power curve."
+      }
+    }
+  ],
+  "sources": [
+    "Wahoo 2T Lab v0.7.0 contributor engineering report and functional register, release dated 28 November 2026.",
+    "Retained 100-cycle regional duct-temperature diagnostics and seven-speed R1 periodicity qualification table. No source code or private native geometry is released.",
+    "Physical defaults and optimizer remain unchanged from v0.6. Pipe ranking, broad RPM convergence and exhaust thermal closure remain unqualified.",
+    "The source/claim review did not establish native Windows runtime or independently accept the standalone physics. Figures are presentation redraws, not app screenshots or physical measurements."
+  ],
+  "changes": "Published with owner authorization on 29 November 2026. Source-bound numerical and software qualifications are retained. No engineering rerun, physical-validation or completed Digital Twin claim. Earlier related publications remain unchanged except separately dated follow-up links."
+}

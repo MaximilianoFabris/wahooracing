@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "owner_authorized_website_release": true,
+  "new_journal_articles": 3,
+  "new_carousels": 3,
+  "exact_original_cards": 18,
+  "new_curated_activity_milestones": 6,
+  "prior99PositionsPreserved": true,
+  "prior96MilestonesPreserved": true,
+  "sourceAssetsHashMatch": true,
+  "privateEngineeringCodeAndReviewBundleExcluded": true,
+  "socialAccountPostingOrScheduling": false,
+  "browserChecks": 24,
+  "withdrawnJuventudeExcluded": true,
+  "ownerInstruction": "please deploy all",
+  "ownerApprovalDate": "2026-11-29",
+  "publicationScope": "Website Journal, social gallery, six curated milestones and collection downloads. No social-account posting or scheduling.",
+  "sourceReview": "Leo and Isaac source/claim reviews; contributor software remains qualified as developing.",
+  "rollback": "Revert this release commit through the normal production branch; preserve prior historical content and withdrawn assets."
+}

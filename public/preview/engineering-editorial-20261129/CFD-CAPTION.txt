@@ -1,0 +1,9 @@
+Engineering progress includes making the evidence easier to follow.
+
+The initial Wahoo CFD evidence-browser prototype organizes existing OpenFOAM research: reports, hull-motion histories, forces and genuine saved surface fields. Its stored index covers 68 evidence packages across nine case and archive categories—about 8.44 GB of logical existing records. This includes preparation, historical geometry and failures; it is not nine completed simulations.
+
+The imagery is historical H0-CFD-002: prescribed 20 km/h inflow, free heave and pitch, constrained surge, no rider and no jet thrust. The final saved state is approximately 1.50 seconds after release. The motion was still transient; physical validation is not established by this release. The motion excerpt uses decimated original samples and can miss peaks.
+
+This software milestone does not establish stable trim, a faster hull, or an autonomous optimizer. A connected Wahoo Digital Twin remains a development vision.
+
+#WahooRacing #WahooIntelligence #CFD #OpenFOAM #Hydrodynamics #EngineeringDevelopment
