@@ -2431,6 +2431,12 @@
       "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/exports/R20-06.png",
       "bytes": 86399,
       "sha256": "ee85fe0e8aaf4711e60fd04a25c9dddad0caca4626404ddf19528265d47c5790"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hp-journey-rev01/HP-JOURNEY.png",
+      "source": "Social_Media/Instagram/HP_Journey_Rev01_20261129/exports/HP-JOURNEY.png",
+      "bytes": 103808,
+      "sha256": "7b5fea37bc46368de9ef1d52e929265a5758d21ad588c1ba8c071ea7938765a2"
     }
   ],
   "sources": [
@@ -2756,11 +2762,16 @@
     },
     {
       "batch": "r20-architecture-rev01",
-      "source": "Social_Media/Instagram/R20_Architecture_Rev02_20261129/release/CAMPAIGNS_PUBLIC.json",
-      "sha256": "a0a0c0d1fffdac1f017375f66c4bc5a663c644d9f7e10c8b7cde272d728607e0"
+      "source": "Social_Media/Instagram/HP_Journey_Rev01_20261129/release/R20_HISTORICAL_CARDS_PUBLIC.json",
+      "sha256": "03de73925a6baf066dc61b078bb7e51faf50d0b43b8b5cc54cc491a9c84f9382"
+    },
+    {
+      "batch": "hp-journey-rev01",
+      "source": "Social_Media/Instagram/HP_Journey_Rev01_20261129/release/CAMPAIGN_PUBLIC.json",
+      "sha256": "b05d8c0074e94c21c7ed8fa1e142ddc04b5da2b9d9662671557a8ff35ef3767d"
     }
   ],
-  "projectionSha256": "631bc5a244bdaf49e5f6680415639a5614fc51d63f89a206bfc27a3f216b65ce",
+  "projectionSha256": "fc1255c2fe96a1a6a615f17fa60bea8ec55799bfc0d90137458c0fddfadf41b5",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",

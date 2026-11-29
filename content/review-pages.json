@@ -16,7 +16,7 @@
       "id": "social-cards",
       "title": "Social cards",
       "url": "/preview/social-cards/",
-      "description": "Browse 104 posts and 352 active cards. Each complete post or carousel keeps its unique publishing number. Download PNGs and copy captions with hashtags.",
+      "description": "Browse 105 posts and 353 active cards. Each complete post or carousel keeps its unique publishing number. Download PNGs and copy captions with hashtags.",
       "publication": "published",
       "version": "Publishing sequence · Rev16",
       "evidence": "Draft artwork and copy",
@@ -69,6 +69,18 @@
       "publication": "published",
       "visual": "social-cards",
       "image": "/preview/social-cards/images/r20-architecture-rev02/R20-MAIN.png"
+    },
+    {
+      "id": "hp-progress",
+      "title": "Power. In progress.",
+      "url": "/preview/hp-progress/",
+      "description": "A source-backed graph from the first Wahoo runs to the latest R20 output.",
+      "version": "29 November 2026 / Rev01",
+      "evidence": "Earlier exploratory EngMod2T outputs; R20 limited output with model warnings. No physical validation.",
+      "scope": "Website preparation/downloads. No social-account posting.",
+      "publication": "published",
+      "visual": "social-cards",
+      "image": "/preview/social-cards/images/hp-journey-rev01/HP-JOURNEY.png"
     }
   ]
 }

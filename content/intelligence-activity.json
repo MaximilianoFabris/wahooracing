@@ -1395,9 +1395,9 @@
         "isaac"
       ],
       "status": "in-progress",
-      "title": "R20 diagnostic result reviewed; numerical admission remains on HOLD",
-      "summary": "R20-01 completed normally and reported 24.83 mechanical hp at 10,000 RPM from EngMod2T. The result remains an unadmitted diagnostic: the output-format compatibility proposal has not been applied, scavenging/model warnings remain unresolved, and neither the 20 nor the 25 hp milestone has been admitted. Physical validation and installed packaging are unqualified.",
-      "evidence": "Source-bound diagnostic review · numerical HOLD · no supplemental acceptance or physical validation"
+      "title": "R20 saved output separately adjudicated; model warnings remain",
+      "summary": "After the original strict output check remained on HOLD, the owner-approved case-specific format amendment was applied to the same saved R20-01 run. Independent review confirmed the limited classification “numerical output with model warnings,” retaining 24.83 mechanical hp at 10,000 RPM. No new numerical run occurred. Ordinary accepted-stage counts remain 30 observations across 29 configurations; the supplemental record is separate. Scavenging/model warnings, physical validation and installed packaging remain unresolved. Neither 20 hp nor 25 hp is an admitted performance milestone.",
+      "evidence": "Separately adjudicated numerical output with model warnings · not ordinary performance acceptance or physical validation"
     }
   ]
 }
