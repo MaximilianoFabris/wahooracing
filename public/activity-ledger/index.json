@@ -1,8 +1,8 @@
 {
   "schema": "wahoo.activity-public/1",
-  "generatedAt": "2026-11-30T14:55:15.757496Z",
-  "historySyncedAt": "2026-11-30T14:55:13.547999Z",
-  "totalEvents": 80505,
+  "generatedAt": "2026-11-30T15:10:15.086163Z",
+  "historySyncedAt": "2026-11-30T15:10:13.038907Z",
+  "totalEvents": 80610,
   "coverage": {
     "label": "Recovered activity, with known history gaps",
     "limitations": [
@@ -12,7 +12,7 @@
       "Unknown dates and unrecorded roles remain explicitly unknown. Dates from chat turns are labelled as turn start.",
       "Available local histories are collected automatically. Missing or cloud-only history is not automatically retrieved."
     ],
-    "localSessions": 223,
+    "localSessions": 224,
     "cloudRecovery": "Limited accessible conversation window; older history may be unavailable."
   },
   "agents": [
@@ -102,9 +102,9 @@
   "months": [
     {
       "id": "2026-11",
-      "count": 55159,
+      "count": 55264,
       "url": "/activity-ledger/2026-11.json",
-      "sha256": "92d5849619cbdd419f98304b5c1b758df9ca8548c2ca2f46c0cc7b0de79a8966"
+      "sha256": "1f8da552ed5ab67af78429f6c7b951426e2a209321d6bc1d1c1f753aaa3da8d8"
     },
     {
       "id": "2026-10",
