@@ -5,6 +5,7 @@ const labels={'completed':'Completed','in-progress':'In progress','planned':'Pla
 const activityAgents=[...agents,{id:'claude',name:'Claude Code'}];
 const agentName=id=>activityAgents.find(agent=>agent.id===id)?.name??id;
 const related={
+ 'r20-pipe104-review-20261130':[['beyond-28-hp','Read Beyond 28 HP']],
  'r20-diagnostic-review-20261129':[['beyond-port-timing','Read the qualified R20 development story']],
  'cleo-evo-algorithm-20261126':[['engineering-evolution','Read the engineering story']],
  'cleo-evo-g1-20261128':[['engineering-evolution','Read the engineering story']],

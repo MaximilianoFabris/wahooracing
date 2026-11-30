@@ -1,0 +1,15 @@
+From 11.39 to 28.73 mechanical hp, at approximately 125 cc.
+
+Our latest EngMod2T commercial simulation results explore what happens when cylinder architecture and expansion-chamber tuning are developed as one system.
+
+The highest reported output among these six reviewed points is 28.73 hp at 10,500 RPM. The comparison with E05 spans architecture, pipe and operating-point changes; it does not isolate the gain from any one feature.
+
+The five R20-family points are numerical outputs with model warnings. E05 is an accepted exploratory model point. None is a physically validated engine or dynamometer result.
+
+Our next numerical target is 30 hp, with 35 hp as a stretch objective. A proposed main-exhaust-plus-two-auxiliary architecture is a separate, unevaluated candidate; it has no power result.
+
+The images use preliminary Wahoo CAD and clearly identified explanatory references, not a finished production engine. Our independent simulation environment is also in development; it did not generate these commercial results.
+
+Explore the engineering story at wahooracing.com.
+
+#WahooRacing #TwoStroke #EngineDevelopment #ComputationalEngineering #MotorsportEngineering

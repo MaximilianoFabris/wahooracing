@@ -1,0 +1,93 @@
+{
+  "slug": "beyond-28-hp",
+  "title": "Beyond 28 HP: Rethinking the Two-Stroke Engine",
+  "summary": "How cylinder architecture, gas exchange and exhaust-wave tuning are changing the modeled response of Wahoo’s 125 cc engine. The latest 28.73 mechanical hp result retains model warnings; physical validation remains ahead.",
+  "date": "2026-11-30",
+  "dateLabel": "30 Nov 2026 · commercial numerical results with model warnings",
+  "status": "published",
+  "revision": "BEYOND28 / REV01",
+  "type": "Engineering development",
+  "evidence": "EngMod2T numerical outputs with model warnings · no physical validation",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "publicationSequence": 5,
+  "hero": "engineering/beyond28-rev01/journal-hero-wide.png",
+  "heroAlt": "Current source-supported Wahoo mechanical context, art-directed in graphite and blue. Partial preliminary CAD; R20 cylinder and transfer passages are not spatially represented.",
+  "heroCaption": "Actual supported preliminary CAD only, rendered in Blender. Visualization finishes are illustrative. This is not a complete R20 engine or manufacturing release.",
+  "thumbnail": "engineering/beyond28-rev01/journal-thumbnail.png",
+  "thumbnailAlt": "Actual partial Wahoo CAD study; cylinder geometry unresolved.",
+  "sections": [
+    {
+      "title": "A stronger modeled response",
+      "text": "Wahoo’s latest commercial engine calculation reports <strong>28.73 mechanical horsepower at 10,500 RPM</strong>, from approximately <strong>124.817 cc</strong>. It is the strongest result among the six development points presented here. The bore remains 54 mm and the stroke 54.5 mm. The progress has come through a broader cylinder architecture, exhaust-length comparisons and a change in operating point, rather than increased displacement.</p><p>The evidence qualification belongs beside the number: <strong>commercial numerical output with model warnings; physical validation pending</strong>. The R20-family results have been independently reviewed within the specific class <span style=\"overflow-wrap:anywhere\">FORMAT_COMPATIBLE_NUMERICAL_OUTPUT_WITH_MODEL_WARNINGS</span>. That is a usable, qualified numerical record—not a dynamometer result, a production rating or ordinary accepted performance-stage evidence.</p><p>The latest point reports <strong>21.423147 kW net power and 19.483427 N·m torque</strong>. Compared with the earlier E05 result at 10,000 RPM, modeled net power is approximately <strong>152.3% higher</strong>. That comparison spans architecture, pipe geometry and operating conditions. It does not assign the whole increase to one modification."
+    },
+    {
+      "title": "An engine is an interconnected system",
+      "text": "Our earlier E05 configuration produced <strong>11.39 mechanical hp at 10,000 RPM</strong>, an independently admitted exploratory EngMod2T result. It showed a useful improvement within a controlled family of port configurations, but it did not define the engine’s final potential.</p><p>In a two-stroke, the piston controls connections between the cylinder, transfer passages and exhaust. Changing an opening changes more than the duration printed in a table: it can alter exposed area, pressure relationships, the time available for gas exchange and how the cylinder interacts with the exhaust. Geometry, gas state and timing have to be considered together.</p><p>Wahoo’s evolutionary studies continue to provide a traceable way to explore supported variables using actual simulation fitness. The R20 architecture and subsequent pipe comparisons were separately prepared engineering candidates. They were not autonomous discoveries by the genetic algorithm. The programme gains from both approaches without treating them as the same achievement."
+    },
+    {
+      "title": "Rethinking the cylinder",
+      "text": "R20 retains E05’s nominal 54 mm bore, 54.5 mm stroke and 102 mm connecting rod, while adopting <strong>five transfer windows in three native groups: 2 + 2 + 1</strong>. Its exhaust is a <strong>194° bridged configuration</strong> connected to the complete reference exhaust definition.</p><p>The bridge divides parts of the exhaust opening; its overall span must not be drawn as one uninterrupted window. The five transfers also carry source-defined descriptions rather than five interchangeable rectangular holes. Functional graphics can make the architecture understandable, while preliminary CAD shows only the geometry it actually supports. Neither constitutes a released manufacturing port map.</p><p>The modeled exhaust opens at <strong>83° after top dead centre</strong> and closes at <strong>277°</strong>. The first transfer pair opens at <strong>113.5°</strong>; the other groups open at <strong>115°</strong>. This leaves an initial interval for exhaust blowdown before the first transfer windows open. Engineers consider both the available time and the changing opening area—the principle behind blowdown time-area.</p><p>Our exact native effective areas and group aggregation remain qualified by unresolved interpretation limits. A larger-looking opening is not, by itself, proof of improved real flow, and a geometric area should not silently become a calibrated flow capacity.",
+      "figure": {
+        "image": "engineering/beyond28-rev01/03_bore.png",
+        "alt": "Actual supported partial piston crown with a plain 54 mm bore and 54.5 mm stroke reference. This is a dimensional schematic, not a complete R20 cylinder or spatial port map.",
+        "caption": "Actual supported partial piston crown with a plain 54 mm bore and 54.5 mm stroke reference. This is a dimensional schematic, not a complete R20 cylinder or spatial port map."
+      }
+    },
+    {
+      "title": "Why the exhaust is part of the engine",
+      "text": "An expansion chamber is much more than a route for spent gas. In general two-stroke gas dynamics, pressure disturbances travel through the exhaust and reflect as its cross-section changes. Expansion regions can help create a lower-pressure response; a returning compression wave can influence exchange near the end of the open-port period. Whether those effects are useful depends on their timing, strength and the cylinder’s state.</p><p>That is the engineering principle. Establishing the mechanism in a particular calculation requires more than an attractive wave sketch or a single pressure peak.</p><p>The controlled PIPE102 and PIPE104 variants increase <strong>seven main-section axial lengths by 2% and 4%</strong>, respectively, relative to the R20 reference. Diameters and the three tail sections remain unchanged. PIPE104’s listed main lengths total <strong>820.56 mm</strong>, with a further <strong>320 mm</strong> of listed tail sections. This is a straight numerical section definition, not verified routing through the board or an installed centreline measurement. E05’s separate 81 mm passage is not appended to it.</p><p>At 10,000 RPM, PIPE102 reports <strong>25.98 hp</strong>, followed by <strong>26.82 hp</strong> for PIPE104. The second increment is smaller, although output continues upward across these tested lengths. That does not establish an optimum or justify extending the trend indefinitely.",
+      "figure": {
+        "image": "engineering/beyond28-rev01/exhaust-reference-web.svg",
+        "alt": "Actual supported mechanical context beside a source-derived, unfolded PIPE104 section reference at uniform scale. The arrangement is explanatory and does not establish installed routing or a physical connection.",
+        "caption": "Actual supported mechanical context beside a source-derived, unfolded PIPE104 section reference at uniform scale. The arrangement is explanatory and does not establish installed routing or a physical connection."
+      }
+    },
+    {
+      "title": "Six points, with their conditions visible",
+      "text": "<table><thead><tr><th>Configuration</th><th>Operating speed</th><th>Mechanical hp</th><th>Evidence class</th></tr></thead><tbody><tr><td>E05</td><td>10,000 RPM</td><td>11.39</td><td>Accepted exploratory commercial result</td></tr><tr><td>R20 reference</td><td>10,000 RPM</td><td>24.83</td><td>Numerical output with model warnings</td></tr><tr><td>PIPE102</td><td>10,000 RPM</td><td>25.98</td><td>Numerical output with model warnings</td></tr><tr><td>PIPE104</td><td>10,000 RPM</td><td>26.82</td><td>Numerical output with model warnings</td></tr><tr><td>PIPE102</td><td>10,500 RPM</td><td>28.38</td><td>Numerical output with model warnings</td></tr><tr><td>PIPE104</td><td>10,500 RPM</td><td>28.73</td><td>Numerical output with model warnings</td></tr></tbody></table><p>These are discrete evaluated configurations, not a complete power curve. A common zero baseline makes the comparison honest, while explicit RPM and evidence labels prevent unlike points from appearing interchangeable.</p><p>The latest matched-speed comparison is particularly useful: at 10,500 RPM, PIPE104 reports approximately <strong>1.23% more net power than PIPE102</strong> under the same inherited schedules. Against PIPE104 at 10,000 RPM, the increase is approximately <strong>7.12%</strong>, but that comparison changes speed and the existing ignition, combustion-duration and prescribed thermal schedules together. It does not isolate a pure RPM effect or identify the engine’s peak-power speed.",
+      "figure": {
+        "image": "engineering/beyond28-rev01/performance-chart-transparent-on-dark.svg",
+        "alt": "Six discrete reviewed operating points with a common zero baseline, explicit RPM values and distinct evidence classes. E05 is exploratory; five R20-family outputs retain model warnings. No physical engine validation.",
+        "caption": "Six discrete reviewed operating points with a common zero baseline, explicit RPM values and distinct evidence classes. E05 is exploratory; five R20-family outputs retain model warnings. No physical engine validation."
+      }
+    },
+    {
+      "title": "Every millisecond matters",
+      "text": "At 10,000 RPM, a crankshaft revolution lasts <strong>6 milliseconds</strong>. At 10,500 RPM it lasts approximately <strong>5.714 milliseconds</strong>. The same angular port events therefore occupy less time at the higher speed, while the exhaust’s wave response remains connected to geometry and gas state.</p><p>The retained pressure and flow-channel histories show differences in late gas-exchange phasing between the tested points. They help frame the next question about delivery and retention. They do not establish measured fresh-charge losses: native flow scaling, species correspondence and several charging definitions remain unresolved. A returning compression component can also coexist with a total pressure gradient that still favours outward flow.</p><p>The independent reviews preserve those distinctions. Repeated scavenging-model corrections and a startup temperature warning remain in the records. Stable scalar averages and normal completion do not prove the corrections harmless, establish full-state periodicity or validate conservation and local flow behaviour.",
+      "figure": {
+        "image": "engineering/beyond28-rev01/timing-diagram-transparent-on-dark.svg",
+        "alt": "Source-defined angular port events at 10,500 RPM. One revolution takes about 5.714 ms. The diagram is a timing reference, not geometric exposed-area history or computed flow.",
+        "caption": "Source-defined angular port events at 10,500 RPM. One revolution takes about 5.714 ms. The diagram is a timing reference, not geometric exposed-area history or computed flow."
+      }
+    },
+    {
+      "title": "Another architecture, not another claimed result",
+      "text": "The next research branch proposes <strong>one central main exhaust window and two auxiliary windows</strong>, retaining five transfers. It also changes the exhaust-passage definition, so it is a coupled architecture hypothesis rather than a clean test of window count alone.</p><p>A source-bound static numerical definition exists, with independent checks and explicit representation limits. It has <strong>no power result</strong>. It is separate from the bridged-exhaust R20 family responsible for the 28.73 hp calculation.</p><p>Physical feasibility remains on HOLD. One question is whether the actual piston-pin, boss and skirt geometry could permit gas communication between passages during parts of the stroke. Conditional geometric overlaps identify a question to resolve; they do not prove a leakage path, safe clearance or a failed design. Ring support, cooling, strength, hot tolerances and packaging also remain unqualified.",
+      "figure": {
+        "image": "engineering/beyond28-rev01/architecture-comparison-transparent-on-dark.svg",
+        "alt": "Functional comparison: current bridged R20 versus proposed main-plus-two-auxiliary exhaust. Window symbols do not represent verified physical contours or positions. The proposal has no numerical power result.",
+        "caption": "Functional comparison: current bridged R20 versus proposed main-plus-two-auxiliary exhaust. Window symbols do not represent verified physical contours or positions. The proposal has no numerical power result."
+      }
+    },
+    {
+      "title": "Beyond the next number",
+      "text": "Our next numerical target is <strong>30 hp</strong>, with <strong>35 hp as a stretch objective</strong>. These are development aims, not achieved outputs, hardware specifications or evidence of remaining power available from a particular change.</p><p>All six power points here came from <strong>EngMod2T</strong>. Wahoo’s own independent simulation environment is a separate development stream and has not reproduced these commercial results. Its progress must earn its own qualification.</p><p>The philosophy is consistent across the programme: preserve genuine evidence, compare controlled changes where possible, test interpretations independently and keep numerical progress distinct from physical proof. Preliminary CAD can improve understanding and communication; it does not release an engine for manufacture. Unchanged displacement does not establish unchanged installed size.</p><p>The current milestone is a stronger, better explored modeled response from a compact engine architecture. Turning that into a real racing power unit will require thermal and mechanical suitability, integration and physical engine testing. The ambition is growing. The evidence stays visible.",
+      "figure": {
+        "image": "engineering/beyond28-rev01/06_exploded.png",
+        "alt": "Rigid exploded display of available native Wahoo components only. Preliminary mechanical context, not a complete production engine, manufacturing qualification or service path.",
+        "caption": "Rigid exploded display of available native Wahoo components only. Preliminary mechanical context, not a complete production engine, manufacturing qualification or service path."
+      }
+    }
+  ],
+  "sources": [
+    "Exact six-point scalar results and actual independent dispositions, reviewed 30 November 2026. R20-family outputs are classified FORMAT_COMPATIBLE_NUMERICAL_OUTPUT_WITH_MODEL_WARNINGS.",
+    "PIPE104 uses the actual source-defined section lengths and diameters. Unfolded numerical reference only; not verified installed routing.",
+    "Preliminary R20 CAD Rev01 source and object-level provenance reviewed by Nikola. Supported source-derived lower mechanical context and partial piston only; no complete spatial R20 cylinder or transfer passages.",
+    "Main-plus-two-auxiliary source-bound static candidate remains unevaluated, with no power result and unresolved physical feasibility.",
+    "Commercial results came from EngMod2T. The independent Wahoo simulation environment is a separate workstream and has not reproduced them. Internal paths, native files and private reviews remain excluded."
+  ],
+  "changes": "Owner-approved website publication, 1 December 2026. Existing engineering history retained. Commercial simulation outputs remain distinct from physical validation."
+}

@@ -2437,6 +2437,60 @@
       "source": "Social_Media/Instagram/HP_Journey_Rev01_20261129/exports/HP-JOURNEY.png",
       "bytes": 103808,
       "sha256": "7b5fea37bc46368de9ef1d52e929265a5758d21ad588c1ba8c071ea7938765a2"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-MAIN.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/00_standalone.png",
+      "bytes": 257408,
+      "sha256": "cc29bf13ab62f0a1e5a7dc873e4ff09a18635ee2bc5f84767b046d8458b737e5"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-01.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/01_beyond.png",
+      "bytes": 296016,
+      "sha256": "639a05ca0ac11969d2f011590088d930cb90940cb6fa5ad7444cc3cb261f4c7b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-02.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/02_progression.png",
+      "bytes": 95196,
+      "sha256": "57b0abf7a2f184804d3286658866121bd9c6d7e015dc3f52f5d692a7e2b04d5d"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-03.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/03_architecture.png",
+      "bytes": 137968,
+      "sha256": "18237932a9105b72af0bfff3ba176379743e551d50f073c37e3a399abae172eb"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-04.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/04_flow.png",
+      "bytes": 209572,
+      "sha256": "a72c248269dc95538f8d6c712f3f61f36627e77b019df2abc995fb9bc302b53d"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-05.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/05_exhaust.png",
+      "bytes": 168678,
+      "sha256": "dff1a7f177a898a3aafddd4a4f90c6420c15af58bed7592cdcc25f64a27614d9"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-06.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/06_timing.png",
+      "bytes": 95209,
+      "sha256": "f52710ae75d42ab3fa5860bab2cf79aa548a21bc87e39f0f70da405487e75444"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-07.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/07_candidate.png",
+      "bytes": 100274,
+      "sha256": "d20aeeb471a5cbacceb3d031e544c28d46223b5592a3a28fd815e3771a3b293b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/beyond28-rev01/BEYOND28-08.png",
+      "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/08_frontier.png",
+      "bytes": 155679,
+      "sha256": "bbd8f3a3827e76448deecf580acaec34b2a2858b3a65c929927c0b02f1370a16"
     }
   ],
   "sources": [
@@ -2769,9 +2823,14 @@
       "batch": "hp-journey-rev01",
       "source": "Social_Media/Instagram/HP_Journey_Rev01_20261129/release/CAMPAIGN_PUBLIC.json",
       "sha256": "b05d8c0074e94c21c7ed8fa1e142ddc04b5da2b9d9662671557a8ff35ef3767d"
+    },
+    {
+      "batch": "beyond28-rev01",
+      "source": "Social_Media/Instagram/Beyond28_Release_20261201/CAMPAIGN_PUBLIC.json",
+      "sha256": "c16b28f728578acad67de5f2320b28f78790fcd1438bf3c502d4a2a12b93494b"
     }
   ],
-  "projectionSha256": "fc1255c2fe96a1a6a615f17fa60bea8ec55799bfc0d90137458c0fddfadf41b5",
+  "projectionSha256": "404eaa4f680b3d0b1c1c3c4700a07d00f545b3b7c4045db5365719149908cc0c",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3212,5 +3271,5 @@
       "sha256": "35e4c3b3ebe824794467f5ab4e83070058c562086af9fa23707d961256e64213"
     }
   ],
-  "updatedDate": "2026-11-29"
+  "updatedDate": "2026-12-01"
 }

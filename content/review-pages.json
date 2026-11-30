@@ -81,6 +81,18 @@
       "publication": "published",
       "visual": "social-cards",
       "image": "/preview/social-cards/images/hp-journey-rev01/HP-JOURNEY.png"
+    },
+    {
+      "id": "beyond-28-hp",
+      "title": "Beyond 28 HP",
+      "url": "/preview/beyond-28-hp/",
+      "description": "Posts 106 and107, six source-qualified visualizations, engineering graphs and journal assets.",
+      "version": "1 December 2026 / Rev01",
+      "evidence": "Commercial numerical outputs with model warnings; partial preliminary CAD; no physical validation.",
+      "scope": "Website artwork and downloads. No social-account posting or internal engineering source release.",
+      "publication": "published",
+      "visual": "social-cards",
+      "image": "/preview/social-cards/images/beyond28-rev01/BEYOND28-MAIN.png"
     }
   ]
 }

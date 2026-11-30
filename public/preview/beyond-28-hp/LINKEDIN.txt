@@ -1,0 +1,17 @@
+Beyond 28 hp: developing a two-stroke engine as an interconnected system.
+
+Wahoo Racing's latest reviewed EngMod2T commercial-model point reports 21.423147 kW, or 28.7289 mechanical hp, at 10,500 RPM and approximately 124.817 cc. Native torque is 19.483427 N·m.
+
+The six-point comparison runs from an 11.3861 hp E05 exploratory point to the bridged-exhaust R20 family with PIPE104. The approximately 152.3% increase compares architecture, pipe and operating-point changes together. It is not a same-RPM comparison or an isolated gain from any one modification.
+
+These five R20-family outputs have the disposition FORMAT_COMPATIBLE_NUMERICAL_OUTPUT_WITH_MODEL_WARNINGS. They are limited numerical evidence, with unresolved model qualifications; no physical engine or dynamometer validation is established.
+
+Our visual explanation connects port-opening events with expansion-chamber geometry and general pressure-wave principles. It separates geometric timing from actual gas-flow timing, preliminary mechanical CAD from a manufacturing cylinder, and source-derived straight pipe references from installed routing.
+
+A proposed main exhaust with two auxiliary windows remains a separate numerical hypothesis. It has no executed power result. The next numerical objective is 30 hp; 35 hp is a stretch objective, not a specification.
+
+Our own independent simulation environment is also in development. It did not generate the commercial-model results presented here. The aim is to build stronger engineering understanding through computational development and independent review, while making the limitations visible.
+
+Read the complete engineering journal at wahooracing.com.
+
+#WahooRacing #ComputationalEngineering #EngineDevelopment #TwoStroke #EngineeringInnovation

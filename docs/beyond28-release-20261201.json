@@ -1,0 +1,20 @@
+{
+  "ownerApproval": true,
+  "article": "/journal/beyond-28-hp/",
+  "collection": "/preview/beyond-28-hp/",
+  "socialGallery": "/preview/social-cards/",
+  "posts": [
+    106,
+    107
+  ],
+  "socialAccountPosting": false,
+  "newActivityID": "r20-pipe104-review-20261130",
+  "existingRecordsPreserved": true,
+  "excluded": [
+    "Native CAD masters",
+    "Commercial simulation inputs/outputs",
+    "Private source/review files",
+    "Blender scenes and scripts",
+    "Full internal private package ZIP"
+  ]
+}
