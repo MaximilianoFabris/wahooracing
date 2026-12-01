@@ -1,0 +1,9 @@
+Power is a process. The water is why.
+
+From 11.39 hp at 10,000 RPM to 37.00 hp at 12,500 RPM, the latest reviewed commercial model points show how far the development trail has moved. Architecture, exhaust and operating conditions changed along the way. The +224.9% comparison spans those different conditions; it does not isolate one component's contribution.
+
+E05 is an accepted exploratory model stage. The other eight points remain limited numerical outputs with model warnings. Physical engine performance is not yet validated.
+
+The Wahoo board imagery expresses the experience we're working towards. It is a design concept, not a board with a validated 37 hp installation.
+
+#WahooRacing #Engineering #TwoStroke #EngineDevelopment #Watersports

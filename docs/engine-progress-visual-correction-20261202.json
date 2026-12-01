@@ -1,0 +1,25 @@
+{
+  "scope": "Creative correction of existing Posts108/109; no new post slots or numerical result",
+  "revision": "Rev02",
+  "posts": [
+    108,
+    109
+  ],
+  "batchIDRetained": "engine-progress-rev01",
+  "galleryURL": "/preview/social-cards/",
+  "collectionURL": "/preview/engine-progress/",
+  "articleURL": "/journal/37-hp-in-simulation/",
+  "articleChanged": false,
+  "milestoneFeedChanged": false,
+  "socialAccountPosting": false,
+  "downloadFiles": [
+    "WAHOO-ENGINE-PROGRESS-REV02-SOCIAL.zip",
+    "INSTAGRAM-REV02.txt",
+    "STANDALONE-REV02.txt",
+    "LINKEDIN-REV02.txt",
+    "ALT-TEXT-REV02.json"
+  ],
+  "nativeOrPrivateEngineeringInputsPublished": false,
+  "ownerDirection": "Stop repetitive bare exhaust/cylinder social posts; make the content visually stronger and meaningful",
+  "earlierPublishedHistoryPreserved": true
+}

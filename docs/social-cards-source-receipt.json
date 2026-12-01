@@ -2493,40 +2493,40 @@
       "sha256": "bbd8f3a3827e76448deecf580acaec34b2a2858b3a65c929927c0b02f1370a16"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-MAIN.png",
-      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/00_engineered_for_more.png",
-      "bytes": 217420,
-      "sha256": "23b6b7a808a4d60acddcdf06f41dfd4976ad6fca9d077418c18f5c8d8485a545"
+      "imageURL": "/preview/social-cards/images/engine-progress-rev02/ENGINE-PROGRESS-R2-MAIN.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev02_20261202/exports/00_water_is_why.png",
+      "bytes": 1558976,
+      "sha256": "9e06e68b191684ec39844e50e306f3c821dca117c7a3273b2f0e826087b1fbfc"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-01.png",
-      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/01_milestone.png",
-      "bytes": 1050239,
-      "sha256": "1e46dd094e897c1894447af2e391e86b61a8de1ec982519d21ad22f1e99bac88"
+      "imageURL": "/preview/social-cards/images/engine-progress-rev02/ENGINE-PROGRESS-R2-01.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev02_20261202/exports/01_power_process.png",
+      "bytes": 1323253,
+      "sha256": "4fb96fe467ff744ae4c45a4280237c9e1eb17767e78a2140466a472fa7b1047a"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-02.png",
-      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/02_progress.png",
-      "bytes": 95415,
-      "sha256": "94298a356210c3d1d490673348c188c12c6c9ddfa369e3e5e42313c2c99e397b"
+      "imageURL": "/preview/social-cards/images/engine-progress-rev02/ENGINE-PROGRESS-R2-02.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev02_20261202/exports/02_nine_steps.png",
+      "bytes": 108647,
+      "sha256": "3e551603be34b06437d4935510add7abad3514463361e268b30966adb4a58707"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-03.png",
-      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/03_changes.png",
-      "bytes": 103127,
-      "sha256": "6002e54fff08c0e42de1e1f37e5d92e56cf0c425d39b4c14cae9206870533e09"
+      "imageURL": "/preview/social-cards/images/engine-progress-rev02/ENGINE-PROGRESS-R2-03.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev02_20261202/exports/03_three_levers.png",
+      "bytes": 79529,
+      "sha256": "72cb624dc657cecbdac5ae10683e5199f3c1d74079923fc6d058aa9bf620b695"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-04.png",
-      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/04_engineering.png",
-      "bytes": 128916,
-      "sha256": "2e18257541e2014126987b24a0c1ab28c56b7c97c395e3000998dc44879a85b0"
+      "imageURL": "/preview/social-cards/images/engine-progress-rev02/ENGINE-PROGRESS-R2-04.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev02_20261202/exports/04_growth.png",
+      "bytes": 91216,
+      "sha256": "babea92dd1f6fc88d98efd9abacc97b956a8aab4e8f433fdd4d0e34e26b52974"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-05.png",
-      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/05_validation.png",
-      "bytes": 106276,
-      "sha256": "10c1c2c59ef787de10b92d165b046d6728755100a83de4888ecddeafccf16b51"
+      "imageURL": "/preview/social-cards/images/engine-progress-rev02/ENGINE-PROGRESS-R2-05.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev02_20261202/exports/05_the_ambition.png",
+      "bytes": 1698659,
+      "sha256": "1b6ec27dac390bd2b34905fc802afc89800a65d4a66a4f797dd1fbcc124297f7"
     }
   ],
   "sources": [
@@ -2867,11 +2867,11 @@
     },
     {
       "batch": "engine-progress-rev01",
-      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/release/CAMPAIGN_PUBLIC.json",
-      "sha256": "b8a557213d7f9fde2122c96c386c9dd8acea17775f084587211aace40b2080f3"
+      "source": "Social_Media/Instagram/Engine_Progress_Rev02_20261202/release/CAMPAIGN_PUBLIC_REV02.json",
+      "sha256": "6271e33e3de1d62c20f2fa8602f356658475203c98c5ae7f130629900556b67a"
     }
   ],
-  "projectionSha256": "c183c61ad60cb07bc75e94a447499af682c699ca326ec5497ee93d3fa18e86e4",
+  "projectionSha256": "67c0f257381be8020ac788dd934bce2384c6e4820eeca4869c25f3d2aa122ec0",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3310,6 +3310,42 @@
       "source": "Social_Media/Instagram/R20_Architecture_Rev01_PRIVATE_20261129/exports/R20-06.png",
       "bytes": 84969,
       "sha256": "35e4c3b3ebe824794467f5ab4e83070058c562086af9fa23707d961256e64213"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-MAIN.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/00_engineered_for_more.png",
+      "bytes": 217420,
+      "sha256": "23b6b7a808a4d60acddcdf06f41dfd4976ad6fca9d077418c18f5c8d8485a545"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-01.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/01_milestone.png",
+      "bytes": 1050239,
+      "sha256": "1e46dd094e897c1894447af2e391e86b61a8de1ec982519d21ad22f1e99bac88"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-02.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/02_progress.png",
+      "bytes": 95415,
+      "sha256": "94298a356210c3d1d490673348c188c12c6c9ddfa369e3e5e42313c2c99e397b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-03.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/03_changes.png",
+      "bytes": 103127,
+      "sha256": "6002e54fff08c0e42de1e1f37e5d92e56cf0c425d39b4c14cae9206870533e09"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-04.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/04_engineering.png",
+      "bytes": 128916,
+      "sha256": "2e18257541e2014126987b24a0c1ab28c56b7c97c395e3000998dc44879a85b0"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-05.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/05_validation.png",
+      "bytes": 106276,
+      "sha256": "10c1c2c59ef787de10b92d165b046d6728755100a83de4888ecddeafccf16b51"
     }
   ],
   "updatedDate": "2026-12-02"
