@@ -1,0 +1,20 @@
+{
+  "article": "/journal/37-hp-in-simulation/",
+  "collection": "/preview/engine-progress/",
+  "socialGallery": "/preview/social-cards/",
+  "posts": [
+    108,
+    109
+  ],
+  "socialAccountPosting": false,
+  "existingHistoryPreserved": true,
+  "newActivityID": "pipe104-12500-review-20261202",
+  "excluded": [
+    "Native CAD",
+    "Commercial native inputs/outputs",
+    "Private evidence and source paths",
+    "Blender scenes/scripts",
+    "Private EngineCFD style guide",
+    "Juventude private concepts"
+  ]
+}

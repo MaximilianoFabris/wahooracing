@@ -1,0 +1,12 @@
+37.00 modeled hp. The next engineering question is how to turn that model insight into validated hardware.
+
+Our latest reviewed PIPE104 point returns 27.59 kW of commercial modeled net power at 12,500 RPM. The trail from E05 to this point combines architecture development, exhaust iterations and changing operating conditions; it does not isolate a single cause.
+
+These results have different qualification levels. E05 is an accepted exploratory commercial stage; the other eight points remain limited numerical outputs with model warnings. Physical engine power, durability and installed performance are not established.
+
+The visuals show a source-defined unfolded pipe and conditional partial CAD context. The current R20 cylinder is not spatially represented.
+
+Engineering progress means keeping the promise and the evidence in the same frame.
+
+#WahooRacing #EngineDevelopment #TwoStroke #Engineering #Simulation
+

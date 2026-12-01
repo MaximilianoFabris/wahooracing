@@ -79,3 +79,8 @@ main{overflow-x:clip}
 
 /* 23 Oct editorial diagrams retain established article measure. */
 .article-inline-figure img[src*="/simulator-oct23/"]{max-width:650px;margin-inline:auto;display:block}
+
+/* Optional portrait scientific figures retain the existing article layout. */
+.article-inline-figure img.article-figure-wide,.article-inline-figure img.article-figure-mobile{max-height:none;width:100%;height:auto}
+.article-figure-mobile{display:none}
+@media(max-width:600px){.article-figure-wide{display:none}.article-figure-mobile{display:block}}

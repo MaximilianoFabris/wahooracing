@@ -93,6 +93,18 @@
       "publication": "published",
       "visual": "social-cards",
       "image": "/preview/social-cards/images/beyond28-rev01/BEYOND28-MAIN.png"
+    },
+    {
+      "id": "engine-progress",
+      "title": "37.00 HP — engine progress",
+      "url": "/preview/engine-progress/",
+      "description": "Posts108 and109, nine-point power progression, source-derived visualizations and journal assets.",
+      "version": "2 December2026 / Rev01",
+      "evidence": "Commercial modeled net power with qualification limits; no physical validation.",
+      "scope": "Website artwork and downloads only. No social-account posting or internal source release.",
+      "publication": "published",
+      "visual": "social-cards",
+      "image": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-MAIN.png"
     }
   ]
 }

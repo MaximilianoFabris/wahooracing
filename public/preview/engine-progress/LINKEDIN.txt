@@ -1,0 +1,12 @@
+From 11.39 to 37.00 modeled mechanical hp: a traceable development trail for Wahoo's two-stroke engine programme.
+
+The latest reviewed PIPE104 point returns 27.59 kW at 12,500 RPM, displayed as 37.00 mechanical hp. It is the highest reviewed observed point in the current bounded campaign, rather than evidence of a global optimum, safe operating speed or physical engine output.
+
+The nine milestones combine architecture, pipe and operating-condition changes. Their progression should not be read as a matched-condition percentage gain or an isolated exhaust effect. E05 retains accepted exploratory status; the remaining points are limited numerical outputs with model warnings. Model limitations, physical output, durability and installed-system behaviour still need evidence.
+
+Our visual package preserves those distinctions: the chart uses discrete points and a common zero, while the native imagery shows source-defined pipe geometry and conditional partial CAD, with the R20 cylinder not spatially represented.
+
+The next step is to resolve model limitations and establish physical validation before making a hardware power claim.
+
+#WahooRacing #Engineering #EngineDevelopment
+

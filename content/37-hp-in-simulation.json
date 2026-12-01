@@ -1,0 +1,69 @@
+{
+  "slug": "37-hp-in-simulation",
+  "title": "37.00 HP: The Next Modeled Milestone",
+  "summary": "Nine reviewed development points trace Wahoo’s commercial engine-model progression from 11.39 to 37.00 mechanical hp. The latest PIPE104 point is at 12,500 RPM, with model warnings retained and physical validation pending.",
+  "date": "2026-12-02",
+  "dateLabel": "2 Dec 2026 · commercial simulation / physical validation pending",
+  "status": "published",
+  "revision": "ENGINE PROGRESS / REV01",
+  "type": "Engineering development",
+  "evidence": "Commercial modeled net power · differing qualification levels · no physical validation",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "publicationSequence": 6,
+  "hero": "engineering/engine-progress-rev01/journal-hero-wide.png",
+  "heroAlt": "Fresh source-derived preliminary mechanical context and unfolded PIPE104 reference, shown as separate studies. Partial CAD; the R20 cylinder is not spatially represented.",
+  "heroCaption": "Two separate source-derived studies, freshly rendered in Blender. Partial preliminary CAD and unfolded, uninstalled pipe reference; illustrative finishes. This is not a complete engine assembly or computed CFD.",
+  "thumbnail": "engineering/engine-progress-rev01/journal-thumbnail.png",
+  "thumbnailAlt": "Partial Wahoo mechanical CAD, rendered in graphite and blue; not a complete R20 cylinder.",
+  "sections": [
+    {
+      "title": "A new point on the development map",
+      "text": "The latest reviewed PIPE104 commercial simulation reports <strong>37.00 mechanical hp at 12,500 RPM</strong>: <strong>27.59 kW</strong> of modeled net power and <strong>21.08 N·m</strong> of modeled torque. The result extends the development trail beyond the 35.22 hp point at 12,000 RPM and the 28.73 hp chapter at 10,500 RPM.</p><p>These are results from the commercial engine model, not a dynamometer. The latest point retains the independent classification <strong>numerical output with model warnings</strong>. Passing the source, format, lifecycle and scalar checks does not establish ordinary performance acceptance or physical engine validation.</p><p>The earlier <a href=\"/journal/beyond-28-hp/\">Beyond 28 HP study</a> remains a record of what was known at that stage. This chapter adds the later operating points and their limits, preserving that history."
+    },
+    {
+      "title": "The full trail, on one scale",
+      "text": "The chart places all nine reviewed configurations and operating points on a common zero-based scale. It begins with E05 at 11.39 hp and 10,000 RPM, passes through the R20 and PIPE102/PIPE104 iterations, and ends with the reviewed 12,500 RPM result.</p><p><table><thead><tr><th>Configuration</th><th>RPM</th><th>Mechanical hp</th><th>Qualification</th></tr></thead><tbody><tr><td>E05</td><td>10,000</td><td>11.39</td><td>Accepted exploratory stage</td></tr><tr><td>R20</td><td>10,000</td><td>24.83</td><td>Limited numerical output with model warnings</td></tr><tr><td>PIPE102</td><td>10,000</td><td>25.98</td><td>Limited numerical output with model warnings</td></tr><tr><td>PIPE104</td><td>10,000</td><td>26.82</td><td>Limited numerical output with model warnings</td></tr><tr><td>PIPE102</td><td>10,500</td><td>28.38</td><td>Limited numerical output with model warnings</td></tr><tr><td>PIPE104</td><td>10,500</td><td>28.73</td><td>Limited numerical output with model warnings</td></tr><tr><td>PIPE104</td><td>11,500</td><td>31.66</td><td>Limited numerical output with model warnings</td></tr><tr><td>PIPE104</td><td>12,000</td><td>35.22</td><td>Limited numerical output with model warnings</td></tr><tr><td>PIPE104</td><td>12,500</td><td>37.00</td><td>Limited numerical output with model warnings</td></tr></tbody></table><p>The latest point is approximately <strong>224.9% above the E05 baseline</strong>, or about 3.249 times its modeled output. That is a cross-condition development comparison: architecture, pipe definition, speed and inherited operating schedules differ. It is not the measured gain from one isolated component.</p><p>At a matched 10,000 RPM, E05 to PIPE104 gives a different comparison: approximately 135.6% more modeled net power. Both views are useful when their conditions remain visible. E05 has exploratory-stage acceptance; the other eight points belong to the limited model-warning class.",
+      "figure": {
+        "image": "engineering/engine-progress-rev01/power-progress-transparent-on-dark.svg",
+        "alt": "Nine discrete reviewed power points, zero to 40 mechanical hp, with configuration, RPM and qualification shown. E05 is exploratory; the other eight retain model warnings. Physical validation pending.",
+        "caption": "Nine discrete reviewed power points, zero to 40 mechanical hp, with configuration, RPM and qualification shown. E05 is exploratory; the other eight retain model warnings. Physical validation pending.",
+        "mobileImage": "engineering/engine-progress-rev01/power-progress-mobile-transparent-on-dark.svg"
+      }
+    },
+    {
+      "title": "What changed, and what the numbers cannot separate",
+      "text": "The development path combines <strong>cylinder and port-model architecture, source-defined pipe iterations, and operating-point exploration</strong>. PIPE102 and PIPE104 are exhaust-definition branches within that path. At 10,000 RPM, PIPE104 reports about 3.24% more modeled power than PIPE102; at 10,500 RPM, the corresponding difference is about 1.23%.</p><p>The later operating points extend the retained PIPE104 development family. The 11,500 RPM record uses a different campaign alias internally; that identity does not demonstrate a new cylinder architecture. The proposed main-plus-two-auxiliary exhaust branch remains a separate research hypothesis and is not credited with these power results.</p><p>Speed also changes the inherited ignition, air-fuel, burn-duration and pipe-wall schedules. The current dataset therefore cannot isolate a pure RPM effect or prove that a specific reflected wave caused the entire increase.",
+      "figure": {
+        "image": "engineering/engine-progress-rev01/engineering-highlight-transparent-on-dark.svg",
+        "alt": "Architecture inputs, pipe development and operating-point exploration form a coupled development path. Functional explanation only; not spatial port geometry or computed flow.",
+        "caption": "Architecture inputs, pipe development and operating-point exploration form a coupled development path. Functional explanation only; not spatial port geometry or computed flow.",
+        "mobileImage": "engineering/engine-progress-rev01/engineering-highlight-mobile-transparent-on-dark.svg"
+      }
+    },
+    {
+      "title": "Making the engineering visible, honestly",
+      "text": "The imagery uses available Wahoo source geometry, rendered with fresh studio cameras and lighting. The lower mechanical study is conditional preliminary context. The complete R20 cylinder, liner and transfer passages are not spatially represented, so it would be misleading to manufacture a detailed cylinder image and present it as the engine that produced the power number.</p><p>The pipe study comes from the retained PIPE104 section definition. It is an <strong>unfolded, uninstalled numerical reference</strong>, not verified installed routing, wall thickness, mounts or manufacturing geometry. Material finishes and lighting explain form; they do not imply a built component. No decorative contour or streamline is presented as simulation evidence.",
+      "figure": {
+        "image": "engineering/engine-progress-rev01/hero_pipe.png",
+        "alt": "Fresh Blender render of the PIPE104 listed-section profile. Unfolded, uninstalled open surface reference; not manufactured exhaust hardware or an installed assembly.",
+        "caption": "Fresh Blender render of the PIPE104 listed-section profile. Unfolded, uninstalled open surface reference; not manufactured exhaust hardware or an installed assembly."
+      }
+    },
+    {
+      "title": "The next question is qualification",
+      "text": "From 12,000 to 12,500 RPM, modeled net power increases by approximately <strong>5.05%</strong>, while modeled torque changes by about <strong>0.85%</strong>. This is a useful bounded comparison, with the changing inherited schedules still acknowledged. It does not locate the physical peak-power speed, establish safe RPM or qualify a propulsion match.</p><p>The reviewed operating grid remains incomplete. Persistent scavenging corrections and unresolved charging, native-flow scaling and species interpretations remain in the evidence. Conservation, full-state recurrence and local Mach behaviour have not been established by the scalar power checks. A longer run or a larger headline would not remove those questions by itself.</p><p>Physical engine output, thermal and mechanical durability, manufacturing feasibility and installed-system behaviour need their own evidence. Wahoo’s independent simulation platform is another development stream; it has not independently reproduced these commercial power results.</p><p>The milestone is meaningful because it adds a traceable result and a clearer next question. Wahoo is developing the ability to compare alternatives systematically, preserve the engineering record and turn promising numerical behaviour into testable hardware decisions."
+    }
+  ],
+  "sources": [
+    "Nine source-bound commercial power records and independent dispositions, checked 2 December 2026. Exact native power tokens, source hashes and mechanical-hp conversions were verified privately.",
+    "Latest actual operating point: PIPE104 at 12,500 RPM, 27.5880889449998 kW. Application start and review occurred 1 December UTC / 2 December Dubai; the human Continue-click timestamp is unknown.",
+    "E05: accepted exploratory commercial stage. Eight R20/PIPE-family points: FORMAT_COMPATIBLE_NUMERICAL_OUTPUT_WITH_MODEL_WARNINGS. These classifications are not physical validation.",
+    "12,000 RPM result comes from the separately reviewed recovery run. The earlier setup abort remains part of the private record and supplies no power result.",
+    "PIPE104 listed-section profile and available preliminary CAD were checked against source-version records. Images disclose partial geometry and uninstalled scope.",
+    "The reviewed grid is incomplete. Internal engineering files, commercial native data, confidential dimensions, source code and private provenance paths are excluded from this publication."
+  ],
+  "changes": "New source-bound follow-up chapter. Earlier published articles, dates, images and conclusions remain preserved as historical records. No physical engine power claim. Website release under Max’s standing direct-deployment instruction; social-account posting remains separate."
+}

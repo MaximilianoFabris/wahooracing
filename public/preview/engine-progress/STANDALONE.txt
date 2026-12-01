@@ -1,0 +1,9 @@
+Engineered for more.
+
+The latest reviewed PIPE104 operating point returns 37.00 mechanical hp at 12,500 RPM in the commercial model. A development milestone with a clear boundary: limited numerical output with model warnings, with physical validation still pending.
+
+The source-derived visual shows partial CAD context. It does not depict a complete current R20 cylinder or a tested engine.
+
+#WahooRacing #EngineDevelopment #TwoStroke #Engineering #Simulation
+
+

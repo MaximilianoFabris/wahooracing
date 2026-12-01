@@ -1410,6 +1410,18 @@
       "title": "Six commercial engine points reviewed; PIPE104 reports 28.73 hp",
       "summary": "Reviewed EngMod2T comparisons extend from E05 at 11.39 mechanical hp and 10,000 RPM to PIPE104 at 28.73 hp and 10,500 RPM, at approximately 124.817 cc. Five R20-family points retain model warnings. Architecture, pipe and operating-point changes are combined in the overall comparison. The proposed main-plus-two-auxiliary architecture has no power result; 30 and 35 hp remain numerical objectives. No physical engine validation.",
       "evidence": "Commercial numerical output with model warnings · source-bound independent review · not ordinary performance acceptance or dynamometer evidence"
+    },
+    {
+      "id": "pipe104-12500-review-20261202",
+      "date": "2026-12-02",
+      "publication": "published",
+      "agents": [
+        "isaac"
+      ],
+      "status": "completed",
+      "title": "PIPE104 extends the reviewed model trail to 37.00 hp at 12,500 RPM",
+      "summary": "Nine source-bound commercial model points now extend from E05 at 11.39 mechanical hp and 10,000 RPM to PIPE104 at 37.00 hp and 12,500 RPM. The latest point is 27.59 kW and 21.08 N·m; all eight R20/PIPE-family outputs retain model warnings. Architecture, pipe and operating conditions co-vary. The reviewed grid remains incomplete; no physical power, safe-RPM, durability or installed-system validation is established. Source event occurred 1 December UTC / 2 December Dubai.",
+      "evidence": "Commercial numerical output with model warnings · exact source/format/scalar review · no physical validation"
     }
   ]
 }

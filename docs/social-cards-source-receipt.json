@@ -2491,6 +2491,42 @@
       "source": "Social_Media/Instagram/Beyond28_Rev01_PRIVATE_20261130/exports/08_frontier.png",
       "bytes": 155679,
       "sha256": "bbd8f3a3827e76448deecf580acaec34b2a2858b3a65c929927c0b02f1370a16"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-MAIN.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/00_engineered_for_more.png",
+      "bytes": 217420,
+      "sha256": "23b6b7a808a4d60acddcdf06f41dfd4976ad6fca9d077418c18f5c8d8485a545"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-01.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/01_milestone.png",
+      "bytes": 1050239,
+      "sha256": "1e46dd094e897c1894447af2e391e86b61a8de1ec982519d21ad22f1e99bac88"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-02.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/02_progress.png",
+      "bytes": 95415,
+      "sha256": "94298a356210c3d1d490673348c188c12c6c9ddfa369e3e5e42313c2c99e397b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-03.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/03_changes.png",
+      "bytes": 103127,
+      "sha256": "6002e54fff08c0e42de1e1f37e5d92e56cf0c425d39b4c14cae9206870533e09"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-04.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/04_engineering.png",
+      "bytes": 128916,
+      "sha256": "2e18257541e2014126987b24a0c1ab28c56b7c97c395e3000998dc44879a85b0"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-progress-rev01/ENGINE-PROGRESS-05.png",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/exports/05_validation.png",
+      "bytes": 106276,
+      "sha256": "10c1c2c59ef787de10b92d165b046d6728755100a83de4888ecddeafccf16b51"
     }
   ],
   "sources": [
@@ -2828,9 +2864,14 @@
       "batch": "beyond28-rev01",
       "source": "Social_Media/Instagram/Beyond28_Release_20261201/CAMPAIGN_PUBLIC.json",
       "sha256": "c16b28f728578acad67de5f2320b28f78790fcd1438bf3c502d4a2a12b93494b"
+    },
+    {
+      "batch": "engine-progress-rev01",
+      "source": "Social_Media/Instagram/Engine_Progress_Rev01_20261202/release/CAMPAIGN_PUBLIC.json",
+      "sha256": "b8a557213d7f9fde2122c96c386c9dd8acea17775f084587211aace40b2080f3"
     }
   ],
-  "projectionSha256": "404eaa4f680b3d0b1c1c3c4700a07d00f545b3b7c4045db5365719149908cc0c",
+  "projectionSha256": "c183c61ad60cb07bc75e94a447499af682c699ca326ec5497ee93d3fa18e86e4",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3271,5 +3312,5 @@
       "sha256": "35e4c3b3ebe824794467f5ab4e83070058c562086af9fa23707d961256e64213"
     }
   ],
-  "updatedDate": "2026-12-01"
+  "updatedDate": "2026-12-02"
 }
