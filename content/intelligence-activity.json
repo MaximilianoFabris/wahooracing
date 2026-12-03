@@ -1422,6 +1422,84 @@
       "title": "PIPE104 extends the reviewed model trail to 37.00 hp at 12,500 RPM",
       "summary": "Nine source-bound commercial model points now extend from E05 at 11.39 mechanical hp and 10,000 RPM to PIPE104 at 37.00 hp and 12,500 RPM. The latest point is 27.59 kW and 21.08 N·m; all eight R20/PIPE-family outputs retain model warnings. Architecture, pipe and operating conditions co-vary. The reviewed grid remains incomplete; no physical power, safe-RPM, durability or installed-system validation is established. Source event occurred 1 December UTC / 2 December Dubai.",
       "evidence": "Commercial numerical output with model warnings · exact source/format/scalar review · no physical validation"
+    },
+    {
+      "id": "c01-b1-12500-reviewed-20261202",
+      "publication": "published",
+      "date": "2026-12-02",
+      "agents": [
+        "isaac"
+      ],
+      "status": "completed",
+      "title": "B1 matched-speed numerical comparison reviewed",
+      "summary": "B1 returned 37.60 mechanical hp at 12,500 RPM in the commercial model, compared with PIPE104's 37.00 at the same speed. Coordinated configuration changes do not isolate one cause. Both remain limited outputs with model warnings; physical validation is pending.",
+      "evidence": "Actual independent B1 decision on 2 December; limited numerical classification.",
+      "journalSlug": "evolution-of-an-engine"
+    },
+    {
+      "id": "c01-b1-13000-reviewed-20261203",
+      "publication": "published",
+      "date": "2026-12-03",
+      "agents": [
+        "isaac"
+      ],
+      "status": "completed",
+      "title": "B1's 13,000 RPM point retains the highest reviewed sampled power",
+      "summary": "The reviewed B1 point returned 38.78 mechanical hp. It is the highest eligible sampled power in the frozen 3 December review, not a global optimum, safe operating speed or physical engine rating. Forty hp remains a numerical objective.",
+      "evidence": "Actual independent decision, 3 December 11:18 UTC; model warnings retained.",
+      "journalSlug": "evolution-of-an-engine"
+    },
+    {
+      "id": "c01-b2-counterevidence-20261203",
+      "publication": "published",
+      "date": "2026-12-03",
+      "agents": [
+        "isaac"
+      ],
+      "status": "completed",
+      "title": "B2's lower result preserved as counterevidence",
+      "summary": "At 12,500 RPM the B1-based B2 candidate returned 35.23 mechanical hp, below B1's 37.60. The lower result informed the next hypothesis rather than disappearing from the development record. It remains limited numerical evidence with model warnings.",
+      "evidence": "Actual independent decision, 3 December 14:58 UTC; physical validation pending.",
+      "journalSlug": "evolution-of-an-engine"
+    },
+    {
+      "id": "c01-b3-reviewed-20261203",
+      "publication": "published",
+      "date": "2026-12-03",
+      "agents": [
+        "isaac"
+      ],
+      "status": "completed",
+      "title": "B3's 12,500 RPM result reviewed with its source-defined parent retained",
+      "summary": "B3 returned 38.63 mechanical hp at 12,500 RPM. Its source-defined parent is B1; B2 supplied counterevidence and selection rationale. This is engineering genealogy, not evidence of genetic-algorithm parentage. B3 at 13,000 RPM is not established at the frozen cutoff.",
+      "evidence": "Actual independent decision, 3 December 16:17 UTC; limited output with model warnings.",
+      "journalSlug": "evolution-of-an-engine"
+    },
+    {
+      "id": "c03-cfd-v030-capability-20261130",
+      "publication": "published",
+      "date": "2026-11-30",
+      "agents": [
+        "claude"
+      ],
+      "status": "completed",
+      "title": "Wahoo CFD adds source-preserving hull workflow and prepared cases",
+      "summary": "The v0.3.0 release records Rhino geometry import, bounded geometry checks, hydrostatics and fixed/free-motion OpenFOAM case preparation. Its inspected H0 jobs remain prepared and unsolved. This does not establish a new fluid calculation through the application or physical hull validation.",
+      "evidence": "Release note dated 30 November; source review performed 3 December. Historical CFD remains separate.",
+      "journalSlug": "the-wahoo-digital-twin"
+    },
+    {
+      "id": "c02-installed-capability-review-20261203",
+      "publication": "published",
+      "date": "2026-12-03",
+      "agents": [
+        "ada"
+      ],
+      "status": "completed",
+      "title": "Installed 2T Lab capability and reference-library scope reviewed",
+      "summary": "A source review records installed v1.1.0, implemented forward, maximum-performance and target-driven modes, and bounded saved demonstrations. Harvested commercial references remain restricted; no admission to calibration, training or fitness is established by collection. Full physical engine prediction and an autonomous collection campaign are not claimed.",
+      "evidence": "3 December source and read-only library review; this is the review date, not an invented software release date.",
+      "journalSlug": "engineering-our-own-intelligence"
     }
   ]
 }

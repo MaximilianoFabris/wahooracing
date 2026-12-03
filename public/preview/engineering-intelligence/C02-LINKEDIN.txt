@@ -1,0 +1,11 @@
+We are developing the engineering software behind our engine-development process.
+
+Wahoo 2T Lab connects source-defined geometry, a coupled two-stroke cycle model and forward, maximum-performance and target-driven design modes. Its saved outputs make pressure, port areas, reed behavior and numerical history inspectable alongside performance quantities.
+
+There is genuine bounded evolutionary evidence: six candidates per population, three generations and 21 evaluations. It remains provisional numerical work. In the target demonstration, the 30 ± 0.5 indicated-hp objective was not reached. Preserving that result matters as much as showing an improved candidate.
+
+The reference library currently organizes historical evidence; the inspected snapshot contained no new collector-origin runs and no records admitted for calibration, training or fitness. We keep independent indicated power separate from commercial net power and do not treat agreement as physical validation.
+
+Thousands of configurations is the future objective. Qualifying the evaluator and retaining the evidence are the work that makes that objective useful.
+
+#WahooRacing #Engineering #Simulation

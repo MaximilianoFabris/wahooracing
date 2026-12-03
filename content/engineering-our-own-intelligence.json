@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "dateLabel": "3 Dec 2026 · source-reviewed engineering development",
+  "status": "published",
+  "revision": "ENGINEERING INTELLIGENCE / REV01",
+  "type": "Engineering development",
+  "slug": "engineering-our-own-intelligence",
+  "title": "Engineering Our Own Intelligence: Introducing Wahoo 2T Lab",
+  "summary": "Our independent numerical software connects source-defined geometry, engine-cycle histories and bounded design exploration.",
+  "evidence": "Independent numerical software · restricted demonstrations · no physical engine validation",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "publicationSequence": 2,
+  "hero": "engineering/engineering-intelligence-rev01/2t-lab-hero.png",
+  "heroAlt": "Wide Wahoo journal banner combining an actual software screenshot, a genuine source-defined port-opening curve and Engineering Our Own Intelligence typography. Independent numerical software; no fictional AI interface.",
+  "heroCaption": "Wide Wahoo journal banner combining an actual software screenshot, a genuine source-defined port-opening curve and Engineering Our Own Intelligence typography. Independent numerical software; no fictional AI interface.",
+  "thumbnail": "engineering/engineering-intelligence-rev01/2t-lab-thumbnail.png",
+  "thumbnailAlt": "Wide Wahoo journal banner combining an actual software screenshot, a genuine source-defined port-opening curve and Engineering Our Own Intelligence typography. Independent numerical software; no fictional AI interface.",
+  "sections": [
+    {
+      "title": "A tool for engineering questions",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/2t-lab-interface.png",
+        "alt": "Actual Wahoo 2T Lab family-detail interface, cropped from the existing backend reporting version1.0.0. Displays source-defined window groups, opening events and opening-area curves. Private source-path line is outside the crop.",
+        "caption": "Actual existing application UI, reported backend1.0.0;installed files1.1.0."
+      },
+      "text": "An engine is a conversation between moving parts, changing volumes and pressure waves. Change when a port opens and the exhaust sees a different pulse. Change the pipe and a returning wave reaches the cylinder at a different moment. A promising configuration emerges from those relationships, rather than from one impressive component in isolation.</p><p>Wahoo is developing its own numerical engineering software to investigate that conversation. Wahoo 2T Lab brings geometry, a coupled engine-cycle model, design exploration and traceable results into one local environment. The purpose is practical: understand what a configuration does, investigate alternatives and retain enough evidence to explain the next decision.</p><p>This is independent numerical software under development. Its calculations are not physically validated engine ratings. Keeping that distinction visible is part of building a useful engineering tool."
+    },
+    {
+      "title": "A connected cycle",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/2t-pressure-cycle.png",
+        "alt": "Saved PIPE104 independent numerical pressure history at 10,000 rpm, cylinder blue and crankcase white, bar absolute versus degrees after top dead centre. Restricted model, not physical validation.",
+        "caption": "Saved independent PIPE104 numerical pressure history at10,000rpm;restricted."
+      },
+      "text": "The model connects an intake duct, flexible reed, crankcase, transfer passages, cylinder and exhaust system. Piston motion changes the cylinder and crankcase volumes. Those volume changes help drive pressure differences, which move gas through the reed and ports. The exhaust then carries waves away from, and back towards, the cylinder.</p><p>Different parts of the model use different levels of detail. Cylinder and crankcase are represented as uniform control volumes. Duct models resolve changes along their lengths. The reed uses a beam model. Combustion follows a prescribed burn law rather than predicting every chemical and turbulent process. These choices make the calculation manageable, while leaving limitations that must remain visible when interpreting a result.</p><p>The useful output is more than a horsepower number. Saved results include cylinder and crankcase pressure, reed lift, passage flows, gas composition, cycle histories and conservation checks. Looking at those histories helps expose why a result changes, or why a calculation should not enter a design comparison."
+    },
+    {
+      "title": "Three engineering questions",
+      "text": "Forward design starts with a defined configuration and asks what the model predicts. It is the foundation for checking an input, studying a mechanism and comparing a controlled change.</p><p>Maximum-performance design adds an objective and boundaries. The software can vary selected geometry or operating parameters, evaluate candidates and search for higher modeled indicated power within those limits. Fixed displacement and geometry constraints remain part of the problem. A better candidate within a bounded search is not proof of a global optimum.</p><p>Target-driven design reverses the question. Instead of asking for the best value available, it asks which configurations approach a specified indicated-power or torque target. The target is a search objective, not a promise. A clear remaining gap can be a useful result.</p><p>These three modes are implemented. Their usefulness still depends on the model domain, the variables allowed and the numerical evidence attached to each evaluation."
+    },
+    {
+      "title": "Evolution with a recorded outcome",
+      "text": "The evolutionary algorithm evaluates a population, selects parents, combines and mutates their parameters, preserves strong candidates and repeats. That is different from displaying a collection of independently generated shapes.</p><p>There are genuine bounded engine-design demonstrations in the saved evidence: a population of six, three generations and 21 evaluations. The maximum-power example varied pipe-length scale and exhaust opening. Its best screening candidate was re-evaluated with the fuller evaluator, giving approximately 28.62 indicated hp at 10,000 rpm. The result remains provisional within a restricted architecture.</p><p>A separate demonstration sought 30 ± 0.5 indicated hp. Its re-evaluated finalist produced approximately 28.59 indicated hp: the target was not reached. That outcome is retained. Neither demonstration establishes reliable large-scale optimization or a physically achievable engine output. The difference between screening and fuller evaluation also matters; a small apparent improvement should not be presented as a proven hardware gain."
+    },
+    {
+      "title": "Geometry that can be questioned",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/2t-window-layout.png",
+        "alt": "Source-defined unwrapped cylinder port contours for PIPE104. Position around liner uses display-default azimuths; depth is measured below deck at top dead centre. Not a manufacturing release.",
+        "caption": "Source-defined window contours;display-default azimuths;not manufacturing release."
+      },
+      "text": "Port-opening areas and unwrapped liner views connect input geometry to the cycle. A curve shows how much geometric window area is exposed as the crank rotates. A liner view makes window arrangements easier to inspect.</p><p>These are source-defined analytical representations. Some azimuths are display defaults, and the model does not use transfer roof angles to predict three-dimensional scavenging direction. The graphics are useful engineering views, rather than manufacturing-release drawings or computed flow visualizations."
+    },
+    {
+      "title": "A library with provenance",
+      "text": "The reference library organizes historical commercial numerical evidence separately from independent calculations. At the inspected snapshot it contained 69 historical experiment IDs, 76 revision records, 78 latest experiment/RPM observations and 1,215 latest indexed tables. Those are different counting units, not interchangeable totals of engines tested.</p><p>All observed experiment revisions were restricted external records. None were admitted for calibration, training or optimizer fitness. Collection-supervisor software had been implemented, but the inspected library showed no newly executed Claude collector experiments. Historical harvesting is not an autonomous calculation campaign.</p><p>Comparisons must also respect definitions. Wahoo indicated power and commercial net power are different quantities. Properly aligned IMEP or pressure histories can support scoped diagnostic comparison; agreement with another model is not physical validation."
+    },
+    {
+      "title": "The next direction",
+      "text": "The ambition is to explore thousands of configurations with an increasingly qualified independent evaluator. That is a future objective. Progress means improving the model, preserving unsuccessful evidence and choosing calculations that answer a real engineering question.</p><p>The companion articles on Wahoo&#x27;s engine family tree and the wider Digital Twin place this software within that larger development process. The intended result is a stronger basis for the engine and propulsion decisions behind the ride.</p><p>Explore <a href=\"/journal/evolution-of-an-engine/\">the engine family tree</a> and <a href=\"/journal/the-wahoo-digital-twin/\">the wider Wahoo Digital Twin</a>."
+    }
+  ],
+  "sources": [
+    "Installed Wahoo 2T Lab files identified version 1.1.0 at the 3 December source review. The captured existing interface reported backend version 1.0.0. No restart or new calculation was performed for this editorial review.",
+    "Saved bounded demonstrations and source-defined geometry are numerical software evidence. Indicated Wahoo power and commercial net power are not interchangeable quantities.",
+    "The reference-library snapshot contains harvested historical records with restrictions. No observed record was admitted for calibration, training or optimizer fitness, and an autonomous collection campaign is not established.",
+    "Raw histories, private paths, original numerical dictionaries and internal engineering records are excluded from this publication."
+  ],
+  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate."
+}

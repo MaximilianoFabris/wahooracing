@@ -1,0 +1,15 @@
+A shared window is a useful start. A qualified connection between physical models is a different engineering milestone.
+
+The Wahoo Digital Twin brings together Wahoo 2T Lab, Wahoo CFD and a separate transfer-port Engine CFD preparation workstream. Our immediate foundation is traceability: geometry revisions, explicit assumptions, source evidence and distinctions between prepared cases and executed calculations.
+
+Wahoo CFD0.3.0 supports Rhino import, hull checks, bare-hull hydrostatics and case preparation. Its inspected H0 jobs are prepared and unsolved; job lifecycle checks use fixtures. The genuine water fields shown here come from separate historical OpenFOAM hull research and remain provisional transients, not physically validated running performance.
+
+Product imagery uses unchanged native board geometry and a concept atmosphere; it is not an on-water test. The port display is a numerical representation, not a complete manufactured cylinder.
+
+The longer-term objective connects engine torque and operating speed, pump characteristics, intake behaviour, hull resistance, efficiency and cavitation constraints. We have not demonstrated that fully coupled loop.
+
+The engineering process is already teaching us something valuable: improvement is not monotonic. At 12,500 RPM, commercial modeled net results for PIPE104, B1 and B2 were37.00,37.60 and35.23 mechanical hp. Model warnings remain; these are not measured hardware ratings. The lower result supplied useful counterevidence rather than being removed from the story.
+
+Read the companion articles on our engine family and independent engineering software in this Engineering Intelligence series. Project: https://www.wahooracing.com/
+
+#WahooRacing #DigitalTwin #Engineering

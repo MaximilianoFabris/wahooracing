@@ -1,0 +1,244 @@
+{
+  "approval": "Owner explicitly approved deployment, 3 December 2026",
+  "articles": [
+    {
+      "slug": "evolution-of-an-engine",
+      "file": "content/evolution-of-an-engine.json",
+      "sha256": "757d75d6a9a2fc03f385d5c19f9e149eb0d9d7ff5490a8e313cb68a6e07fa32f",
+      "hero": "engineering/engineering-intelligence-rev01/engine-family-hero.png",
+      "figures": [
+        "engineering/engineering-intelligence-rev01/engine-family-dark.png",
+        "engineering/engineering-intelligence-rev01/engine-matched-dark.png",
+        "engineering/engineering-intelligence-rev01/engine-chronology-dark.png"
+      ]
+    },
+    {
+      "slug": "engineering-our-own-intelligence",
+      "file": "content/engineering-our-own-intelligence.json",
+      "sha256": "f1aa0b95e1276dea20588dce88c6fc39c29231f4502a06186d1b642a059812fc",
+      "hero": "engineering/engineering-intelligence-rev01/2t-lab-hero.png",
+      "figures": [
+        "engineering/engineering-intelligence-rev01/2t-lab-interface.png",
+        "engineering/engineering-intelligence-rev01/2t-pressure-cycle.png",
+        "engineering/engineering-intelligence-rev01/2t-window-layout.png"
+      ]
+    },
+    {
+      "slug": "the-wahoo-digital-twin",
+      "file": "content/the-wahoo-digital-twin.json",
+      "sha256": "fcbaf60e5e60557a09f8b7b1b29b1b2728aa17c3d0216e2e53182c59b80c1f7b",
+      "hero": "engineering/engineering-intelligence-rev01/digital-twin-hero.png",
+      "figures": [
+        "engineering/engineering-intelligence-rev01/digital-twin-ecosystem-dark.png",
+        "engineering/engineering-intelligence-rev01/cfd-workflow-interface.png",
+        "engineering/engineering-intelligence-rev01/h0-historical-water-interface.png",
+        "engineering/engineering-intelligence-rev01/digital-twin-propulsion-future-dark.png",
+        "engineering/engineering-intelligence-rev01/digital-twin-learning-example-dark.png"
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "source": "journal/c01_hero.png",
+      "source_sha256": "ca73ac10186d205df69a63cc92408108f2cde3f78a8a901e5ec59da4ffaad67a",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\engine-family-hero.png",
+      "public_sha256": "ca73ac10186d205df69a63cc92408108f2cde3f78a8a901e5ec59da4ffaad67a",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "journal/c01_thumbnail.png",
+      "source_sha256": "af3ce8d9fe6b1be2ad2d96a2fc2edd493c9397209427542f705a271abcba9559",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\engine-family-thumbnail.png",
+      "public_sha256": "af3ce8d9fe6b1be2ad2d96a2fc2edd493c9397209427542f705a271abcba9559",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "journal/c02_hero.png",
+      "source_sha256": "eabc1418014b6ce9fd55f6aab00e547ed6dc36dd3203ab44d0abbc92806a2190",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\2t-lab-hero.png",
+      "public_sha256": "eabc1418014b6ce9fd55f6aab00e547ed6dc36dd3203ab44d0abbc92806a2190",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "journal/c02_thumbnail.png",
+      "source_sha256": "d3228eb88d1fc9f8f203e1376ce12e32bef7e71716f4fd967948959936f2ccfd",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\2t-lab-thumbnail.png",
+      "public_sha256": "d3228eb88d1fc9f8f203e1376ce12e32bef7e71716f4fd967948959936f2ccfd",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "exports/c03-hero.png",
+      "source_sha256": "6e505f17efb9b37040ad99ba50729557e4f31a18abb8c3c73f35b805cff1a58f",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\digital-twin-hero.png",
+      "public_sha256": "6e505f17efb9b37040ad99ba50729557e4f31a18abb8c3c73f35b805cff1a58f",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "exports/c03-thumbnail.png",
+      "source_sha256": "feb4e801cf931244a37ade309d157b566f06bcbae649e8330987aba4ea182043",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\digital-twin-thumbnail.png",
+      "public_sha256": "feb4e801cf931244a37ade309d157b566f06bcbae649e8330987aba4ea182043",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "library/c01_family_tree_on_dark.png",
+      "source_sha256": "96908bd16359cacaf665ab1290953dc24eeb1c21189d71d1c78999ab33e4abf8",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\engine-family-dark.png",
+      "public_sha256": "96908bd16359cacaf665ab1290953dc24eeb1c21189d71d1c78999ab33e4abf8",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\engine-family-dark.png",
+      "day_sha256": "93fe7a3d25b6ce4cebe8b5f5dbd5cfd4b896ada5db8d067c9c62206d59a73517"
+    },
+    {
+      "source": "library/figures/performance-matched-dark.png",
+      "source_sha256": "df16c7e8138924ae7005a6821e980ebb83367af0aa56ee4c021dcfe5c2db1b26",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\engine-matched-dark.png",
+      "public_sha256": "df16c7e8138924ae7005a6821e980ebb83367af0aa56ee4c021dcfe5c2db1b26",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\engine-matched-dark.png",
+      "day_sha256": "374271d593ac95c4b20a7ba7676da5aa793f7048e079baac5a11607dc0488e5f"
+    },
+    {
+      "source": "library/figures/performance-chronology-dark.png",
+      "source_sha256": "d8ce1f6d3bfb5f53e0573d205d4e0c7188cfe0e9ed2212364e34d69d3cc205af",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\engine-chronology-dark.png",
+      "public_sha256": "d8ce1f6d3bfb5f53e0573d205d4e0c7188cfe0e9ed2212364e34d69d3cc205af",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\engine-chronology-dark.png",
+      "day_sha256": "1dced134dcd2b4a6d3d274dd311793b3c00f2b76267c5b4f2560d4eb1db8409f"
+    },
+    {
+      "source": "library/c02_ui_proof.png",
+      "source_sha256": "3bc9c07ced22042cd735cba2c201ce9cc19f12fe525f5fd22541fcfb66590b5b",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\2t-lab-interface.png",
+      "public_sha256": "3bc9c07ced22042cd735cba2c201ce9cc19f12fe525f5fd22541fcfb66590b5b",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "library/c02_pressure_cycle.png",
+      "source_sha256": "c6312c7e9a041225622829c9a9c68561e1d03c4bacf67f7714cfaee298cbb8ec",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\2t-pressure-cycle.png",
+      "public_sha256": "c6312c7e9a041225622829c9a9c68561e1d03c4bacf67f7714cfaee298cbb8ec",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\2t-pressure-cycle.png",
+      "day_sha256": "b9f557a06842e0ed6714a8030046a99c866e31163dd93bd7ebf2cce7db3542b7"
+    },
+    {
+      "source": "library/c02_liner.png",
+      "source_sha256": "3d276e67aae5a056670880973037b24397ca4ef3ee659d0cc33d8ab447e34b1d",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\2t-window-layout.png",
+      "public_sha256": "3d276e67aae5a056670880973037b24397ca4ef3ee659d0cc33d8ab447e34b1d",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\2t-window-layout.png",
+      "day_sha256": "eec8f951eddfa1594a1dad1a029ef40c377d8acd1bcc3df2ad08e6d68ca41558"
+    },
+    {
+      "source": "library/c03-ecosystem-dark.png",
+      "source_sha256": "6af6274562a3465d1a9000c1be6eec532dd9013deb762662fa1950d5ba9a1f61",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\digital-twin-ecosystem-dark.png",
+      "public_sha256": "6af6274562a3465d1a9000c1be6eec532dd9013deb762662fa1950d5ba9a1f61",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\digital-twin-ecosystem-dark.png",
+      "day_sha256": "7c0ff45ee8cc63e03b1e1aa14b68fbb96358df6b6c64ceb7754708d5d97d90ea"
+    },
+    {
+      "source": "library/c03-propulsion-future-dark.png",
+      "source_sha256": "b0385cb84de4bfc29dff15fa18688cb9878e51e8f6a1373c07610c852d01b35c",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\digital-twin-propulsion-future-dark.png",
+      "public_sha256": "b0385cb84de4bfc29dff15fa18688cb9878e51e8f6a1373c07610c852d01b35c",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\digital-twin-propulsion-future-dark.png",
+      "day_sha256": "3ac43158b0a77acb2e5db39ffa8083038375d954063d18401a9fc3d6e2f5bcc8"
+    },
+    {
+      "source": "library/c03-learning-example-dark.png",
+      "source_sha256": "809ec71f6ce2103565f1a03ae1f73011105da1772147be99a288c955d2967b06",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\digital-twin-learning-example-dark.png",
+      "public_sha256": "809ec71f6ce2103565f1a03ae1f73011105da1772147be99a288c955d2967b06",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true,
+      "day_public": "assets\\day\\engineering\\engineering-intelligence-rev01\\digital-twin-learning-example-dark.png",
+      "day_sha256": "13c34156132ddfab32df85250e211e571754d091a7ea62b6eeac5f8cbd3355ae"
+    },
+    {
+      "source": "library/c03-hydro-original-free_surface.png",
+      "source_sha256": "eecdf396f774abae27e5a664bac65d30610367e89704fccf3df1b5227bd964e3",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\h0-historical-water-interface.png",
+      "public_sha256": "eecdf396f774abae27e5a664bac65d30610367e89704fccf3df1b5227bd964e3",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    },
+    {
+      "source": "assets/software/cfd-workflow-public-crop.png",
+      "source_sha256": "8f0218eaf4ff81b21f875a63efb2b53d5492eec4de0af0f2dfc2b633ea23d70b",
+      "public": "assets\\engineering\\engineering-intelligence-rev01\\cfd-workflow-interface.png",
+      "public_sha256": "8f0218eaf4ff81b21f875a63efb2b53d5492eec4de0af0f2dfc2b633ea23d70b",
+      "pixel_payload_unchanged": true,
+      "text_metadata_removed": true
+    }
+  ],
+  "dayDrawingPaths": [
+    "/assets/engineering/engineering-intelligence-rev01/2t-pressure-cycle.png",
+    "/assets/engineering/engineering-intelligence-rev01/2t-window-layout.png",
+    "/assets/engineering/engineering-intelligence-rev01/digital-twin-ecosystem-dark.png",
+    "/assets/engineering/engineering-intelligence-rev01/digital-twin-learning-example-dark.png",
+    "/assets/engineering/engineering-intelligence-rev01/digital-twin-propulsion-future-dark.png",
+    "/assets/engineering/engineering-intelligence-rev01/engine-chronology-dark.png",
+    "/assets/engineering/engineering-intelligence-rev01/engine-family-dark.png",
+    "/assets/engineering/engineering-intelligence-rev01/engine-matched-dark.png"
+  ],
+  "activity_added": [
+    "c01-b1-12500-reviewed-20261202",
+    "c01-b1-13000-reviewed-20261203",
+    "c01-b2-counterevidence-20261203",
+    "c01-b3-reviewed-20261203",
+    "c03-cfd-v030-capability-20261130",
+    "c02-installed-capability-review-20261203"
+  ],
+  "activity_related": {
+    "c01-b1-12500-reviewed-20261202": "evolution-of-an-engine",
+    "c01-b1-13000-reviewed-20261203": "evolution-of-an-engine",
+    "c01-b2-counterevidence-20261203": "evolution-of-an-engine",
+    "c01-b3-reviewed-20261203": "evolution-of-an-engine",
+    "c03-cfd-v030-capability-20261130": "the-wahoo-digital-twin",
+    "c02-installed-capability-review-20261203": "engineering-our-own-intelligence"
+  },
+  "existing_activity_preserved": true,
+  "source_record_counts": {
+    "genealogy_nodes": 11,
+    "typed_edges": 11
+  },
+  "global_build_changes_owned_by_main": true,
+  "day_derivatives": [
+    {
+      "source_svg": "library/c02_pressure_cycle.svg",
+      "source_sha256": "b4c193870dc5d9c6352c84ab6cd173f8c8f435a6760ee6c1a7a936875d7af581",
+      "public_day": "assets\\day\\engineering\\engineering-intelligence-rev01\\2t-pressure-cycle.png",
+      "sha256": "b9f557a06842e0ed6714a8030046a99c866e31163dd93bd7ebf2cce7db3542b7",
+      "coordinates_and_text_unchanged": true,
+      "presentation_only": "Day text, lines and blue tokens adapted for contrast; no numerical sample or axis change"
+    },
+    {
+      "source_svg": "library/c02_liner.svg",
+      "source_sha256": "f88566e374b85bfd5266df49ee3fa31bcd4ec58558586987b1ad015dc8df3d0c",
+      "public_day": "assets\\day\\engineering\\engineering-intelligence-rev01\\2t-window-layout.png",
+      "sha256": "eec8f951eddfa1594a1dad1a029ef40c377d8acd1bcc3df2ad08e6d68ca41558",
+      "coordinates_and_text_unchanged": true,
+      "presentation_only": "Day text, lines and blue tokens adapted for contrast; no numerical sample or axis change"
+    }
+  ]
+}

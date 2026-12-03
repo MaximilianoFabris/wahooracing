@@ -1,0 +1,9 @@
+Our engine. Our engineering software.
+
+Wahoo 2T Lab connects engine geometry, a numerical cycle model and three design questions: what does this configuration do, what might improve within our constraints, and what could approach a target?
+
+Real bounded evolutionary demonstrations are recorded — including a target that was not reached. Our reference library preserves historical numerical evidence with its source and use restrictions. Neither a collected result nor agreement between models is physical validation.
+
+The ambition is thousands of configurations and better engineering decisions. That large-scale capability is still ahead of us.
+
+#WahooRacing #Engineering #EngineDevelopment #Simulation #Design

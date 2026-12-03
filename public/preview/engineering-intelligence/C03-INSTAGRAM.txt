@@ -1,0 +1,15 @@
+Engineering the entire machine.
+
+An engine, a jet pump and a hull have to work together. We are developing the tools to understand those relationships: Wahoo 2T Lab, Wahoo CFD and a growing library of sourced engineering evidence.
+
+Today: separate applications, geometry checks, case preparation and traceable numerical research. The next ambition: connect power, intake, pump and hull behaviour within a qualified whole-machine workflow.
+
+The water image is genuine historical H0-CFD-002 evidence: 20 km/h prescribed inflow, free heave/pitch, no rider or jet thrust, still transient. The new Wahoo CFD application’s inspected H0 jobs remain prepared and unsolved. Full physical coupling and validation remain ahead.
+
+Product images combine unchanged native board geometry with a concept studio atmosphere, not an on-water test. The port display is a numerical window representation, not complete hardware.
+
+Progress also includes lower results. PIPE104/B1/B2 at 12,500 RPM: 37.00/37.60/35.23 modeled net mechanical hp, with model warnings retained. Counterevidence helps us ask the next question.
+
+The technology behind the ride. wahooracing.com
+
+#WahooRacing #DigitalTwin #Engineering #Hydrodynamics #Jetboard

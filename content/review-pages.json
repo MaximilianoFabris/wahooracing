@@ -105,6 +105,18 @@
       "publication": "published",
       "visual": "social-cards",
       "image": "/preview/social-cards/images/engine-progress-rev02/ENGINE-PROGRESS-R2-MAIN.png"
+    },
+    {
+      "id": "engineering-intelligence",
+      "title": "Engineering Intelligence",
+      "url": "/preview/engineering-intelligence/",
+      "description": "Three Journal chapters,20 carousel cards,3 standalone covers and source-qualified engineering visuals.",
+      "version": "3 December 2026 / Rev01",
+      "evidence": "Source-bound numerical evidence and software capabilities; physical validation and integrated coupling remain ahead.",
+      "scope": "Website artwork, captions and downloads. No social-account posting or raw engineering source release.",
+      "publication": "published",
+      "visual": "social-cards",
+      "image": "/preview/social-cards/images/engineering-intelligence-rev01/C03-MAIN.png"
     }
   ]
 }

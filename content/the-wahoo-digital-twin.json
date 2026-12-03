@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-03",
+  "dateLabel": "3 Dec 2026 · source-reviewed engineering development",
+  "status": "published",
+  "revision": "ENGINEERING INTELLIGENCE / REV01",
+  "type": "Engineering development",
+  "slug": "the-wahoo-digital-twin",
+  "title": "The Wahoo Digital Twin: Connecting Power, Hydrodynamics and Design",
+  "summary": "The applications, source evidence and future physical connections behind Wahoo’s whole-machine engineering ambition.",
+  "evidence": "Installed software capabilities; historical provisional CFD; future physical coupling",
+  "systems": [
+    "engine",
+    "hull-hydrodynamics",
+    "jet-pump"
+  ],
+  "publicationSequence": 1,
+  "hero": "engineering/engineering-intelligence-rev01/digital-twin-hero.png",
+  "heroAlt": "Unchanged source-faithful Wahoo board geometry in a concept studio atmosphere. Not an on-water test, computed flow or completed coupled Digital Twin.",
+  "heroCaption": "Unchanged source-faithful Wahoo board geometry in a concept studio atmosphere. Not an on-water test, computed flow or completed coupled Digital Twin.",
+  "thumbnail": "engineering/engineering-intelligence-rev01/digital-twin-thumbnail.png",
+  "thumbnailAlt": "Unchanged source-faithful Wahoo board geometry in a concept studio atmosphere. Not an on-water test, computed flow or completed coupled Digital Twin.",
+  "sections": [
+    {
+      "title": "The machine is a system",
+      "text": "A jetboard brings several difficult engineering questions into a very small space. The engine has to produce useful torque. The pump has to turn shaft power into thrust. The intake has to supply water under changing conditions. The hull has to support the machine while its attitude and contact with the water keep changing. Improving one component does not automatically improve the complete ride.</p><p>That is the motivation behind the Wahoo Digital Twin: an engineering environment in which geometry, assumptions, numerical evidence and design decisions can eventually inform one another across the whole machine. The present achievement is a growing set of applications and traceable records. Complete physical coupling remains a development objective."
+    },
+    {
+      "title": "One environment, distinct tools",
+      "text": "The Wahoo Digital Twin portal brings Wahoo 2T Lab, Wahoo CFD and the separate Wahoo Engine CFD workstream into one interface. They retain their own programs, versions and evidence. Common navigation makes the tools easier to use; it does not mean their physical models are already coupled.</p><p>Shared Engineering Data provides a place for sourced geometry references, component information, model interfaces and results. A useful shared record needs more than a number: its conditions, units, source and qualification must travel with it. An engine power curve without its operating assumptions cannot safely become a pump input simply because both files are available.",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/digital-twin-ecosystem-dark.png",
+        "alt": "Solid links show existing software and source records. Dashed links show future physical integration.",
+        "caption": "Solid links show existing software and source records. Dashed links show future physical integration."
+      }
+    },
+    {
+      "title": "Beyond the engine",
+      "text": "Wahoo CFD has progressed from an archive browser into a hull-development workflow. Installed version 0.3.0 supports source-preserving Rhino geometry import, geometry inspection, immutable analysis revisions and bare-hull hydrostatics. It can prepare fixed-hull or free-heave-and-pitch OpenFOAM cases from recorded conditions.</p><p>These capabilities have different evidence levels. Geometry and hydrostatic checks have analytical and fixture tests, and the release records an H0 hull import and a static-equilibrium comparison. The staged job-control pipeline has fixture coverage. The inspected H0 application jobs remain prepared and unsolved; the release does not demonstrate an actual OpenFOAM fluid calculation through that new workflow. Preparation is a useful engineering milestone with its own limits.",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/cfd-workflow-interface.png",
+        "alt": "Actual Wahoo CFD Hull workflow capture. H0 jobs are PREPARED with no approved budget; no app-generated fluid result.",
+        "caption": "Actual Wahoo CFD Hull workflow capture. H0 jobs are PREPARED with no approved budget; no app-generated fluid result."
+      }
+    },
+    {
+      "title": "Reading the water",
+      "text": "The accompanying water image comes from earlier, separate Wahoo OpenFOAM research. It is a genuine H0-CFD-002 saved field, rather than a concept illustration or a screenshot of the new application. The calculation used prescribed inflow corresponding to 20 km/h, allowed vertical movement and pitching, constrained the other motions, and included no rider or jet thrust.</p><p>The final saved state is 1.4999809185 seconds after release. Its water–air interface is defined by alpha.water = 0.5 and coloured by velocity magnitude on the original 0–7 m/s scale. The accepted interval completed normally, but the motion remained transient. It does not establish stable running trim, a settled resistance curve or physically validated product performance.</p><p>This distinction is productive. A flow field adds spatial context; motion and force histories show how the response develops. Together they help define the next useful question. An attractive pressure picture alone cannot tell us which hull is best.",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/h0-historical-water-interface.png",
+        "alt": "Historical H0-CFD-002 water interface: alpha.water = 0.5, speed 0–7 m/s, final tau = 1.499980918532212 s. 20 km/h, free heave/pitch, no rider or jet thrust; transient and unvalidated.",
+        "caption": "Historical H0-CFD-002 water interface: alpha.water = 0.5, speed 0–7 m/s, final tau = 1.499980918532212 s. 20 km/h, free heave/pitch, no rider or jet thrust; transient and unvalidated."
+      }
+    },
+    {
+      "title": "Matching the propulsion system",
+      "text": "Future integration would connect engine power and torque at a stated operating speed with the jet pump’s characteristics. Intake behaviour and hull resistance would then influence the operating point, useful thrust and overall efficiency. Cavitation would add another constraint, rather than becoming a detail considered after a power target is reached.</p><p>This loop has not been demonstrated as an operational, fully coupled Wahoo calculation. The existing hull workflow explicitly records pump/propulsion coupling and cavitation as pending. The separate Engine CFD application currently provides transfer-port flow-bench geometry, checks, templates and a viewer; its inspected release says no OpenFOAM case has been meshed or solved. Clear boundaries let each workstream develop without presenting preparation as a result.",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/digital-twin-propulsion-future-dark.png",
+        "alt": "Future engine–pump–intake–hull matching objective; not an operational coupled model.",
+        "caption": "Future engine–pump–intake–hull matching objective; not an operational coupled model."
+      }
+    },
+    {
+      "title": "Learning includes counterevidence",
+      "text": "Engine development already supplies a practical example of the decision process. At the matched 12,500 RPM point, eligible commercial numerical outputs give PIPE104 37.00 mechanical hp, B1 37.60 hp and B2 35.23 hp. These are modeled net-power comparisons with model warnings retained, not measured hardware ratings.</p><p>The lower B2 result matters. It supplied counterevidence for the next engineering hypothesis instead of disappearing from a progress graphic. These were source-defined engineering configurations; the comparison does not establish genetic-algorithm parentage. In the wider family, B3 is B1-based, while B2 informed the reasoning. Keeping derivation and learning separate makes the development history more useful.</p><p>Design, simulate, compare, learn and evolve is therefore a disciplined way to ask better questions. It is not a promise that every change improves performance or that autonomous optimization has already solved the machine.",
+      "figure": {
+        "image": "engineering/engineering-intelligence-rev01/digital-twin-learning-example-dark.png",
+        "alt": "PIPE104 / B1 / B2 at 12,500 RPM: 37.00 / 37.60 / 35.23 commercial modeled net mechanical hp. Model warnings retained; physical validation pending.",
+        "caption": "PIPE104 / B1 / B2 at 12,500 RPM: 37.00 / 37.60 / 35.23 commercial modeled net mechanical hp. Model warnings retained; physical validation pending."
+      }
+    },
+    {
+      "title": "The technology behind the ride",
+      "text": "The next direction is to strengthen each evaluator, qualify the interfaces between disciplines and compare alternatives under conditions that support the decision being made. Source geometry stays protected, numerical outputs retain their qualifications, and future physical validation remains essential.</p><p>The ambition is wider than one engine figure or one striking water image. Wahoo is developing the technology behind the ride: tools that make engineering knowledge easier to inspect, connect and use. The companion articles on the engine family and Wahoo 2T Lab explore the two foundations in more detail. Follow the developing project at <a href=\"https://www.wahooracing.com/\">wahooracing.com</a>.</p><p>Read the companion chapters: <a href=\"/journal/evolution-of-an-engine/\">the engine’s engineering family</a> and <a href=\"/journal/engineering-our-own-intelligence/\">Wahoo 2T Lab</a>."
+    }
+  ],
+  "sources": [
+    "Wahoo CFD version 0.3.0 release record dated 30 November; fixture receipts and prepared-job records inspected 3 December 2026. Prepared jobs do not establish an application-executed fluid solve.",
+    "The Digital Twin portal and separate Engine CFD workstream retain distinct models and evidence. Complete engine-pump-intake-hull coupling remains a future objective.",
+    "Historical H0-CFD-002 Extension150 evidence: final release-relative time 1.499980918532212 s, 20 km/h prescribed inflow, free heave/pitch with other motions constrained, no rider or jet thrust. Provisional transient numerical evidence, not a stable running condition or physical validation.",
+    "Commercial matched-speed examples retain the source review’s model warnings and physical-validation boundary.",
+    "Raw histories, private paths, original numerical dictionaries and internal engineering records are excluded from this publication."
+  ],
+  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate."
+}

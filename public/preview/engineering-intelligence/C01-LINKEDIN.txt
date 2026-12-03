@@ -1,0 +1,13 @@
+An engineering family tree should preserve a counterexample as carefully as a promising result.
+
+Wahoo's curated engine genealogy distinguishes source-file derivation, component inheritance, controlled parameter studies, engineering selection and an alternative architectural path. R20 combined E05 engine/combustion/thermal definitions with recovered RS125 donor architecture. It was an engineering-selected seed, not a genetic-algorithm offspring.
+
+The B family shows why that distinction matters. At 12,500 RPM, commercial modeled net power was 37.00 mechanical hp for PIPE104, 37.60 for B1, 35.23 for B2 and 38.63 for B3. B2's lower result informed B3 selection, but B3's source-defined parent was B1. Our graphic separates that dotted counterevidence connection from actual derivation.
+
+B1 at 13,000 RPM remains the highest eligible sampled power in the frozen reviewed set: 38.78 hp. The comparison with E05's 11.39 hp at 10,000 RPM is approximately +240.6% across different configurations and operating conditions, not an isolated causal improvement.
+
+All eligible R20-derived and B-family points retain model warnings. They are not physical engine ratings. The auxiliary-exhaust branch has no eligible power result, and 40 hp remains a numerical objective. Physical performance, durability and installed-system behaviour still need evidence.
+
+Source cutoff: 3 December 2026, 16:22 UTC. 
+
+#WahooRacing #Engineering #EngineDevelopment

@@ -1,0 +1,11 @@
+Evolution has branches.
+
+Wahoo's engine family tree records where each configuration came from—and what it taught us. R20 was an engineering-selected, mixed-source seed. PIPE102 and PIPE104 were controlled branches. B2's lower result stayed in the record and helped inform B3, whose actual file parent was B1.
+
+At 12,500 RPM, the commercial model returned 37.00 hp for PIPE104, 37.60 for B1, 35.23 for B2 and 38.63 for B3. The highest eligible sampled power in this frozen review remains B1's 38.78 hp at 13,000 RPM.
+
+These are limited numerical outputs with model warnings. Physical validation is pending. The family tree is curated engineering genealogy, not evidence of a genetic-algorithm campaign. Forty hp remains a numerical objective.
+
+Source cutoff: 3 December 2026, 16:22 UTC.
+
+#WahooRacing #Engineering #EngineDevelopment #Simulation #TwoStroke

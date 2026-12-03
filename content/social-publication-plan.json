@@ -445,6 +445,30 @@
     {
       "key": "engine-progress-rev01-ENGINE-PROGRESS-CAROUSEL",
       "category": "engineering"
+    },
+    {
+      "key": "engineering-intelligence-rev01-EVO-MAIN",
+      "category": "engineering"
+    },
+    {
+      "key": "engineering-intelligence-rev01-EVOLUTION",
+      "category": "engineering"
+    },
+    {
+      "key": "engineering-intelligence-rev01-LAB-MAIN",
+      "category": "engineering"
+    },
+    {
+      "key": "engineering-intelligence-rev01-2T-LAB",
+      "category": "engineering"
+    },
+    {
+      "key": "engineering-intelligence-rev01-TWIN-MAIN",
+      "category": "engineering"
+    },
+    {
+      "key": "engineering-intelligence-rev01-DIGITAL-TWIN",
+      "category": "engineering"
     }
   ]
 }

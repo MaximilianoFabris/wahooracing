@@ -5,6 +5,12 @@ const labels={'completed':'Completed','in-progress':'In progress','planned':'Pla
 const activityAgents=[...agents,{id:'claude',name:'Claude Code'}];
 const agentName=id=>activityAgents.find(agent=>agent.id===id)?.name??id;
 const related={
+ "c01-b1-12500-reviewed-20261202":[["evolution-of-an-engine","Read the engineering chapter"]],
+ "c01-b1-13000-reviewed-20261203":[["evolution-of-an-engine","Read the engineering chapter"]],
+ "c01-b2-counterevidence-20261203":[["evolution-of-an-engine","Read the engineering chapter"]],
+ "c01-b3-reviewed-20261203":[["evolution-of-an-engine","Read the engineering chapter"]],
+ "c03-cfd-v030-capability-20261130":[["the-wahoo-digital-twin","Read the engineering chapter"]],
+ "c02-installed-capability-review-20261203":[["engineering-our-own-intelligence","Read the engineering chapter"]],
  'pipe104-12500-review-20261202':[['37-hp-in-simulation','Read the next modeled milestone']],
  'r20-pipe104-review-20261130':[['beyond-28-hp','Read Beyond 28 HP']],
  'r20-diagnostic-review-20261129':[['beyond-port-timing','Read the qualified R20 development story']],

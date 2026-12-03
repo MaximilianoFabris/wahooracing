@@ -4788,6 +4788,207 @@
           ]
         }
       ]
+    },
+    {
+      "id": "engineering-intelligence-rev01",
+      "title": "Engineering Intelligence — engine, software and whole-machine design",
+      "revision": "Rev01",
+      "posts": [
+        {
+          "id": "EVO-MAIN",
+          "title": "The evolution of an engine — cover",
+          "format": "Single image · 1080 × 1350",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-MAIN.png",
+              "alt": "Dark Wahoo standalone cover headed Evolution, with evidence. An engineering family tree contains source-derived branches and a dotted counterevidence relationship. A faint numeric window display is overlaid with illustrative azimuth positions; it is not complete physical cylinder geometry. The face calls the tree a curated engineering family, not genetic-algorithm ancestry. No folio."
+            }
+          ],
+          "caption": "Evolution has branches.\n\nWahoo's engine family tree records where each configuration came from—and what it taught us. R20 was an engineering-selected, mixed-source seed. PIPE102 and PIPE104 were controlled branches. B2's lower result stayed in the record and helped inform B3, whose actual file parent was B1.\n\nAt 12,500 RPM, the commercial model returned 37.00 hp for PIPE104, 37.60 for B1, 35.23 for B2 and 38.63 for B3. The highest eligible sampled power in this frozen review remains B1's 38.78 hp at 13,000 RPM.\n\nThese are limited numerical outputs with model warnings. Physical validation is pending. The family tree is curated engineering genealogy, not evidence of a genetic-algorithm campaign. Forty hp remains a numerical objective.\n\nSource cutoff: 3 December 2026, 16:22 UTC.",
+          "hashtags": [
+            "#WahooRacing",
+            "#Engineering",
+            "#EngineDevelopment",
+            "#Simulation",
+            "#TwoStroke"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW"
+        },
+        {
+          "id": "EVOLUTION",
+          "title": "The evolution of an engine",
+          "format": "6-card carousel · 1080 × 1350",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-01.png",
+              "alt": "Dark Wahoo cover headed Great engines are evolved. Not guessed. A source-defined engineering family tree shows branches, retained alternatives and a counterevidence connection. A faint numeric window coordinate display sits behind the tree; its azimuths are illustrative and it is not a complete physical cylinder. The face identifies recorded engineering decisions, not automatic genetic-algorithm ancestry. Slide 1 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-02.png",
+              "alt": "Light Wahoo genealogy with eleven preserved identifiers: P3, E05, RS125_reference, R20, PIPE102, PIPE104, WNG_B1, WNG_B2, WNG_B3, WR20_M2A02 and WNG_A2. P3 derives to E05. E05 components and RS125 donor architecture contribute to R20. PIPE102 and PIPE104 are separate controlled R20-relative pipe variants. PIPE104 leads to B1 and to an alternative held M2A02 path; M2A02 leads to A2. B1 is parent to B2 and B3. A dotted B2 to B3 connection is counterevidence, not parentage. A six-style legend distinguishes relationship types. Slide 2 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-03.png",
+              "alt": "Dark matched-speed comparison headed Every configuration teaches us something. At 12,500 RPM, four bars share a common zero on a 0 to 45 mechanical hp scale: PIPE104 37.00, WNG_B1 37.60, WNG_B2 35.23, WNG_B3 38.63. B2's lower result informed B3 selection. Commercial modeled net power, limited numerical outputs with warnings; physical validation pending. Slide 3 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-04.png",
+              "alt": "Light chart of ten selected chronological commercial model milestones, all bars starting at zero on a 0 to 45 mechanical hp scale. E05 at 10,000 RPM: 11.39; R20 at 10,000: 24.83; PIPE102 at 10,000: 25.98; PIPE104 at 10,000: 26.82; at 10,500: 28.73; at 12,000: 35.22; at 12,500: 37.00; at 13,000: 37.74; WNG_B1 at 12,500: 37.60; at 13,000: 38.78. E05 is exploratory; others are limited. Physical validation pending. Slide 4 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-05.png",
+              "alt": "Dark nonspatial role schematic headed Architecture opens a different path. Current R20/B-family labels identify bridged exhaust and five transfer windows in three groups, two plus two plus one. A separate WR20_M2A02 to WNG_A2 branch shows the roles auxiliary, main exhaust and auxiliary. Proposed main-plus-two-auxiliary architecture remains under compatibility and physical holds with no eligible power result. Shapes do not depict physical port geometry. Slide 5 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-06.png",
+              "alt": "Dark card headed The search continues. Large 40 HP is labelled numerical objective. WNG_B1's 38.78 hp at 13,000 RPM is the highest eligible sampled power in the reviewed set. Forty hp is not achieved or a hardware rating. Model warnings remain and physical validation is pending. Slide 6 of 6."
+            }
+          ],
+          "caption": "Evolution has branches.\n\nWahoo's engine family tree records where each configuration came from—and what it taught us. R20 was an engineering-selected, mixed-source seed. PIPE102 and PIPE104 were controlled branches. B2's lower result stayed in the record and helped inform B3, whose actual file parent was B1.\n\nAt 12,500 RPM, the commercial model returned 37.00 hp for PIPE104, 37.60 for B1, 35.23 for B2 and 38.63 for B3. The highest eligible sampled power in this frozen review remains B1's 38.78 hp at 13,000 RPM.\n\nThese are limited numerical outputs with model warnings. Physical validation is pending. The family tree is curated engineering genealogy, not evidence of a genetic-algorithm campaign. Forty hp remains a numerical objective.\n\nSource cutoff: 3 December 2026, 16:22 UTC.",
+          "hashtags": [
+            "#WahooRacing",
+            "#Engineering",
+            "#EngineDevelopment",
+            "#Simulation",
+            "#TwoStroke"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW"
+        },
+        {
+          "id": "LAB-MAIN",
+          "title": "Engineering our own intelligence — cover",
+          "format": "Single image · 1080 × 1350",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-MAIN.png",
+              "alt": "Dark Wahoo cover reading Engineering Our Own Intelligence. A source-derived window map is rolled around a54mm reference bore,with application display-default azimuths. This is not complete cylinder hardware. A genuine cropped family-detail interface supports the numerical-software story. No slide number."
+            }
+          ],
+          "caption": "Our engine. Our engineering software.\n\nWahoo 2T Lab connects engine geometry, a numerical cycle model and three design questions: what does this configuration do, what might improve within our constraints, and what could approach a target?\n\nReal bounded evolutionary demonstrations are recorded — including a target that was not reached. Our reference library preserves historical numerical evidence with its source and use restrictions. Neither a collected result nor agreement between models is physical validation.\n\nThe ambition is thousands of configurations and better engineering decisions. That large-scale capability is still ahead of us.",
+          "hashtags": [
+            "#WahooRacing",
+            "#Engineering",
+            "#EngineDevelopment",
+            "#Simulation",
+            "#Design"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW"
+        },
+        {
+          "id": "2T-LAB",
+          "title": "Engineering our own intelligence",
+          "format": "7-card carousel · 1080 × 1350",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-01.png",
+              "alt": "Light Wahoo cover reading Our engine. Our software. An enlarged genuine source-defined liner map is paired with a privacy-safe crop of the actual Wahoo 2T Lab family-detail interface. Display-default azimuths are labelled. Independent numerical software. Card 1 of 7."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-02.png",
+              "alt": "Schematic connections between intake, reed, crankcase, transfer ducts, cylinder and exhaust. Below is the genuine saved PIPE104 pressure history at 10,000 rpm, blue cylinder and white crankcase, versus crank angle. It is labelled numerical and restricted. Card 2 of 7."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-03.png",
+              "alt": "Three design questions: forward, what does this design do; maximum performance, what could improve within these bounds; target-driven, which configurations approach a target. Labels distinguish implemented numerical results, a bounded search demonstration and a target not reached. Card 3 of 7."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-04.png",
+              "alt": "A real saved evolutionary demonstration: population six, three generations, 21 evaluations. The plotted best screening indicated horsepower rises between generations one and two. The finalist re-evaluation is 28.62 indicated hp. A separate target demo returns 28.59 hp and misses 30 plus or minus 0.5 hp. Results remain provisional and restricted. Card 4 of 7."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-05.png",
+              "alt": "Actual source-defined PIPE104 windows shown in an unwrapped liner projection with depth below deck in millimetres and display-default azimuths. Below, genuine geometric opening-area curves show exhaust in blue and total transfers in grey versus crank angle. This is a numerical representation, not a manufacturing release. Card 5 of 7."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-06.png",
+              "alt": "The reference-library snapshot of 3 December 2026: 69 historical experiment IDs, 76 versioned records, 78 latest experiment/RPM observations and 1,215 latest indexed tables. New collector runs observed: zero. Admitted calibration or training records: zero. Historical harvest is distinguished from newly automated experiments. Card 6 of 7."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-07.png",
+              "alt": "Light closing card with a symbolic dotted design space, clearly labelled Future objective. Text reads Thousands of designs. One stronger solution. Not a completed campaign. Qualify the evaluator. Explore with purpose. Keep the evidence. Card 7 of 7."
+            }
+          ],
+          "caption": "Our engine. Our engineering software.\n\nWahoo 2T Lab connects engine geometry, a numerical cycle model and three design questions: what does this configuration do, what might improve within our constraints, and what could approach a target?\n\nReal bounded evolutionary demonstrations are recorded — including a target that was not reached. Our reference library preserves historical numerical evidence with its source and use restrictions. Neither a collected result nor agreement between models is physical validation.\n\nThe ambition is thousands of configurations and better engineering decisions. That large-scale capability is still ahead of us.",
+          "hashtags": [
+            "#WahooRacing",
+            "#Engineering",
+            "#EngineDevelopment",
+            "#Simulation",
+            "#Design"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW"
+        },
+        {
+          "id": "TWIN-MAIN",
+          "title": "The Wahoo Digital Twin — cover",
+          "format": "Single image · 1080 × 1350",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-MAIN.png",
+              "alt": "Wahoo Digital Twin opener: actual Wahoo board geometry anchors the whole-machine engineering ambition. Product visualization, not a physical test or completed coupled simulation. Concept atmosphere is artistic, not computed flow. The adjacent PIPE104 port-window display uses exact numerical outlines on a reference bore with application-default azimuths, not native manufactured geometry. The small heave chart uses 301 decimated historical CFD002 rows; it cannot establish extrema or stability."
+            }
+          ],
+          "caption": "Engineering the entire machine.\n\nAn engine, a jet pump and a hull have to work together. We are developing the tools to understand those relationships: Wahoo 2T Lab, Wahoo CFD and a growing library of sourced engineering evidence.\n\nToday: separate applications, geometry checks, case preparation and traceable numerical research. The next ambition: connect power, intake, pump and hull behaviour within a qualified whole-machine workflow.\n\nThe water image is genuine historical H0-CFD-002 evidence: 20 km/h prescribed inflow, free heave/pitch, no rider or jet thrust, still transient. The new Wahoo CFD application’s inspected H0 jobs remain prepared and unsolved. Full physical coupling and validation remain ahead.\n\nProduct images combine unchanged native board geometry with a concept studio atmosphere, not an on-water test. The port display is a numerical window representation, not complete hardware.\n\nProgress also includes lower results. PIPE104/B1/B2 at 12,500 RPM: 37.00/37.60/35.23 modeled net mechanical hp, with model warnings retained. Counterevidence helps us ask the next question.\n\nThe technology behind the ride. wahooracing.com",
+          "hashtags": [
+            "#WahooRacing",
+            "#DigitalTwin",
+            "#Engineering",
+            "#Hydrodynamics",
+            "#Jetboard"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW"
+        },
+        {
+          "id": "DIGITAL-TWIN",
+          "title": "The Wahoo Digital Twin",
+          "format": "7-card carousel · 1080 × 1350",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-01.png",
+              "alt": "Wahoo Digital Twin opener: actual Wahoo board geometry anchors the whole-machine engineering ambition. Product visualization, not a physical test or completed coupled simulation. Concept atmosphere is artistic, not computed flow. The adjacent PIPE104 port-window display uses exact numerical outlines on a reference bore with application-default azimuths, not native manufactured geometry. The small heave chart uses 301 decimated historical CFD002 rows; it cannot establish extrema or stability."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-02.png",
+              "alt": "Source-based ecosystem diagram: existing Wahoo2TLab, WahooCFD and shared source files are connected by solid lines; future engine–pump–hull physical coupling uses dashed lines. Engine CFD is identified as a separate preparation workstream."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-03.png",
+              "alt": "WahooCFD interface introduces geometry import, checks and case preparation. Inspected H0 application jobs are PREPARED and unsolved; job-control fixture tests are distinct from historical executed OpenFOAM research. Screenshot provenance is separately recorded."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-04.png",
+              "alt": "Genuine historical H0-CFD-002 water–air interface at alpha.water0.5, coloured by velocity magnitude0–7m/s. Final tau1.499980918532212s after release, absolute solver time3.079964627532212s. Prescribed20km/h inflow, free heave/pitch, other motions constrained, no rider or jet thrust. Provisional transient, no physical validation."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-05.png",
+              "alt": "Future integration diagram links engine power, torque and RPM; pump characteristics; intake and hull resistance; propulsion efficiency and cavitation limits. Dashed links explicitly denote a development objective; no coupled-system result is claimed."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-06.png",
+              "alt": "Design, simulate, compare, learn, evolve. Common-zero bars show commercial modeled net mechanical power at12500RPM: PIPE10437.00hp, B137.60hp, B235.23hp. Model warnings retained and physical validation pending. Engineering-selected variations, not genetic-algorithm genealogy; B2 lower result is useful counterevidence."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-07.png",
+              "alt": "Closing Wahoo product visualization with the statement The technology behind the ride, a connected engineering ambition and wahooracing.com. Future direction, not a fully operational digital twin."
+            }
+          ],
+          "caption": "Engineering the entire machine.\n\nAn engine, a jet pump and a hull have to work together. We are developing the tools to understand those relationships: Wahoo 2T Lab, Wahoo CFD and a growing library of sourced engineering evidence.\n\nToday: separate applications, geometry checks, case preparation and traceable numerical research. The next ambition: connect power, intake, pump and hull behaviour within a qualified whole-machine workflow.\n\nThe water image is genuine historical H0-CFD-002 evidence: 20 km/h prescribed inflow, free heave/pitch, no rider or jet thrust, still transient. The new Wahoo CFD application’s inspected H0 jobs remain prepared and unsolved. Full physical coupling and validation remain ahead.\n\nProduct images combine unchanged native board geometry with a concept studio atmosphere, not an on-water test. The port display is a numerical window representation, not complete hardware.\n\nProgress also includes lower results. PIPE104/B1/B2 at 12,500 RPM: 37.00/37.60/35.23 modeled net mechanical hp, with model warnings retained. Counterevidence helps us ask the next question.\n\nThe technology behind the ride. wahooracing.com",
+          "hashtags": [
+            "#WahooRacing",
+            "#DigitalTwin",
+            "#Engineering",
+            "#Hydrodynamics",
+            "#Jetboard"
+          ],
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW"
+        }
+      ]
     }
   ]
 }
