@@ -1,0 +1,24 @@
+{
+  "owner_direction": "Remove unnecessary separate cover posts",
+  "date": "2026-12-04",
+  "removed_entries": [
+    "EVO-MAIN",
+    "LAB-MAIN",
+    "TWIN-MAIN"
+  ],
+  "remaining_posts": {
+    "EVOLUTION": 110,
+    "2T-LAB": 111,
+    "DIGITAL-TWIN": 112
+  },
+  "card_counts": [
+    6,
+    7,
+    7
+  ],
+  "earlier_posts_1_to_109_unchanged": true,
+  "carousel_artwork_unchanged": true,
+  "journal_and_milestones_unchanged": true,
+  "original_cover_files": "Retained as historical assets; absent from current gallery and Rev02 download",
+  "social_account_posting": false
+}

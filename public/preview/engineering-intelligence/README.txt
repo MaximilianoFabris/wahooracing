@@ -1,8 +1,12 @@
-Wahoo Racing — Engineering Intelligence / Rev01
-3 December 2026
+Wahoo Racing — Engineering Intelligence / Rev02
+4 December 2026
 
-20 carousel cards and 3 standalone covers,1080 × 1350 pixels.
-Engine evolution / Wahoo 2T Lab / Wahoo Digital Twin.
+Three carousels,20 cards total,1080 × 1350 pixels:
+Post110 — Engine evolution (6 cards)
+Post111 — Wahoo2TLab (7 cards)
+Post112 — WahooDigitalTwin (7 cards)
+
+The first slide is each carousel’s cover. No additional cover posts are included.
 
 Commercial modeled net power retains source-specific qualification and model warnings. Independent indicated power is a different quantity. Physical validation is pending. Forty hp and integrated propulsion coupling remain future objectives.
 

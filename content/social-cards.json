@@ -4792,29 +4792,8 @@
     {
       "id": "engineering-intelligence-rev01",
       "title": "Engineering Intelligence — engine, software and whole-machine design",
-      "revision": "Rev01",
+      "revision": "Rev02",
       "posts": [
-        {
-          "id": "EVO-MAIN",
-          "title": "The evolution of an engine — cover",
-          "format": "Single image · 1080 × 1350",
-          "cards": [
-            {
-              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C01-MAIN.png",
-              "alt": "Dark Wahoo standalone cover headed Evolution, with evidence. An engineering family tree contains source-derived branches and a dotted counterevidence relationship. A faint numeric window display is overlaid with illustrative azimuth positions; it is not complete physical cylinder geometry. The face calls the tree a curated engineering family, not genetic-algorithm ancestry. No folio."
-            }
-          ],
-          "caption": "Evolution has branches.\n\nWahoo's engine family tree records where each configuration came from—and what it taught us. R20 was an engineering-selected, mixed-source seed. PIPE102 and PIPE104 were controlled branches. B2's lower result stayed in the record and helped inform B3, whose actual file parent was B1.\n\nAt 12,500 RPM, the commercial model returned 37.00 hp for PIPE104, 37.60 for B1, 35.23 for B2 and 38.63 for B3. The highest eligible sampled power in this frozen review remains B1's 38.78 hp at 13,000 RPM.\n\nThese are limited numerical outputs with model warnings. Physical validation is pending. The family tree is curated engineering genealogy, not evidence of a genetic-algorithm campaign. Forty hp remains a numerical objective.\n\nSource cutoff: 3 December 2026, 16:22 UTC.",
-          "hashtags": [
-            "#WahooRacing",
-            "#Engineering",
-            "#EngineDevelopment",
-            "#Simulation",
-            "#TwoStroke"
-          ],
-          "revision": "Rev01",
-          "reviewStatus": "OWNER_REVIEW"
-        },
         {
           "id": "EVOLUTION",
           "title": "The evolution of an engine",
@@ -4852,27 +4831,6 @@
             "#EngineDevelopment",
             "#Simulation",
             "#TwoStroke"
-          ],
-          "revision": "Rev01",
-          "reviewStatus": "OWNER_REVIEW"
-        },
-        {
-          "id": "LAB-MAIN",
-          "title": "Engineering our own intelligence — cover",
-          "format": "Single image · 1080 × 1350",
-          "cards": [
-            {
-              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C02-MAIN.png",
-              "alt": "Dark Wahoo cover reading Engineering Our Own Intelligence. A source-derived window map is rolled around a54mm reference bore,with application display-default azimuths. This is not complete cylinder hardware. A genuine cropped family-detail interface supports the numerical-software story. No slide number."
-            }
-          ],
-          "caption": "Our engine. Our engineering software.\n\nWahoo 2T Lab connects engine geometry, a numerical cycle model and three design questions: what does this configuration do, what might improve within our constraints, and what could approach a target?\n\nReal bounded evolutionary demonstrations are recorded — including a target that was not reached. Our reference library preserves historical numerical evidence with its source and use restrictions. Neither a collected result nor agreement between models is physical validation.\n\nThe ambition is thousands of configurations and better engineering decisions. That large-scale capability is still ahead of us.",
-          "hashtags": [
-            "#WahooRacing",
-            "#Engineering",
-            "#EngineDevelopment",
-            "#Simulation",
-            "#Design"
           ],
           "revision": "Rev01",
           "reviewStatus": "OWNER_REVIEW"
@@ -4918,27 +4876,6 @@
             "#EngineDevelopment",
             "#Simulation",
             "#Design"
-          ],
-          "revision": "Rev01",
-          "reviewStatus": "OWNER_REVIEW"
-        },
-        {
-          "id": "TWIN-MAIN",
-          "title": "The Wahoo Digital Twin — cover",
-          "format": "Single image · 1080 × 1350",
-          "cards": [
-            {
-              "imageURL": "/preview/social-cards/images/engineering-intelligence-rev01/C03-MAIN.png",
-              "alt": "Wahoo Digital Twin opener: actual Wahoo board geometry anchors the whole-machine engineering ambition. Product visualization, not a physical test or completed coupled simulation. Concept atmosphere is artistic, not computed flow. The adjacent PIPE104 port-window display uses exact numerical outlines on a reference bore with application-default azimuths, not native manufactured geometry. The small heave chart uses 301 decimated historical CFD002 rows; it cannot establish extrema or stability."
-            }
-          ],
-          "caption": "Engineering the entire machine.\n\nAn engine, a jet pump and a hull have to work together. We are developing the tools to understand those relationships: Wahoo 2T Lab, Wahoo CFD and a growing library of sourced engineering evidence.\n\nToday: separate applications, geometry checks, case preparation and traceable numerical research. The next ambition: connect power, intake, pump and hull behaviour within a qualified whole-machine workflow.\n\nThe water image is genuine historical H0-CFD-002 evidence: 20 km/h prescribed inflow, free heave/pitch, no rider or jet thrust, still transient. The new Wahoo CFD application’s inspected H0 jobs remain prepared and unsolved. Full physical coupling and validation remain ahead.\n\nProduct images combine unchanged native board geometry with a concept studio atmosphere, not an on-water test. The port display is a numerical window representation, not complete hardware.\n\nProgress also includes lower results. PIPE104/B1/B2 at 12,500 RPM: 37.00/37.60/35.23 modeled net mechanical hp, with model warnings retained. Counterevidence helps us ask the next question.\n\nThe technology behind the ride. wahooracing.com",
-          "hashtags": [
-            "#WahooRacing",
-            "#DigitalTwin",
-            "#Engineering",
-            "#Hydrodynamics",
-            "#Jetboard"
           ],
           "revision": "Rev01",
           "reviewStatus": "OWNER_REVIEW"
