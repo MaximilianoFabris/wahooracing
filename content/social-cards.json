@@ -4926,6 +4926,92 @@
           "reviewStatus": "OWNER_REVIEW"
         }
       ]
+    },
+    {
+      "id": "hull02-design-rev01",
+      "title": "Hull02 — a second design direction",
+      "revision": "Rev01",
+      "posts": [
+        {
+          "id": "REVEAL",
+          "title": "A new direction — Hull02",
+          "format": "3-card carousel · 1080 × 1440",
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW",
+          "caption": "A new direction for Wahoo.\n\nMeet Hull02: our second board design option. From the overall outline to the stern, rails and bow, these views explore another expression of the Wahoo form.\n\nThe question is still open. Which details catch your eye?\n\nNative CAD-derived product renders. The opening water setting is artistic; the hull remains a digital design study in development.",
+          "hashtags": [
+            "#WahooRacing",
+            "#Jetboard",
+            "#HullDesign",
+            "#IndustrialDesign",
+            "#DesignDevelopment"
+          ],
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/hull02-design-rev01/REVEAL-01.png",
+              "alt": "A new direction. Hull02, Wahoo’s second digital board option, is shown in a near-horizontal native three-quarter render over an artistic blue-water setting. Actual board geometry and branding are preserved. The setting is concept artwork, not an on-water test."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/hull02-design-rev01/REVEAL-02.png",
+              "alt": "The lines. The details. A close native-camera view of Hull02’s stern, rails, outlet and matte fins shows the actual second-model surface design. A digital design study with no performance claim."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/hull02-design-rev01/REVEAL-03.png",
+              "alt": "Another perspective. A new native Blender camera studies the bow and rail of Hull02 on a light Wahoo studio background. The design remains in development."
+            }
+          ]
+        },
+        {
+          "id": "EVERY-SIDE",
+          "title": "Every side — Hull02",
+          "format": "Single image · 1080 × 1440",
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW",
+          "caption": "Every side of our second hull.\n\nDeck. Underside. Profile. Hull02 in the same three-view treatment as our first option, with the exterior shown clearly and at a common scale.\n\nA digital design study in development. The control harness is omitted from these views for clarity.\n\nExplore the build at wahooracing.com",
+          "hashtags": [
+            "#WahooRacing",
+            "#Jetboard",
+            "#ProductDesign",
+            "#CarbonFiber",
+            "#HullDesign"
+          ],
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/hull02-design-rev01/EVERY-SIDE.png",
+              "alt": "Every side. Wahoo Hull02 shown as deck, underside and profile, all bows up and at the same orthographic scale, on the white studio layout requested from Post95. The hand-control harness is omitted to reveal the exterior. Digital design study in development."
+            }
+          ]
+        },
+        {
+          "id": "COMPARE",
+          "title": "Hull01 / Hull02 — the shape of the choice",
+          "format": "3-card carousel · 1080 × 1440",
+          "revision": "Rev01",
+          "reviewStatus": "OWNER_REVIEW",
+          "caption": "Two hulls. One Wahoo ambition.\n\nCompare the deck, side profile and underside of Hull01 and Hull02. Both are shown with matching orthographic cameras at the same physical scale, so the differences in form can speak for themselves.\n\nThese are developing digital design options. Performance needs its own qualified evaluation.\n\nWhich direction would you explore further?",
+          "hashtags": [
+            "#WahooRacing",
+            "#Jetboard",
+            "#DesignStudy",
+            "#HullDesign",
+            "#ProductDevelopment"
+          ],
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/hull02-design-rev01/COMPARE-01.png",
+              "alt": "Two hulls. Wahoo Hull01 and Hull02 shown in matching deck views at an identical orthographic camera scale. Hull01 is labelled first and Hull02 second. Digital design alternatives; these images compare visible form and do not establish performance."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/hull02-design-rev01/COMPARE-02.png",
+              "alt": "Profile, compared. Wahoo Hull01 and Hull02 shown in matching profile views at an identical orthographic camera scale. Hull01 is labelled first and Hull02 second. Digital design alternatives; these images compare visible form and do not establish performance."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/hull02-design-rev01/COMPARE-03.png",
+              "alt": "Turn it over. Wahoo Hull01 and Hull02 shown in matching underside views at an identical orthographic camera scale. Hull01 is labelled first and Hull02 second. Digital design alternatives; these images compare visible form and do not establish performance."
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -2647,6 +2647,48 @@
       "source": "Social_Media/Instagram/Engineering_Intelligence_Rev01_PRIVATE_20261203/exports/c03-07.png",
       "bytes": 314586,
       "sha256": "27b0a38472fea1207a71e6ada502eca41e243ceb1adaf34971a9835a7e2936f6"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hull02-design-rev01/REVEAL-01.png",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/exports/REVEAL-01.png",
+      "bytes": 1243259,
+      "sha256": "f4afb2f26ad9ec8d0543fa884cf38b45e19a5d58c611ff915d662c6fc4283f81"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hull02-design-rev01/REVEAL-02.png",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/exports/REVEAL-02.png",
+      "bytes": 600481,
+      "sha256": "35ec148a094e7416d1f39f8384c10575b7f71538c7b6a3b48db29b96922b7607"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hull02-design-rev01/REVEAL-03.png",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/exports/REVEAL-03.png",
+      "bytes": 1104776,
+      "sha256": "930a461e9e6a558a22909c9c877ce78468743f123df70d4bd1175cabdedb7f1b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hull02-design-rev01/EVERY-SIDE.png",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/exports/EVERY-SIDE.png",
+      "bytes": 1319203,
+      "sha256": "9c49af3578f1f8ce64119e067441f3b020a27ca9fc92112e471b2e311a913d5d"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hull02-design-rev01/COMPARE-01.png",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/exports/COMPARE-01.png",
+      "bytes": 1290328,
+      "sha256": "2fb4e7b11b4aa3a34c30bad6fc26bf27a687e3f28341bbc0eac16c495db328d5"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hull02-design-rev01/COMPARE-02.png",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/exports/COMPARE-02.png",
+      "bytes": 1052138,
+      "sha256": "6ba3309c0e4687be818f4b2edf40142d2ce2c2aabcf7a24ce5f7801fa4e533d9"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/hull02-design-rev01/COMPARE-03.png",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/exports/COMPARE-03.png",
+      "bytes": 1195955,
+      "sha256": "9524bbe954f06c52bd90af980e10a68cd213e32686f1f6d3219e02ea15318883"
     }
   ],
   "sources": [
@@ -2994,9 +3036,14 @@
       "batch": "engineering-intelligence-rev01",
       "source": "Social_Media/Instagram/Engineering_Intelligence_Rev01_PRIVATE_20261203/release/Cover_Correction_20261204/CAMPAIGN_PUBLIC_REV02.json",
       "sha256": "fab20aab4b757bee238c4853f29d29cfcdadb750f4ab503cca028232ff2a5e8b"
+    },
+    {
+      "batch": "hull02-design-rev01",
+      "source": "Social_Media/Instagram/Hull02_Design_Rev01_20261204/release/PUBLIC_CAMPAIGN_SOURCE.json",
+      "sha256": "8dbc0811f17b91da16515270dd432aea3de878357d27435599aaef80bc4b92a7"
     }
   ],
-  "projectionSha256": "5dbf221ac339cd5afd15e3d4d5e5bb8ac56dab7c905c4f747693260dff65eb7a",
+  "projectionSha256": "36a77485c1d719f95591da5f1f248716fc356bea8845b958b751817c135ed732",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",

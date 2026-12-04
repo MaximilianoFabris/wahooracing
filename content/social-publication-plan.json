@@ -457,6 +457,18 @@
     {
       "key": "engineering-intelligence-rev01-DIGITAL-TWIN",
       "category": "engineering"
+    },
+    {
+      "key": "hull02-design-rev01-REVEAL",
+      "category": "product"
+    },
+    {
+      "key": "hull02-design-rev01-EVERY-SIDE",
+      "category": "product"
+    },
+    {
+      "key": "hull02-design-rev01-COMPARE",
+      "category": "product"
     }
   ]
 }
