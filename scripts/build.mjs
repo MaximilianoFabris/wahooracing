@@ -87,6 +87,7 @@ if(h0Enabled){
 }
 // Within a study date, retain the recorded publication sequence (newest first).
 allUpdates.sort((a,b)=>(b.updatedDate||b.date||'').localeCompare(a.updatedDate||a.date||'')||(b.publicationSequence||0)-(a.publicationSequence||0));
+allUpdates.unshift(JSON.parse(await readFile(path.join(root,'content/when-does-the-exhaust-pulse-arrive.json'),'utf8')));
 const updates=allUpdates.filter(u=>u.status==='published');
 const g030StorySlugs=['engineering-supplier-supported-details','designing-cnc-cylinder-cooling','toward-generative-engine-design'];
 const g030SectionsPublished=g030StorySlugs.every(slug=>updates.some(u=>u.slug===slug));
@@ -152,6 +153,7 @@ for(const n of ['hero','air','structure','collection','tanks','service'])dayDraw
 for(const n of ['hero','opening','paths','connections','hatch','context'])dayDrawingPaths.push('/assets/engineering/fuel002-nov12/'+n+'.png');
 for(const n of ['passages','section'])dayDrawingPaths.push('/assets/engineering/a43-cnc-engine/'+n+'.png');
 for(const n of ["hero", "interference", "motion", "revised-case", "clearance", "next-interfaces"])dayDrawingPaths.push('/assets/engineering/a45-crankcase/'+n+'.png');
+dayDrawingPaths.push(...['hero','baseline-timing','baseline-imep','probe-reference'].map(n=>'/assets/engineering/grace002-pulse-arrival/'+n+'.png'));
 await writeFile(path.join(out,'drawing-themes.js'),'window.wahooDayDrawings='+JSON.stringify(dayDrawingPaths.slice().sort())+';');
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -209,7 +211,7 @@ async function write(url,title,body){
   }
 const rel=url==='/'?'index.html':url.replace(/^\//,'')+'index.html';const file=path.join(out,rel);await mkdir(path.dirname(file),{recursive:true});await writeFile(file,layout(title,body,url));pages.push(rel);}
 const sectionFigures=await Promise.all([25,50,75,90].map(async station=>({station,svg:(await readFile(path.join(root,'public/assets/hull-section-'+station+'.svg'),'utf8')).replaceAll('id="title"','id="station-'+station+'-title"').replaceAll('id="desc"','id="station-'+station+'-desc"').replace('aria-labelledby="title desc"','aria-labelledby="station-'+station+'-title station-'+station+'-desc"')})));
-await write('/','Engineering at the edge of water',rev01Home({site,updates,sections,img,link,card,chart,flow,sectionFigures,journalThumbnail:u=>img(u.thumbnail||u.hero||thumbnailFiles.get(u.slug),u.thumbnailAlt||u.heroAlt||u.title)}));
+await write('/','Engineering at the edge of water',rev01Home({site,updates,sections,img,link,card,chart,flow,sectionFigures,journalThumbnail:u=>img(u.thumbnail||u.hero||thumbnailFiles.get(u.slug),u.thumbnailAlt||u.heroAlt||u.title)})+boardViewer({embedded:true}));
 await write('/systems/','Engineering',pageIntro('ENGINEERING','One board.<br>Connected engineering.','Explore each system and the development records that connect it to the whole board.')+intelligenceEntry()+`<div class="wrap engineering-roadmap-link"><a class="text-link" href="/roadmap/">Road map →</a></div><section class="wrap systems-index">${site.systems.map((s,i)=>`<a href="/systems/${s.slug}/"><div class="system-symbol">${systemIcon(i)}<span class="number">${String(i+1).padStart(2,'0')}</span></div><div><h2>${s.name}</h2><p>${s.summary}</p><small>${s.kind==='register'?'Shared register · scoped source coverage':updates.some(u=>u.systems.includes(s.slug))?'Development records available':'System overview · detailed records to follow'}</small></div>${arrow}</a>`).join('')}</section>`);
 await write('/simulator/','Simulator',simulatorPage());
 const reviewPages=JSON.parse(await readFile(path.join(root,'content/review-pages.json'),'utf8'));

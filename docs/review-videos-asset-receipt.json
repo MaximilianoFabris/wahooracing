@@ -52,18 +52,28 @@
     },
     {
       "url": "/preview/videos/two-forms-one-wahoo-film.mp4",
-      "bytes": 4880366,
-      "sha256": "70ae2ae4b82636d07e4a597a9796975092c32cbe616e6ee2306f015a53dd6968"
+      "bytes": 3218017,
+      "sha256": "718e6b83ca7ddc9f5910dd265c6aeabd8e26bba3d8ef62ceda1385cb710cd792"
     },
     {
       "url": "/preview/videos/two-forms-one-wahoo-film.png",
-      "bytes": 1751977,
-      "sha256": "110e90b320193b179a759b64cba01e6fb23b14efef8bf128528bbe9cc431de3f"
+      "bytes": 1362316,
+      "sha256": "9d8e85bfcf1327aba45157b3e1a4d64ef6a4d135adfa070b2eadae250c6ecb61"
     },
     {
       "url": "/preview/videos/two-forms-one-wahoo-film-thumb.png",
-      "bytes": 1398287,
-      "sha256": "bfd5550103d360f1717fcc6777f78572d199f7f355165e17200d6ee67cbf3d65"
+      "bytes": 1362316,
+      "sha256": "9d8e85bfcf1327aba45157b3e1a4d64ef6a4d135adfa070b2eadae250c6ecb61"
+    },
+    {
+      "url": "/preview/videos/every-study-new-direction-film.mp4",
+      "bytes": 3424827,
+      "sha256": "c787828662c588bd9940161c10136a6eff06f8d22f00c2f17300bba62da1f4b5"
+    },
+    {
+      "url": "/preview/videos/every-study-new-direction-film.png",
+      "bytes": 1578339,
+      "sha256": "83768ffd7c255a138fff791300418924fdd6b2f2ccca0eb767e549da6e891837"
     }
   ],
   "scope": "Only finished public films and their posters. No raw geometry or private production sources."

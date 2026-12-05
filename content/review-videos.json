@@ -69,13 +69,29 @@
       "publication": "published",
       "seconds": 15,
       "width": 1080,
-      "height": 1920,
-      "aspectLabel": "9:16",
+      "height": 1440,
+      "aspectLabel": "3:4",
       "hasAudio": true,
-      "description": "Carbon up close. Two moving hull reveals. Matched deck and profile views, followed by a paired Wahoo finish.",
+      "description": "Recomposed in Wahoo’s standard 3:4 format: carbon detail, moving hull reveals, matched decks and profiles, and a paired finish.",
       "scope": "Native CAD-derived design animation. Artistic water and original sound atmosphere. Digital design studies; no physical riding footage or performance ranking.",
-      "transcript": "0.0–1.8 seconds: a moving close-up reveals the mirrored carbon weave, white\nstripes and Max signature. Text: Designed to differ.\n1.8–4.8: the original Hull01 turns through a bow-up three-quarter view over a\ndark blue water atmosphere. Text: Hull01. The original form.\n4.8–7.8: a matched cut introduces the rounded bow and revised form of Hull02.\nText: Hull02. A new direction.\n7.8–9.8: both decks appear bow-up on white, at a common physical scale.\nText: Two hulls. One view. Labels identify Hull01 and Hull02.\n9.8–11.8: the two side profiles appear stacked on white, bows to the right,\nagain at common scale. Text: Read the profile.\n11.8–15.0: both native hulls return together against the dark water atmosphere.\nText: Two forms. One Wahoo. wahooracing.com. Digital design studies.\nOriginal atmospheric sound design accompanies the film. No speech, physical\ntest footage, numerical flow field or performance ranking is presented.",
+      "transcript": "0.0–1.8 seconds: a moving close-up reveals the mirrored carbon weave, white\nstripes and Max signature. Text: Designed to differ.\n1.8–4.8: the original Hull01 turns through a bow-up three-quarter view over a\ndark blue water atmosphere. Text: Hull01. The original form.\n4.8–7.8: a matched cut introduces the rounded bow and revised form of Hull02.\nText: Hull02. A new direction.\n7.8–9.8: both decks appear bow-up on white, at a common physical scale.\nText: Two hulls. One view. Labels identify Hull01 and Hull02.\n9.8–11.8: the two side profiles appear stacked on white, bows to the right,\nagain at common scale. Text: Read the profile.\n11.8–15.0: both native hulls return together against the dark water atmosphere.\nText: Two forms. One Wahoo. wahooracing.com. Digital design studies.\nOriginal atmospheric sound design accompanies the film. No speech, physical\ntest footage, numerical flow field or performance ranking is presented. Corrected Rev02: 1080×1440, 3:4; native foregrounds uniformly refitted with repositioned typography, not stretched or letterboxed.",
       "postText": "Two forms. One Wahoo.\n\nCarbon up close. Two hull designs in motion. Then matched top and side views, so you can see the difference for yourself.\n\nWhich silhouette would you choose?\n\nDigital design studies with artistic water atmosphere. This is a product-design film, not physical riding footage or a performance comparison.\n\n#WahooRacing #Jetboard #HullDesign #CarbonFiber #DesignInMotion"
+    },
+    {
+      "id": "every-study-new-direction-film",
+      "title": "Every study. A new direction.",
+      "url": "/preview/videos/every-study-new-direction-film.mp4",
+      "poster": "/preview/videos/every-study-new-direction-film.png",
+      "publication": "published",
+      "seconds": 15,
+      "width": 1080,
+      "height": 1440,
+      "aspectLabel": "3:4",
+      "hasAudio": true,
+      "description": "Hull 02, a source-reviewed modeled engine milestone and genuine historical H0 pressure fields — three distinct studies behind Wahoo’s next direction.",
+      "scope": "Digital Hull 02 presentation; B3 commercial numerical engine output with unresolved model warnings; separate historical H0 CFD at imposed 30 km/h. Not Hull 02 CFD, measured board power or a physically validated product.",
+      "transcript": "0–2.4 seconds: native Hull 02 carbon macro, WHAT DRIVES WHAT’S NEXT. 2.4–5.6: 39.69 mechanical hp modeled at 13,000 RPM, B3 engine study, with model-warning and nonphysical-rating qualifications. 5.6–9.2: separate historical H0 numerical pressure fields saved at 50, 75, 100, 125 and 150 ms, held until the next saved field with an explicit clock. Native pressure colours use −15 to +6 kPa relative to 0 Pa. A cursor follows the accepted pitch history. Imposed 30 km/h; no rider or operating pump; explicitly not Hull 02 CFD. 9.2–15: moving native Hull 02 hero, EVERY STUDY. A NEW DIRECTION, Follow the build and wahooracing.com. Artistic water background and original atmospheric sound; no new simulation or physical-test footage.",
+      "postText": "What drives what’s next?\n\nA new hull direction. An engine milestone. The water’s response.\n\nHull 02 meets a source-reviewed 39.69 mechanical hp modeled result at 13,000 RPM and genuine pressure fields from our historical H0 numerical study. Each keeps its own evidence and identity.\n\nThe engine figure is a commercial simulation result with model warnings, not measured engine or installed board power. The CFD is a separate imposed 30 km/h H0 study without rider or operating pump — not a Hull 02 CFD prediction. Hull 02 remains a digital design study.\n\nFollow the build.\nwahooracing.com\n\n#WahooRacing #Jetboard #HullDesign #EngineDevelopment #CFD #BehindTheBuild"
     }
   ]
 }

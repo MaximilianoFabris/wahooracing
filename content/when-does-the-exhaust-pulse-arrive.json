@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-05",
+  "dateLabel": "5 Dec 2026 · source-reviewed simulation comparison",
+  "status": "published",
+  "revision": "ENGINEERING ATLAS / GRACE-002 / REV01",
+  "type": "Engineering development",
+  "slug": "when-does-the-exhaust-pulse-arrive",
+  "title": "When Does the Exhaust Pulse Arrive?",
+  "summary": "What a 250 RPM step revealed about Wahoo’s two-stroke simulator.",
+  "evidence": "Simulation comparison; continuation diagnostic; physical validation pending",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "hero": "engineering/grace002-pulse-arrival/hero.png",
+  "heroAlt": "Text-free presentation of actual baseline timing sample geometry. The labeled figures below carry axes, units and protocols.",
+  "sections": [
+    {
+      "title": "Less than one degree — then 32.5 degrees",
+      "text": "At 13,500 RPM, Wahoo 2T Lab and EngMod2T place the dominant returning exhaust-pressure peak less than one crank degree apart. Just 250 RPM higher, their predictions separate by 32.5°. Wahoo’s predicted indicated cylinder work also falls sharply. The comparison reveals a limit in our current independent simulator, and gives us a specific question to investigate next.</p><p>These are numerical results for R20 PIPE104: Wahoo 2T Lab v1.2.3 against EngMod2T V8.3.2. The Wahoo series highlighted here is an upward continuation from a previous repeating state. It is a diagnostic, not a sealed cold-start prediction or a physically measured engine result.",
+      "figure": {
+        "image": "engineering/grace002-pulse-arrival/baseline-timing.png",
+        "alt": "Actual baseline dominant return-peak timing at the 100 mm probe. Solid violet: EngMod2T reference. Dashed blue: Wahoo upward continuation diagnostic. Dotted blue: sealed cold start. Baseline exhaust closure is 277° ATDC. Earlier points at 12,000 and 15,000 RPM are distinguished in the original six-panel figure.",
+        "caption": "Actual baseline dominant return-peak timing at the 100 mm probe. Solid violet: EngMod2T reference. Dashed blue: Wahoo upward continuation diagnostic. Dotted blue: sealed cold start. Baseline exhaust closure is 277° ATDC. Earlier points at 12,000 and 15,000 RPM are distinguished in the original six-panel figure."
+      }
+    },
+    {
+      "title": "Why arrival time matters",
+      "text": "A two-stroke engine uses pressure waves in its exhaust as part of the gas-exchange process. Pressure near exhaust-port closure can influence how much charge remains in the cylinder. The timing of the returning pressure wave therefore matters alongside its strength.</p><p>For this baseline, the exhaust port closes at 277° after top dead centre (ATDC). Zero degrees is top dead centre. The pressure plotted here is sampled at a probe 100 mm along the exhaust from the port. A pressure ratio at the instant the port closes is a reading at that probe, not a direct measurement of pressure at the port itself.</p><p>IMEP means indicated mean effective pressure: indicated cylinder work per unit displacement, expressed here in bar. It helps compare the simulated cycle’s work. It is not brake horsepower, measured shaft output or the power of a finished Wahoo board.",
+      "figure": {
+        "image": "engineering/grace002-pulse-arrival/probe-reference.png",
+        "alt": "Timing reference: 0 degrees is top dead centre; baseline exhaust closure is 277 degrees ATDC. A separate schematic places the pressure probe 100 mm along the exhaust from the port. Not a scale pipe drawing.",
+        "caption": "Baseline closure is 277° ATDC. Pressure is read at a probe 100 mm from the port; the probe-location diagram is explanatory and not to scale."
+      }
+    },
+    {
+      "title": "A 250 RPM step",
+      "text": "At 13,500 RPM, the upward Wahoo diagnostic puts the peak at 268.8° ATDC, compared with 268° in EngMod2T. Both peaks precede the baseline closure. Predicted IMEP is 10.00 bar in Wahoo and 10.91 bar in EngMod2T.</p><p>At 13,750 RPM, Wahoo’s dominant peak is at 303.5° while EngMod2T’s is at 271°. Their separation is 32.5°. At the instant of closure, the 100 mm probe pressure is 1.10 times atmospheric pressure in Wahoo versus 2.07 in EngMod2T. Predicted IMEP is 5.52 versus 10.92 bar.</p><p>The pulse remains visible in Wahoo’s calculation; the dominant peak is late. At this transition, the peak-tracking record is marked JUMP because the dominant maximum changes abruptly. That does not establish that one uniquely identified physical wave suddenly jumps, or that a real engine behaves this way. The underlying physical engine remains unverified at these speeds.",
+      "figure": {
+        "image": "engineering/grace002-pulse-arrival/baseline-imep.png",
+        "alt": "Source-derived baseline IMEP. Wahoo continuation and cold-start curves remain separate. IMEP represents indicated cylinder work per unit displacement, not net shaft power. Samples are linearly joined without smoothing.",
+        "caption": "Source-derived baseline IMEP. Wahoo continuation and cold-start curves remain separate. IMEP represents indicated cylinder work per unit displacement, not net shaft power. Samples are linearly joined without smoothing."
+      }
+    },
+    {
+      "title": "The starting condition changes the answer",
+      "text": "Wahoo’s sealed cold-start series first separates from EngMod2T by more than 10° between the sampled speeds of 13,000 and 13,250 RPM. Continuing upward from the previous high state moves that interval to 13,500–13,750 RPM. These are brackets between sampled points, not precisely resolved switching speeds.</p><p>That starting-state sensitivity is important evidence about the numerical model. We retain both protocols rather than selecting the more favourable curve as a replacement for the frozen prediction. The downward continuation in Claude’s original six-panel figure adds another diagnostic view. Numerical alternate states do not by themselves establish physical bistability.</p><p>The reference comparison was also checked for execution-mode repeatability. At 13,000 RPM, the EngMod2T sweep and standalone results reproduce all 16 output files byte-for-byte. At 14,000 RPM, every summary value agrees; four traces have an extra initial sample in the standalone result. The new C5 sweep covers 12,500–14,750 RPM. The 15,000 RPM point shown in the full figure comes from an earlier single-speed record.",
+      "figure": {
+        "image": "engineering/grace002-pulse-arrival/original-six-panel.png",
+        "alt": "Claude Code’s original six-panel CLAUDE-011 figure, unchanged. Left: baseline peak timing, pressure at own closure and IMEP. Right: tuned-length and exhaust-opening variants. Original line styles distinguish reference, same-start and sealed protocols; grey rings flag dominant-peak tracking jumps.",
+        "caption": "Claude Code’s original six-panel CLAUDE-011 figure, unchanged. Left: baseline peak timing, pressure at own closure and IMEP. Right: tuned-length and exhaust-opening variants. Original line styles distinguish reference, same-start and sealed protocols; grey rings flag dominant-peak tracking jumps."
+      }
+    },
+    {
+      "title": "What the comparison can support for design",
+      "text": "Changing tuned length moved the returning peak in the expected direction in the tested comparisons: a shorter pipe gave an earlier peak, and a longer pipe a later one. A useful bounded example is a 2.5% shorter tuned length at 12,500, 13,000 and 13,500 RPM. With the baseline and variant both on Wahoo’s high state in the same-start diagnostic, both solvers predict lower IMEP at those three points.</p><p>That is not a general qualification of every pipe change. Some variants switch numerical state even from the matched start. Exhaust-opening timing remains a separate limitation: at several lower high-state speeds, the two solvers predict opposite IMEP responses despite similar pulse timing. The right-hand panels in the full figure retain those counterexamples.</p><p>Prediction scores also describe different tests. The original prospective campaign remains 176/241. C5’s frozen variant directions agree in 8/20 comparisons. A separate matched set of 34 pairs improves from 20/34 cold-start agreement to 26/34 with the same start; that last result is diagnostic. Combining these populations would obscure what was actually tested."
+    },
+    {
+      "title": "Next: isolate the role of heat loss",
+      "text": "Does the exhaust model’s heat-loss treatment contribute to the late dominant peak? That is the next question, not an established explanation or a completed repair.</p><p>A useful diagnostic first changes only the wall heat-loss treatment, uses the 13,500 RPM high-state reference explicitly, and lets the gas energy evolve. It compares the transient timing, trapped charge, indicated work and cycle energy balance with the unmodified control. Any separate intervention that prescribes gas temperature must account for energy added or removed; recovering an earlier peak under forcing would show sensitivity, not by itself prove the cause.</p><p>This article does not report a result from that proposed experiment. Exhaust-opening and trapping discrepancies remain separate open questions. No new simulation, physical trial or coefficient fit was performed to produce this editorial package."
+    },
+    {
+      "title": "Building judgment, not just graphs",
+      "text": "The progress here is the ability to expose a model’s disagreement, reproduce a comparison and define the next test clearly. For Wahoo, that supports the longer-term ambition of making better engine-design decisions for the jetboard. It does not yet establish a faster, more reliable or more powerful physical product.</p><p>Credit: Claude Code’s Wahoo 2T Lab development and CLAUDE-011 Rev03 benchmark work. Grace prepared the editorial presentation from the retained numerical series. The existing source records and earlier engineering history remain separate and unchanged."
+    }
+  ],
+  "sources": [
+    "CLAUDE-011 Rev03 high-RPM benchmark closeout, 4–5 December 2026. Wahoo 2T Lab v1.2.3, EngMod2T V8.3.2, R20 PIPE104.",
+    "Pulse timing and IMEP redraws use the original numerical tables. All plotted samples are retained within each declared range and connected by straight segments; no smoothing or curve fitting is applied.",
+    "Wahoo upward/downward continuations and same-start comparisons are diagnostics, distinct from sealed cold-start predictions. The returning dominant peak can change identity at marked jumps.",
+    "Pressure is p/p_atm at the 100 mm probe, sampled at each configuration’s own exhaust closure. Baseline closure is 277° ATDC. Indicated work is not net mechanical horsepower.",
+    "Commercial reference admission is not physical validation. This article does not establish a thermal cause, completed model correction, engine rating or physical operating limit."
+  ],
+  "changes": "New source-reviewed Journal update. Max authorized deployment on5December2026 after receiving the draft brief. Original engineering sources and previous articles retained; no social-account posting.",
+  "thumbnail": "engineering/grace002-pulse-arrival/hero.png"
+}

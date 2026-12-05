@@ -10,7 +10,7 @@ export function reviewHub(input){
   const published=pages.filter(page=>page?.publication==='published').map(page=>{
     for(const field of ['id','title','url','description','version','evidence','scope'])if(typeof page[field]!=='string'||!page[field].trim())throw new Error(`Review page missing ${field}`);
     if(ids.has(page.id))throw new Error('Duplicate review page ID');ids.add(page.id);
-    if(!/^\/preview\/[a-z0-9\/-]+\/$/.test(page.url)||page.url.includes('//')||page.url.includes('..'))throw new Error('Review page requires a local preview URL');
+    if(!((page.id==='board-3d'&&page.url==='/#board-in-3d')||/^\/preview\/[a-z0-9\/-]+\/$/.test(page.url))||page.url.includes('//')||page.url.includes('..'))throw new Error('Review page requires a local preview URL');
     if(page.visual==='social-cards'&&!/^\/preview\/social-cards\/images\/[a-z0-9-]+\/[A-Z0-9-]+\.png$/.test(page.image||''))throw new Error('Invalid social review image');
     return page;
   });

@@ -5012,6 +5012,59 @@
           ]
         }
       ]
+    },
+    {
+      "id": "pulse-arrival-grace002-rev01",
+      "title": "When does the exhaust pulse arrive?",
+      "revision": "Rev01",
+      "posts": [
+        {
+          "id": "PULSE-ARRIVAL",
+          "title": "When does the exhaust pulse arrive?",
+          "format": "Carousel · 7 cards · 1080 × 1350",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-01.png",
+              "alt": "Card 1 of 7. Actual baseline returning-pulse timing versus engine speed. Wahoo upward continuation is dashed electric blue; EngMod2T is solid violet. A dashed horizontal line marks baseline closure at 277° ATDC. The Wahoo curve is diagnostic, not a sealed prediction."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-02.png",
+              "alt": "Card 2 of 7. Timing and probe-location schematics: 0° is top dead centre, baseline exhaust closure is 277° ATDC, and the pressure probe is 100 mm from the port along the exhaust. The location diagram is not a scaled drawing of the pipe."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-03.png",
+              "alt": "Card 3 of 7. At 13,500 RPM, the Wahoo upward diagnostic peaks at 268.8° ATDC and EngMod2T at 268°, less than one degree apart. The graph uses the same ranges as card 4: 12,500–14,000 RPM and 260–315° ATDC."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-04.png",
+              "alt": "Card 4 of 7. At 13,750 RPM, the Wahoo upward diagnostic’s dominant peak is at 303.5° ATDC versus 271° in EngMod2T: a 32.5° gap between solvers. Baseline closure is 277°. The dominant maximum changes abruptly; physical wave identity is not established."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-05.png",
+              "alt": "Card 5 of 7. Between 13,500 and 13,750 RPM, Wahoo upward diagnostic IMEP changes from 10.00 to 5.52 bar, while EngMod2T changes from 10.91 to 10.92 bar. IMEP is indicated cylinder work per unit displacement, not measured shaft power."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-06.png",
+              "alt": "Card 6 of 7. With a 2.5% shorter tuned length, both solvers predict lower IMEP at 12,500, 13,000 and 13,500 RPM. Wahoo uses same-start diagnostics; both baseline and variant remain on the high state at these three points. Other variants can switch state."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-07.png",
+              "alt": "Card 7 of 7. Proposed diagnostic: ask whether exhaust wall heat loss contributes to the late dominant peak. First change the wall heat-loss treatment while allowing gas energy to evolve; compare pulse timing, cylinder work and energy balance. No new result claimed."
+            }
+          ],
+          "caption": "When does the exhaust pulse arrive?\n\nAt 13,500 RPM, our Wahoo 2T Lab diagnostic and EngMod2T place the returning exhaust-pressure peak less than one crank degree apart.\n\nJust 250 RPM later, they are 32.5° apart.\n\nThe pulse is still there in Wahoo’s simulation. Its dominant peak is late — and predicted indicated cylinder work falls sharply. Our baseline port closes at 277° ATDC; these pressure readings come from a probe 100 mm along the exhaust.\n\nThis is progress in understanding our tools: finding where they agree, exposing where they do not, and defining the next useful experiment.\n\nThe Wahoo curve here continues upward from a previous state. It is a diagnostic, separate from the sealed cold-start prediction. This is a simulation comparison of Wahoo 2T Lab v1.2.3 and EngMod2T V8.3.2, R20 PIPE104 — not a physical engine test or a horsepower gain.\n\nNext question: does exhaust heat loss contribute to the late peak? That remains open.\n\nFull story in the Wahoo Engineering Journal.\nhttps://www.wahooracing.com/journal/when-does-the-exhaust-pulse-arrive/\nwahooracing.com/journal\n\nCredit: Claude Code / Wahoo 2T Lab, CLAUDE-011 Rev03.",
+          "hashtags": [
+            "#WahooRacing",
+            "#TwoStroke",
+            "#EngineDevelopment",
+            "#Engineering",
+            "#Simulation",
+            "#Jetboard"
+          ],
+          "revision": "Rev01 · GRACE-002",
+          "reviewStatus": "OWNER_REVIEW"
+        }
+      ]
     }
   ]
 }
