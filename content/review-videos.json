@@ -92,6 +92,22 @@
       "scope": "Digital Hull 02 presentation; B3 commercial numerical engine output with unresolved model warnings; separate historical H0 CFD at imposed 30 km/h. Not Hull 02 CFD, measured board power or a physically validated product.",
       "transcript": "0–2.4 seconds: native Hull 02 carbon macro, WHAT DRIVES WHAT’S NEXT. 2.4–5.6: 39.69 mechanical hp modeled at 13,000 RPM, B3 engine study, with model-warning and nonphysical-rating qualifications. 5.6–9.2: separate historical H0 numerical pressure fields saved at 50, 75, 100, 125 and 150 ms, held until the next saved field with an explicit clock. Native pressure colours use −15 to +6 kPa relative to 0 Pa. A cursor follows the accepted pitch history. Imposed 30 km/h; no rider or operating pump; explicitly not Hull 02 CFD. 9.2–15: moving native Hull 02 hero, EVERY STUDY. A NEW DIRECTION, Follow the build and wahooracing.com. Artistic water background and original atmospheric sound; no new simulation or physical-test footage.",
       "postText": "What drives what’s next?\n\nA new hull direction. An engine milestone. The water’s response.\n\nHull 02 meets a source-reviewed 39.69 mechanical hp modeled result at 13,000 RPM and genuine pressure fields from our historical H0 numerical study. Each keeps its own evidence and identity.\n\nThe engine figure is a commercial simulation result with model warnings, not measured engine or installed board power. The CFD is a separate imposed 30 km/h H0 study without rider or operating pump — not a Hull 02 CFD prediction. Hull 02 remains a digital design study.\n\nFollow the build.\nwahooracing.com\n\n#WahooRacing #Jetboard #HullDesign #EngineDevelopment #CFD #BehindTheBuild"
+    },
+    {
+      "id": "pressure-in-motion-film",
+      "title": "Pressure. In motion.",
+      "url": "/preview/videos/pressure-in-motion-film.mp4",
+      "poster": "/preview/videos/pressure-in-motion-film.png",
+      "publication": "published",
+      "seconds": 20,
+      "width": 1080,
+      "height": 1440,
+      "aspectLabel": "3:4",
+      "hasAudio": true,
+      "description": "Step inside Wahoo 2T Lab: a numerical run, engine-cycle traces, pressure waves and a synthetic pipe-design exploration, set to an original electronic score.",
+      "scope": "Actual Wahoo 2T Lab screen recordings supplied by Max; editorial sequence. Synthetic target-matching optimisation demo. Numerical software in development; physical validation pending. No measured-power claim.",
+      "transcript": "0–2.4s: genuine pipe-pressure wave display, Pressure. In motion. 2.4–5.2s: recorded run controls and numerical results, Set the question. 5.2–8.8s: recorded PV/cycle and pressure traces, Follow the cycle. 8.8–12s: saved wave-diagram screen motion, See the pulse. 12–16.8s: synthetic pipe-target matching demonstration, Explore the options. 16.8–20s: wave display and Wahoo closing invitation. Original electronic instrumental score; no speech. Source sequences are editorially reordered; the synthetic demo segment is slowed using recorded frames. Scientific screen colours and curves are unchanged; the footage contains source-recorded pan/zoom and dissolves. No simulation is run for this film.",
+      "postText": "Pressure. In motion.\n\nA look inside Wahoo 2T Lab: set a numerical run, follow the engine-cycle traces, see the exhaust-pressure waves and explore pipe designs.\n\nThese are real software recordings from Claude Code’s Wahoo 2T Lab, edited into a 20-second film. The optimisation sequence is a synthetic pipe-target matching demonstration. The software and its predictions remain in development; this is not physical engine testing or validated power.\n\nFollow the engineering. Follow the build.\nwahooracing.com\n\n#WahooRacing #TwoStroke #EngineDevelopment #EngineeringSoftware #Simulation #BehindTheBuild"
     }
   ]
 }
