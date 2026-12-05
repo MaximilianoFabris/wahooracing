@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-06",
+  "dateLabel": "6 Dec 2026 · source-reviewed numerical investigation",
+  "status": "published",
+  "publicationSequence": 2,
+  "revision": "ENGINEERING JOURNAL / STATIONS / REV01",
+  "type": "Engineering development",
+  "slug": "following-the-exhaust-pulse",
+  "title": "Following the Exhaust Pulse",
+  "summary": "Several virtual pressure stations turn a broad model disagreement into a more precise question.",
+  "evidence": "Wahoo-only numerical plots; qualitative simulator comparison; cause provisional",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "hero": "engineering/diagnostics-dec06/stations-night.png",
+  "heroAlt": "Wahoo outgoing static-pressure peak versus distance from the exhaust port at 12,500 rpm, with the reconstructed face distinguished from interpolated downstream stations.",
+  "sections": [
+    {
+      "title": "Look along the pipe",
+      "text": "A single pressure reading can expose a disagreement. Several stations can help locate how that disagreement develops. The latest investigation follows the outgoing exhaust pulse along the header, with observations at 20, 50, 100, 200 and 400 mm from the port.</p><p>The comparison with a commercial reference points to a growing disagreement near the port. Its physical cause remains provisional. The numerical graphics here show Wahoo’s own results; they do not reproduce the commercial-reference traces.</p><p>For the jetboard project, the aim is better judgment about engine-design tools. These observations establish neither improved hardware performance nor a finished exhaust design."
+    },
+    {
+      "title": "A pressure peak changes along the header",
+      "text": "In the 12,500 rpm cold-start case, Wahoo’s outgoing static-pressure peak is 2.0927 times atmospheric pressure at 20 mm, 1.8751 at 50 mm and 1.4806 at 100 mm. It is 1.2839 at 200 mm and 1.4231 at 400 mm.</p><p>These are local static-pressure peaks, not a measure of pulse energy or a percentage of engine power. Downstream station values are interpolated between stored cell centres. Straight connections in the figure guide the eye between extracted stations; they are not extra simulated measurements.",
+      "figure": {
+        "image": "engineering/diagnostics-dec06/stations-night.png",
+        "alt": "Wahoo-only outgoing static-pressure peaks at reconstructed face and downstream stations over zero to four hundred millimetres.",
+        "caption": "12,500 rpm, cold-start protocol. Open marker: reconstructed face. Downstream stations are interpolated between cell centres; local static-pressure peaks are not pulse energy."
+      }
+    },
+    {
+      "title": "The first cell is not the port face",
+      "text": "The first stored Wahoo cell centre lies 5.7 mm downstream of the port. Its peak is 2.2227 p/p_atm. The reconstructed port-face peak is 2.1681. Treating those readings as the same location hides a real distinction in how the numerical model represents the near-port region.</p><p>Matching peak values at different locations would also be insufficient to establish matching pulse shapes. Width, impulse, source state and station definition matter alongside the maximum."
+    },
+    {
+      "title": "Keep the starting protocols separate",
+      "text": "The station work also includes a 13,500 rpm case continued from a previous high state. That case is a separate diagnostic from the 12,500 rpm cold-start result. Their difference cannot be attributed to engine speed alone.</p><p>The tested junction substitutions, mesh variants, friction-off and wall-heat-off diagnostics did not remove the reported discrepancy. That narrows the tested explanations; it does not rule out every numerical, thermal or near-port representation issue."
+    },
+    {
+      "title": "Keep the prediction that failed",
+      "text": "One diagnostic assumed a short passage in the near-port representation. Its length was not measured hardware geometry. The predeclared prediction was that an assumed 6 mm passage would change the 100 mm peak by less than 0.05 p/p_atm at 12,500 rpm. The observed model change was +0.099.</p><p>The prediction failed. That belongs in the development history. An assumed passage can affect the answer, but adjusting an unsourced length is not a physical explanation or a manufacturing dimension. A longer assumed passage changed the numerical state, so its peak was not treated as a clean continuation of the same comparison."
+    },
+    {
+      "title": "A narrower question, not a finished answer",
+      "text": "The remaining question links the blowdown source, the near-port representation and pulse propagation. The present diagnostics do not isolate one unique physical mechanism, and their individual effects must not be added into a proven causal percentage.</p><p>No production model term changed. Read <a href=\"/journal/testing-the-heat-loss-explanation/\">Testing the Heat-Loss Explanation</a> for the completed thermal test, and <a href=\"/journal/when-does-the-exhaust-pulse-arrive/\">When Does the Exhaust Pulse Arrive?</a> for the earlier timing question."
+    }
+  ],
+  "sources": [
+    "Claude Code, CLAUDE-015 station report and numerical tables, 6 December 2026. Provisional causal analysis.",
+    "Wahoo 2T Lab v1.2.3, R20 PIPE104. Public plots show Wahoo output only. The 12,500 rpm case uses the cold-start protocol; the 13,500 rpm case uses high-state continuation.",
+    "Reconstructed face, first stored cell and interpolated downstream stations are distinct model representations. Assumed passage lengths are diagnostic inputs, not released physical geometry."
+  ],
+  "changes": "New source-reviewed Journal follow-up. Failed prediction and unresolved mechanism retained. Commercial traces, private source files and numerical source-replay details remain private.",
+  "heroCaption": "Wahoo-only outgoing static-pressure peaks - 12,500 rpm - cold-start protocol - face and downstream stations distinguished."
+}

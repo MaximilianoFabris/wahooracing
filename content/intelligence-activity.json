@@ -1500,6 +1500,32 @@
       "summary": "A source review records installed v1.1.0, implemented forward, maximum-performance and target-driven modes, and bounded saved demonstrations. Harvested commercial references remain restricted; no admission to calibration, training or fitness is established by collection. Full physical engine prediction and an autonomous collection campaign are not claimed.",
       "evidence": "3 December source and read-only library review; this is the review date, not an invented software release date.",
       "journalSlug": "engineering-our-own-intelligence"
+    },
+    {
+      "id": "claude012-thermal-diagnostic-complete",
+      "publication": "published",
+      "date": "2026-12-05",
+      "agents": [
+        "claude"
+      ],
+      "status": "completed",
+      "title": "Thermal diagnostic tests a specific late-pulse explanation",
+      "summary": "Saved forty-cycle Wahoo simulations compare the unmodified control with held wall loss and imposed gas-temperature behaviour. The tested wall-loss feedback does not explain this transition; imposed temperature changes add energy and do not establish a production repair.",
+      "evidence": "Completed numerical diagnostic; source review 6 December. Simulation only, no physical validation.",
+      "journalSlug": "testing-the-heat-loss-explanation"
+    },
+    {
+      "id": "claude015-station-diagnostic-complete",
+      "publication": "published",
+      "date": "2026-12-06",
+      "agents": [
+        "claude"
+      ],
+      "status": "completed",
+      "title": "Station observations narrow the exhaust-pulse investigation",
+      "summary": "Near-port station extraction distinguishes reconstructed face, first stored cell and interpolated downstream pressure peaks. Assumed-passage diagnostics retain a failed prediction; the mechanism remains provisional.",
+      "evidence": "Source-reviewed numerical station report. Cold-start and continued-high-state protocols remain separate; no production correction or hardware performance claim.",
+      "journalSlug": "following-the-exhaust-pulse"
     }
   ]
 }

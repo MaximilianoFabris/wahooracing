@@ -2731,6 +2731,42 @@
       "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_07.png",
       "bytes": 99255,
       "sha256": "99d62b5be776a023b7338229b8ab73a777ac5bde63f2dc2cf6a1f2bdbf76a0a9"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-01.png",
+      "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/exports/THERMAL-01.png",
+      "bytes": 63152,
+      "sha256": "9df22da072120df3bf9a21eb9155b8787a96568004c654e94dccd2db6b980f3f"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-02.png",
+      "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/exports/THERMAL-02.png",
+      "bytes": 74993,
+      "sha256": "06522b683cd3db20fbc28baaaa75d29b2a3ce28b353fa8368236861a1976c265"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-03.png",
+      "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/exports/THERMAL-03.png",
+      "bytes": 75814,
+      "sha256": "60dcbb9c5e3adfb8e4c884635d6fdfa84377d71b337b172a13cf14ac30806391"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-01.png",
+      "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/exports/STATIONS-01.png",
+      "bytes": 64237,
+      "sha256": "191f7f5fe8ce9088b520cf4661a98f188c2f83b8ed61a7995adf84871e9b5ba6"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-02.png",
+      "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/exports/STATIONS-02.png",
+      "bytes": 66472,
+      "sha256": "f3c94418798162b0081220fb60fb8d134f67b37bc164bf73c7c8c88e56ee8494"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-03.png",
+      "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/exports/STATIONS-03.png",
+      "bytes": 64067,
+      "sha256": "231ea214c9c81c7171a19a1ac24be4cfbffed923aa5031e7604d82629e5b342a"
     }
   ],
   "sources": [
@@ -3088,9 +3124,14 @@
       "batch": "pulse-arrival-grace002-rev01",
       "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/source/PUBLIC_POST.json",
       "sha256": "c8d248a1b7d48200a05f03540e94fb2646875b86077a0c78a1affa6e3dd72743"
+    },
+    {
+      "batch": "engine-diagnostics-dec06-rev01",
+      "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/copy/SOCIAL_BATCH.json",
+      "sha256": "c46ce45d874f8c0578158de45861fd09581d2c7b665086eb60d58381a35e2390"
     }
   ],
-  "projectionSha256": "0d0a80cad5ad7ab8807f36d0a2b562e66af53ef97af56bf5a771c008628784fb",
+  "projectionSha256": "4e6e1b36c4400c7d1143bcbebd3575718a5b54de06b4b2549015e54f81bfb2a2",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3585,5 +3626,5 @@
       "sha256": "41d7b7f8c5f1f2a5a17c3565602416db7054a952fecd5ce9907d3e10f0f540b1"
     }
   ],
-  "updatedDate": "2026-12-04"
+  "updatedDate": "2026-12-06"
 }

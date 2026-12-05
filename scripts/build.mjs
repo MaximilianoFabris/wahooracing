@@ -88,6 +88,7 @@ if(h0Enabled){
 // Within a study date, retain the recorded publication sequence (newest first).
 allUpdates.sort((a,b)=>(b.updatedDate||b.date||'').localeCompare(a.updatedDate||a.date||'')||(b.publicationSequence||0)-(a.publicationSequence||0));
 allUpdates.unshift(JSON.parse(await readFile(path.join(root,'content/when-does-the-exhaust-pulse-arrive.json'),'utf8')));
+for(const slug of ['testing-the-heat-loss-explanation','following-the-exhaust-pulse'])allUpdates.unshift(JSON.parse(await readFile(path.join(root,'content',slug+'.json'),'utf8')));
 const updates=allUpdates.filter(u=>u.status==='published');
 const g030StorySlugs=['engineering-supplier-supported-details','designing-cnc-cylinder-cooling','toward-generative-engine-design'];
 const g030SectionsPublished=g030StorySlugs.every(slug=>updates.some(u=>u.slug===slug));
@@ -154,6 +155,7 @@ for(const n of ['hero','opening','paths','connections','hatch','context'])dayDra
 for(const n of ['passages','section'])dayDrawingPaths.push('/assets/engineering/a43-cnc-engine/'+n+'.png');
 for(const n of ["hero", "interference", "motion", "revised-case", "clearance", "next-interfaces"])dayDrawingPaths.push('/assets/engineering/a45-crankcase/'+n+'.png');
 dayDrawingPaths.push(...['hero','baseline-timing','baseline-imep','probe-reference'].map(n=>'/assets/engineering/grace002-pulse-arrival/'+n+'.png'));
+dayDrawingPaths.push(...['thermal','stations'].map(n=>'/assets/engineering/diagnostics-dec06/'+n+'-night.png'));
 await writeFile(path.join(out,'drawing-themes.js'),'window.wahooDayDrawings='+JSON.stringify(dayDrawingPaths.slice().sort())+';');
 
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

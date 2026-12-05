@@ -18,7 +18,7 @@
       "all_approved_paragraphs_retained": true,
       "private_editorial_notes_excluded": true,
       "images_decode": true,
-      "sha256": "f1aa0b95e1276dea20588dce88c6fc39c29231f4502a06186d1b642a059812fc",
+      "sha256": "3f16d453fdc05e0ef7c494c702e5f8889db26128c7a8df6c477978547053e16f",
       "reviewed_sha256_before_git_normalization": "b15c212a963aeb8db16ebff9fd81ee1ca75571b13af9759752cd11dfec2f282b"
     },
     {
@@ -38,5 +38,6 @@
   "no_embedded_text_metadata": true,
   "day_derivatives_coordinate_check": true,
   "no_global_build_run": true,
-  "git_line_endings_normalized_semantics_unchanged": true
+  "git_line_endings_normalized_semantics_unchanged": true,
+  "followupNote": "6 December source-reviewed v1.2.3 scope update. Original release receipts preserved in the private editorial package; other articles unchanged."
 }

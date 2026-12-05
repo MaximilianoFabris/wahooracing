@@ -20,6 +20,10 @@
   "thumbnailAlt": "Wide Wahoo journal banner combining an actual software screenshot, a genuine source-defined port-opening curve and Engineering Our Own Intelligence typography. Independent numerical software; no fictional AI interface.",
   "sections": [
     {
+      "title": "6 December source review · comparison tools keep evolving",
+      "text": "A later source review identifies installed Wahoo 2T Lab v1.2.3. The newer comparison and ranking interface flags branch behaviour and sensitivity to the starting state. These software changes do not establish a new qualified design-ranking domain.</p><p>Claude’s source-only evaluator handoff describes an interface and a proposed future prospective qualification. The proposal is not a completed test or permission to use restricted references for training, calibration or optimizer fitness. The earlier 3 December snapshot below remains historical.</p><p>The completed <a href=\"/journal/testing-the-heat-loss-explanation/\">thermal diagnostic</a> and <a href=\"/journal/following-the-exhaust-pulse/\">station investigation</a> show why those distinctions matter."
+    },
+    {
       "title": "A tool for engineering questions",
       "figure": {
         "image": "engineering/engineering-intelligence-rev01/2t-lab-interface.png",
@@ -69,5 +73,6 @@
     "The reference-library snapshot contains harvested historical records with restrictions. No observed record was admitted for calibration, training or optimizer fitness, and an autonomous collection campaign is not established.",
     "Raw histories, private paths, original numerical dictionaries and internal engineering records are excluded from this publication."
   ],
-  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate."
+  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate. 6 December installed-version and evaluator-scope follow-up appended; 3 December snapshot retained.",
+  "updatedDate": "2026-12-06"
 }

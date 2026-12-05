@@ -5065,6 +5065,69 @@
           "reviewStatus": "OWNER_REVIEW"
         }
       ]
+    },
+    {
+      "id": "engine-diagnostics-dec06-rev01",
+      "title": "Engine diagnostics · follow the evidence",
+      "revision": "Rev01 · Wahoo-only public figures",
+      "posts": [
+        {
+          "id": "THERMAL",
+          "title": "Test the explanation.",
+          "format": "Carousel · 3 cards · 1080 × 1440",
+          "caption": "A useful experiment can tell you that your first explanation was wrong.\n\nWe asked whether exhaust-wall heat-loss feedback drove the late returning pulse in our two-stroke model. Holding that loss at its previous high-state reference did not prevent the drop in indicated cylinder work. The dominant peak stayed late.\n\nA separate gas-temperature intervention shifted the timing, but added 9.09 joules per cycle at the reported endpoint. That shows sensitivity, not a repaired model.\n\nThese are Wahoo 2T Lab diagnostics at 13,750 rpm, run for forty cycles from the same 13,500 rpm high state. They do not establish a physical engine result or exclude every thermal mechanism.\n\nThe investigation continues in the Engineering Journal:\nhttps://www.wahooracing.com/journal/testing-the-heat-loss-explanation/",
+          "hashtags": [
+            "#WahooRacing",
+            "#TwoStroke",
+            "#EngineDevelopment",
+            "#Simulation"
+          ],
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-01.png",
+              "alt": "Test the explanation. Wahoo-only IMEP histories for control and held wall loss across forty simulated cycles; holding wall loss does not prevent the drop."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-02.png",
+              "alt": "The pulse is still late. Wahoo control peak at 302.5 degrees ATDC, wall-loss-held at 318.4 and gas-forced at 272.7. Dashed reference is exhaust closure at 277 degrees. Probe at 100 mm; cycle forty at 13,750 rpm."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-03.png",
+              "alt": "A sensitivity. A new question. Gas-temperature forcing adds 9.09 joules per cycle at the reported endpoint. An earlier peak is not a repaired model. Simulation only; no production model term changed."
+            }
+          ],
+          "revision": "Rev01 · 6 Dec 2026",
+          "reviewStatus": "OWNER_REVIEW"
+        },
+        {
+          "id": "STATIONS",
+          "title": "Follow the pulse.",
+          "format": "Carousel · 3 cards · 1080 × 1440",
+          "caption": "A pressure peak is only part of the story. Where you read it matters.\n\nWe followed the outgoing pulse through several virtual stations in the exhaust. In Wahoo’s 12,500 rpm cold-start calculation, its local peak changes along the header. The first stored cell is 5.7 mm downstream; it is not the port face.\n\nOne assumed-passage experiment also challenged our prediction. We expected a change smaller than 0.05 p/p_atm at the 100 mm station. With an assumed 6 mm passage, the model changed by +0.099. That failed prediction stays in the record.\n\nThese are simulated static-pressure peaks, not pulse energy or measured engine power. The passage length is an assumption, and the cause of the wider model disagreement remains unresolved.\n\nFollow the investigation:\nhttps://www.wahooracing.com/journal/following-the-exhaust-pulse/",
+          "hashtags": [
+            "#WahooRacing",
+            "#TwoStroke",
+            "#Engineering",
+            "#Simulation"
+          ],
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-01.png",
+              "alt": "Follow the pulse. Wahoo-only outgoing static-pressure peak versus distance at 12,500 rpm, cold start. Open marker is reconstructed face; downstream values are interpolated between cells."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-02.png",
+              "alt": "The station matters. Outgoing static-pressure peak is 2.1681 p/p_atm at the reconstructed face and 2.2227 at the first stored cell, 5.7 mm downstream. These are different locations."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-03.png",
+              "alt": "Keep the failed prediction. At 12,500 rpm, an assumed 6 mm passage was predicted to change the 100 mm peak by less than 0.05 p/p_atm; the model change was +0.099. Assumed geometry, unresolved cause."
+            }
+          ],
+          "revision": "Rev01 · 6 Dec 2026",
+          "reviewStatus": "OWNER_REVIEW"
+        }
+      ]
     }
   ]
 }

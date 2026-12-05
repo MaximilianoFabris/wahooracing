@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-05",
+  "updatedDate": "2026-12-06",
+  "dateLabel": "5 Dec 2026 · reviewed 6 Dec · numerical diagnostic",
+  "status": "published",
+  "revision": "ENGINEERING JOURNAL / DIAGNOSTICS / REV01",
+  "type": "Engineering development",
+  "slug": "testing-the-heat-loss-explanation",
+  "title": "Testing the Heat-Loss Explanation",
+  "summary": "A suspected cause, a controlled change, and an answer that made the next question sharper.",
+  "evidence": "Wahoo 2T Lab diagnostic; fixed 40-cycle protocol; no physical validation",
+  "systems": [
+    "engine",
+    "exhaust"
+  ],
+  "hero": "engineering/diagnostics-dec06/thermal-night.png",
+  "heroAlt": "Wahoo-only simulated indicated-work histories over forty cycles, comparing the unmodified control with exhaust wall heat loss held.",
+  "sections": [
+    {
+      "title": "The question left by a late pulse",
+      "text": "Our previous investigation found a late dominant returning exhaust-pressure peak in Wahoo 2T Lab at high engine speed. The model’s indicated cylinder work also fell. That left a specific question: could feedback through the exhaust-wall heat-loss treatment be driving the transition?</p><p>The diagnostic is now complete. It did not support that explanation for this tested transition. Holding the wall-loss treatment at its previous high-state reference did not prevent the drop; the model reached a lower indicated-work value and a later dominant peak than the unmodified control.</p><p>This is a numerical investigation of Wahoo 2T Lab v1.2.3, R20 PIPE104. It describes the behaviour of a model, not an observed engine failure or a physical power result."
+    },
+    {
+      "title": "Change one treatment, preserve the start",
+      "text": "Both cases start from the saved repeating high state at 13,500 rpm, then run at 13,750 rpm for a fixed forty cycles. The control retains the production wall-heat treatment. The intervention holds the recorded wall-loss treatment at its 13,500 rpm reference while allowing the gas state to evolve.</p><p>After forty cycles, predicted IMEP is 5.55 bar in the control and 5.12 bar with wall loss held. IMEP is indicated cylinder work per unit displacement. It is not measured shaft output or brake horsepower. The graph retains all forty recorded cycle samples in each case, connected without smoothing.",
+      "figure": {
+        "image": "engineering/diagnostics-dec06/thermal-night.png",
+        "alt": "Wahoo control and wall-loss-held IMEP histories across forty simulated cycles.",
+        "caption": "Wahoo-only results at 13,750 rpm from the same 13,500 rpm high-state start. Fixed forty-cycle protocol; every recorded cycle shown. IMEP is indicated work per unit displacement."
+      }
+    },
+    {
+      "title": "The timing tells the same bounded story",
+      "text": "At the virtual pressure probe 100 mm from the port, the control’s dominant returning peak is at 302.5° after top dead centre. With wall loss held it is at 318.4°. Both are later than the baseline exhaust-port closure at 277°.</p><p>This comparison argues against the tested wall-loss feedback as the driver of this transition. It does not exclude every thermal mechanism, every heat-transfer model or every numerical cause. The fixed forty-cycle control also remains separate from the earlier converged-chain result; those protocols must not be substituted for one another."
+    },
+    {
+      "title": "Forcing temperature is a different experiment",
+      "text": "A separate intervention prescribes the gas-temperature behaviour. That shifts the dominant peak to 272.7° ATDC after forty cycles and raises predicted IMEP to 9.15 bar. It moves the timing closer to the commercial-reference comparison, but the work and closure-pressure disagreement remain.</p><p>The intervention adds 9.09 joules per cycle at the reported endpoint. That energy belongs in the account of the result. Recovering an earlier peak under an imposed temperature field shows sensitivity; it does not establish the original cause or provide a production repair."
+    },
+    {
+      "title": "A useful answer can reject a theory",
+      "text": "The result narrows the investigation without pretending to finish it. No production physics term changed, no prediction score improved through this diagnostic, and no physical engine rating follows.</p><p>The next source review follows the outgoing pulse through several virtual stations near the port. That asks where the model’s predictions begin to separate, rather than assigning the disagreement to heat loss in advance. Read <a href=\"/journal/following-the-exhaust-pulse/\">Following the Exhaust Pulse</a> and the earlier <a href=\"/journal/when-does-the-exhaust-pulse-arrive/\">pulse-arrival investigation</a>."
+    }
+  ],
+  "sources": [
+    "Claude Code, CLAUDE-012 completed thermal diagnostics, 5 December 2026; source and editorial review 6 December.",
+    "Wahoo 2T Lab v1.2.3, R20 PIPE104; same saved 13,500 rpm high-state start, 13,750 rpm, fixed forty cycles. Public numerical figures contain Wahoo output only.",
+    "Gas-temperature forcing is an imposed diagnostic with recorded energy addition. No production correction, physical validation or new ranking qualification is established."
+  ],
+  "changes": "Dated follow-up to the earlier pulse-arrival question. New graphics use Wahoo-owned numerical series; commercial trace data and raw engineering sources remain outside the public package.",
+  "heroCaption": "Wahoo 2T Lab numerical diagnostic - same start, fixed forty cycles - control versus wall loss held."
+}

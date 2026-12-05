@@ -473,6 +473,14 @@
     {
       "key": "pulse-arrival-grace002-rev01-PULSE-ARRIVAL",
       "category": "engineering"
+    },
+    {
+      "key": "engine-diagnostics-dec06-rev01-THERMAL",
+      "category": "engineering"
+    },
+    {
+      "key": "engine-diagnostics-dec06-rev01-STATIONS",
+      "category": "engineering"
     }
   ]
 }

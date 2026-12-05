@@ -15,7 +15,7 @@
     {
       "slug": "engineering-our-own-intelligence",
       "file": "content/engineering-our-own-intelligence.json",
-      "sha256": "f1aa0b95e1276dea20588dce88c6fc39c29231f4502a06186d1b642a059812fc",
+      "sha256": "3f16d453fdc05e0ef7c494c702e5f8889db26128c7a8df6c477978547053e16f",
       "hero": "engineering/engineering-intelligence-rev01/2t-lab-hero.png",
       "figures": [
         "engineering/engineering-intelligence-rev01/2t-lab-interface.png",
@@ -240,5 +240,6 @@
       "coordinates_and_text_unchanged": true,
       "presentation_only": "Day text, lines and blue tokens adapted for contrast; no numerical sample or axis change"
     }
-  ]
+  ],
+  "followupNote": "6 December source-reviewed v1.2.3 scope update. Original release receipts preserved in the private editorial package; other articles unchanged."
 }

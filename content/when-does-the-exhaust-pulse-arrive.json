@@ -16,6 +16,10 @@
   "heroAlt": "Text-free presentation of actual baseline timing sample geometry. The labeled figures below carry axes, units and protocols.",
   "sections": [
     {
+      "title": "6 December follow-up · the diagnostic is complete",
+      "text": "The question recorded below now has a completed follow-up. The 5 December thermal diagnostic did not support the tested wall-loss-feedback explanation for this transition. A separate 6 December station investigation follows the outgoing pulse near the port. The earlier article remains a record of the original question and protocol.</p><p>Read <a href=\"/journal/testing-the-heat-loss-explanation/\">Testing the Heat-Loss Explanation</a> and <a href=\"/journal/following-the-exhaust-pulse/\">Following the Exhaust Pulse</a>."
+    },
+    {
       "title": "Less than one degree — then 32.5 degrees",
       "text": "At 13,500 RPM, Wahoo 2T Lab and EngMod2T place the dominant returning exhaust-pressure peak less than one crank degree apart. Just 250 RPM higher, their predictions separate by 32.5°. Wahoo’s predicted indicated cylinder work also falls sharply. The comparison reveals a limit in our current independent simulator, and gives us a specific question to investigate next.</p><p>These are numerical results for R20 PIPE104: Wahoo 2T Lab v1.2.3 against EngMod2T V8.3.2. The Wahoo series highlighted here is an upward continuation from a previous repeating state. It is a diagnostic, not a sealed cold-start prediction or a physically measured engine result.",
       "figure": {
@@ -71,6 +75,7 @@
     "Pressure is p/p_atm at the 100 mm probe, sampled at each configuration’s own exhaust closure. Baseline closure is 277° ATDC. Indicated work is not net mechanical horsepower.",
     "Commercial reference admission is not physical validation. This article does not establish a thermal cause, completed model correction, engine rating or physical operating limit."
   ],
-  "changes": "New source-reviewed Journal update. Max authorized deployment on5December2026 after receiving the draft brief. Original engineering sources and previous articles retained; no social-account posting.",
-  "thumbnail": "engineering/grace002-pulse-arrival/hero.png"
+  "changes": "New source-reviewed Journal update. Max authorized deployment on5December2026 after receiving the draft brief. Original engineering sources and previous articles retained; no social-account posting. Dated 6 December follow-up links added after completed diagnostics; original numerical discussion and chronology preserved.",
+  "thumbnail": "engineering/grace002-pulse-arrival/hero.png",
+  "updatedDate": "2026-12-06"
 }
