@@ -114,6 +114,31 @@
       "url": "/preview/videos/read-the-water-cfd-still-03.png",
       "bytes": 444311,
       "sha256": "920f1fb8ee9c6a55b9fb1bf7e18c5873e9d7ef359b2c446f1570a65d299ca7f5"
+    },
+    {
+      "url": "/preview/videos/before-the-drawings-film.mp4",
+      "bytes": 20714373,
+      "sha256": "b076a125e294f66373470e241d0886dd2339dfee9447a9e6f6037ea12b177a03"
+    },
+    {
+      "url": "/preview/videos/before-the-drawings-film.png",
+      "bytes": 1690596,
+      "sha256": "a3275bc97ffc026348d7a9b3c42feb892da32aebe745de0def076ec43c595bb5"
+    },
+    {
+      "url": "/preview/videos/before-the-drawings-still-01.png",
+      "bytes": 1690596,
+      "sha256": "a3275bc97ffc026348d7a9b3c42feb892da32aebe745de0def076ec43c595bb5"
+    },
+    {
+      "url": "/preview/videos/before-the-drawings-still-02.png",
+      "bytes": 1995893,
+      "sha256": "c4ce00c2705d3ea54e853c6a8daa5d48f7ff2e7d3ff38ebd36eddbec6c392075"
+    },
+    {
+      "url": "/preview/videos/before-the-drawings-still-03.png",
+      "bytes": 1633493,
+      "sha256": "ece94614599378f53a17639d48b76b0147248a7cc007a0da02efec748908d0e1"
     }
   ],
   "scope": "Only finished public films and their posters. No raw geometry or private production sources."
