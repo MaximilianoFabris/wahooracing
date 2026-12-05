@@ -7,73 +7,87 @@
   "files": [
     {
       "file": "content/testing-the-heat-loss-explanation.json",
-      "bytes": 5631,
-      "sha256": "df12f06e30cece8b8e5cf2d39e53c01d7bff47ad98c3bd0ea5e864e1cf8d3521"
+      "bytes": 5579,
+      "sha256": "110f975945b6b39ae0b517a593fe290756f3d64dcda0dc02059c7c387913c862",
+      "hashMode": "UTF-8 canonical LF"
     },
     {
       "file": "content/following-the-exhaust-pulse.json",
-      "bytes": 6014,
-      "sha256": "ee779e30a6de217d3a7b5cebe87abd024027dc45d3228200e1a6b54721355db5"
+      "bytes": 5958,
+      "sha256": "0b543f94545d4b1e8f01fa07699b5f0248c3f24f7f483c785b8a0712576ab26f",
+      "hashMode": "UTF-8 canonical LF"
     },
     {
       "file": "content/when-does-the-exhaust-pulse-arrive.json",
-      "bytes": 12095,
-      "sha256": "513db4e86d238c954b08eee9245b1faa288e240ab0083959741078ce4e5d6c21"
+      "bytes": 12014,
+      "sha256": "cfdaf66c98a3b36b37597822520ec45237e29f2693d8442e61e60c8b6f34247a",
+      "hashMode": "UTF-8 canonical LF"
     },
     {
       "file": "content/engineering-our-own-intelligence.json",
-      "bytes": 11752,
-      "sha256": "08166b71b90020a66947503e2a79f16371da488d1fd45a8a2de5ca836596ed11"
+      "bytes": 11674,
+      "sha256": "3f16d453fdc05e0ef7c494c702e5f8889db26128c7a8df6c477978547053e16f",
+      "hashMode": "UTF-8 canonical LF"
     },
     {
       "file": "public/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-01.png",
       "bytes": 64237,
-      "sha256": "191f7f5fe8ce9088b520cf4661a98f188c2f83b8ed61a7995adf84871e9b5ba6"
+      "sha256": "191f7f5fe8ce9088b520cf4661a98f188c2f83b8ed61a7995adf84871e9b5ba6",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-02.png",
       "bytes": 66472,
-      "sha256": "f3c94418798162b0081220fb60fb8d134f67b37bc164bf73c7c8c88e56ee8494"
+      "sha256": "f3c94418798162b0081220fb60fb8d134f67b37bc164bf73c7c8c88e56ee8494",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/preview/social-cards/images/engine-diagnostics-dec06-rev01/STATIONS-03.png",
       "bytes": 64067,
-      "sha256": "231ea214c9c81c7171a19a1ac24be4cfbffed923aa5031e7604d82629e5b342a"
+      "sha256": "231ea214c9c81c7171a19a1ac24be4cfbffed923aa5031e7604d82629e5b342a",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-01.png",
       "bytes": 63152,
-      "sha256": "9df22da072120df3bf9a21eb9155b8787a96568004c654e94dccd2db6b980f3f"
+      "sha256": "9df22da072120df3bf9a21eb9155b8787a96568004c654e94dccd2db6b980f3f",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-02.png",
       "bytes": 74993,
-      "sha256": "06522b683cd3db20fbc28baaaa75d29b2a3ce28b353fa8368236861a1976c265"
+      "sha256": "06522b683cd3db20fbc28baaaa75d29b2a3ce28b353fa8368236861a1976c265",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/preview/social-cards/images/engine-diagnostics-dec06-rev01/THERMAL-03.png",
       "bytes": 75814,
-      "sha256": "60dcbb9c5e3adfb8e4c884635d6fdfa84377d71b337b172a13cf14ac30806391"
+      "sha256": "60dcbb9c5e3adfb8e4c884635d6fdfa84377d71b337b172a13cf14ac30806391",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/assets/engineering/diagnostics-dec06/stations-night.png",
       "bytes": 24498,
-      "sha256": "27a22bac91d6156bf34e1e9e94d134a2e0f4f3e42a5619e415a24d64587121c1"
+      "sha256": "27a22bac91d6156bf34e1e9e94d134a2e0f4f3e42a5619e415a24d64587121c1",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/assets/engineering/diagnostics-dec06/thermal-night.png",
       "bytes": 22243,
-      "sha256": "fc88de0082e1dc1f22abb96afc3186d9e00b4772b9898aefef032c6e904df08d"
+      "sha256": "fc88de0082e1dc1f22abb96afc3186d9e00b4772b9898aefef032c6e904df08d",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/assets/day/engineering/diagnostics-dec06/stations-night.png",
       "bytes": 24510,
-      "sha256": "ba83b03f0e5a0b8987abdded34617fb0832aed89fcb65fd9647c0896da48e2a1"
+      "sha256": "ba83b03f0e5a0b8987abdded34617fb0832aed89fcb65fd9647c0896da48e2a1",
+      "hashMode": "exact binary"
     },
     {
       "file": "public/assets/day/engineering/diagnostics-dec06/thermal-night.png",
       "bytes": 22275,
-      "sha256": "cbdaba008223ddb648aee6615181306eed4077dba9239355b971dd00eddc3851"
+      "sha256": "cbdaba008223ddb648aee6615181306eed4077dba9239355b971dd00eddc3851",
+      "hashMode": "exact binary"
     }
   ]
 }
