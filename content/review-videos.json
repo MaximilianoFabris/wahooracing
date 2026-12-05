@@ -108,6 +108,35 @@
       "scope": "Actual Wahoo 2T Lab screen recordings supplied by Max; editorial sequence. Synthetic target-matching optimisation demo. Numerical software in development; physical validation pending. No measured-power claim.",
       "transcript": "0–2.4s: genuine pipe-pressure wave display, Pressure. In motion. 2.4–5.2s: recorded run controls and numerical results, Set the question. 5.2–8.8s: recorded PV/cycle and pressure traces, Follow the cycle. 8.8–12s: saved wave-diagram screen motion, See the pulse. 12–16.8s: synthetic pipe-target matching demonstration, Explore the options. 16.8–20s: wave display and Wahoo closing invitation. Original electronic instrumental score; no speech. Source sequences are editorially reordered; the synthetic demo segment is slowed using recorded frames. Scientific screen colours and curves are unchanged; the footage contains source-recorded pan/zoom and dissolves. No simulation is run for this film.",
       "postText": "Pressure. In motion.\n\nA look inside Wahoo 2T Lab: set a numerical run, follow the engine-cycle traces, see the exhaust-pressure waves and explore pipe designs.\n\nThese are real software recordings from Claude Code’s Wahoo 2T Lab, edited into a 20-second film. The optimisation sequence is a synthetic pipe-target matching demonstration. The software and its predictions remain in development; this is not physical engine testing or validated power.\n\nFollow the engineering. Follow the build.\nwahooracing.com\n\n#WahooRacing #TwoStroke #EngineDevelopment #EngineeringSoftware #Simulation #BehindTheBuild"
+    },
+    {
+      "id": "read-the-water-cfd-film",
+      "title": "Read the water.",
+      "url": "/preview/videos/read-the-water-cfd-film.mp4",
+      "poster": "/preview/videos/read-the-water-cfd-film.png",
+      "publication": "published",
+      "seconds": 24,
+      "width": 1080,
+      "height": 1440,
+      "aspectLabel": "3:4",
+      "hasAudio": true,
+      "description": "A cut-synchronised look inside Wahoo CFD: real archived OpenFOAM views, hull-bottom pressure, the developing wake and source evidence. Includes native-screen 9:16 download and three stills.",
+      "scope": "Wahoo CFD 0.3.0 is a case manager/viewer, not a solver. Archived H0-CFD-001 at 20 km/h: provisional commissioning data. Separate H0-CFD-002 extension histories. Display colours auto-range per time step. Simulation only; no physical testing or new CFD run.",
+      "transcript": "0–1.2s: Wahoo wordmark and Read the water. 1.2–21.2s: the twelve original screen shots in their recorded order and original speed, with titles and data left intact. Inventory, cases, commissioning package, histories, residuals, hull-bottom pressure, centre-plane speed/wake, archived extension histories, field images, baseline hull, limitations and final surface viewer.21.2–24s: Wahoo wordmark, Follow the evidence and wahooracing.com. Short captions outside the screen; original cut-synchronised electronic soundtrack, no speech.",
+      "postText": "Read the water.\n\nInside Wahoo CFD: follow the evidence from case records and force histories to hull-bottom pressure, the developing wake and the H0 reference hull.\n\nReal screen footage of Claude Code’s Wahoo CFD 0.3.0 app viewing archived OpenFOAM results. The app organises and displays results; it does not run the solver. H0-CFD-001 at 20 km/h is provisional commissioning data. The later heave/pitch histories belong to the separate archived H0-CFD-002 extension. Viewer colours auto-range by displayed time step, so colours alone are not a fixed-scale comparison across frames. These are simulations, not physical testing.\n\nFollow the build.\nwahooracing.com\n\n#WahooRacing #CFD #OpenFOAM #Hydrodynamics #EngineeringSoftware #Jetboard #BehindTheBuild",
+      "variants": [
+        {
+          "label": "Download 9:16 MP4",
+          "url": "/preview/videos/read-the-water-cfd-film-9x16.mp4",
+          "width": 1080,
+          "height": 1920
+        }
+      ],
+      "stills": [
+        "/preview/videos/read-the-water-cfd-still-01.png",
+        "/preview/videos/read-the-water-cfd-still-02.png",
+        "/preview/videos/read-the-water-cfd-still-03.png"
+      ]
     }
   ]
 }

@@ -14,13 +14,13 @@ assert(fs.readFileSync('dist/index.html','utf8').includes('href="/preview/" aria
 assert(!reviewHub({pages:[{publication:'draft'}]}).includes('data-review-page'));
 console.log('PASS: public review routes, manifest, no login, exact allowlisted projection, privacy scan, 24 datasets / 4,912 samples.');
 
-const videoCatalog=JSON.parse(fs.readFileSync('content/review-videos.json'));assert.equal(videoCatalog.videos.length,8);
+const videoCatalog=JSON.parse(fs.readFileSync('content/review-videos.json'));assert.equal(videoCatalog.videos.length,9);
 const hubHTML=fs.readFileSync('dist/preview/index.html','utf8');assert(hubHTML.includes('data-review-page="videos"'));assert.equal((hubHTML.match(/<video /g)||[]).length,0);
-const videoHTML=fs.readFileSync('dist/preview/videos/index.html','utf8');assert(videoHTML.includes('/social-cards.css'));assert.equal((videoHTML.match(/data-video-open=/g)||[]).length,8);assert.equal((videoHTML.match(/<video /g)||[]).length,8);
+const videoHTML=fs.readFileSync('dist/preview/videos/index.html','utf8');assert(videoHTML.includes('/social-cards.css'));assert.equal((videoHTML.match(/data-video-open=/g)||[]).length,9);assert.equal((videoHTML.match(/<video /g)||[]).length,9);
 for(const v of videoCatalog.videos){assert(videoHTML.includes(v.url));assert(videoHTML.includes(v.poster));assert(videoHTML.includes('download>Download MP4'));assert(videoHTML.includes('Copy caption + hashtags'));}
-const videoReceipt=JSON.parse(fs.readFileSync('docs/review-videos-asset-receipt.json'));assert.equal(videoReceipt.assets.length,17);
+const videoReceipt=JSON.parse(fs.readFileSync('docs/review-videos-asset-receipt.json'));assert.equal(videoReceipt.assets.length,23);
 for(const asset of videoReceipt.assets){for(const base of ['public','dist']){const bytes=fs.readFileSync(base+asset.url);assert.equal(bytes.length,asset.bytes);assert(bytes.length<25*1024*1024);assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),asset.sha256);}}
-console.log('PASS: eight public films and all verified posters/thumbnails match approved exports; playback markup, downloads, captions and hosting size limit.');
+console.log('PASS: nine public films and all verified posters/thumbnails match approved exports; playback markup, downloads, captions and hosting size limit.');
 
 const nativePortraitFilm=videoCatalog.videos.find(v=>v.id==='two-forms-one-wahoo-film');
 assert.equal(nativePortraitFilm.width,1080);assert.equal(nativePortraitFilm.height,1440);assert.equal(nativePortraitFilm.seconds,15);assert(nativePortraitFilm.hasAudio);
@@ -30,3 +30,5 @@ assert(videoHTML.includes('--video-aspect:1080/1440'));assert(videoHTML.includes
 const evidenceFilm=videoCatalog.videos.find(v=>v.id==='every-study-new-direction-film');assert.equal(evidenceFilm.width,1080);assert.equal(evidenceFilm.height,1440);assert.equal(evidenceFilm.seconds,15);assert(evidenceFilm.scope.includes('Not Hull 02 CFD'));
 
 const labFilm=videoCatalog.videos.find(v=>v.id==='pressure-in-motion-film');assert.equal(labFilm.width,1080);assert.equal(labFilm.height,1440);assert.equal(labFilm.seconds,20);assert(labFilm.scope.includes('Synthetic'));
+
+const cfdFilm=videoCatalog.videos.find(v=>v.id==='read-the-water-cfd-film');assert.equal(cfdFilm.seconds,24);assert.equal(cfdFilm.width,1080);assert.equal(cfdFilm.height,1440);assert.equal(cfdFilm.variants[0].height,1920);assert.equal(cfdFilm.stills.length,3);assert(videoHTML.includes('Download 9:16 MP4'));for(const u of [...cfdFilm.stills,...cfdFilm.variants.map(v=>v.url)])assert(videoHTML.includes(u));

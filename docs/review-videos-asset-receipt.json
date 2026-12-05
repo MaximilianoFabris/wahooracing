@@ -84,6 +84,36 @@
       "url": "/preview/videos/pressure-in-motion-film.png",
       "bytes": 391364,
       "sha256": "85a38e337c27de9841d2a50b89ac1641b36534c2b13de68868a84cfc052f7b22"
+    },
+    {
+      "url": "/preview/videos/read-the-water-cfd-film.mp4",
+      "bytes": 17435806,
+      "sha256": "caa81d49f727e906f4ae7eefdfebe12090bf927cea174c2e11b737f27658e797"
+    },
+    {
+      "url": "/preview/videos/read-the-water-cfd-film-9x16.mp4",
+      "bytes": 17215220,
+      "sha256": "a6e4faf7039bba39dfc90cc46c4c87a3562745afa4fad3cdc6b6790836df0d8b"
+    },
+    {
+      "url": "/preview/videos/read-the-water-cfd-film.png",
+      "bytes": 173722,
+      "sha256": "abab3a49cca3e59c86e39c13d1a66dfcbd59b097df42cef56cac28de6a28b8fd"
+    },
+    {
+      "url": "/preview/videos/read-the-water-cfd-still-01.png",
+      "bytes": 173722,
+      "sha256": "abab3a49cca3e59c86e39c13d1a66dfcbd59b097df42cef56cac28de6a28b8fd"
+    },
+    {
+      "url": "/preview/videos/read-the-water-cfd-still-02.png",
+      "bytes": 194540,
+      "sha256": "cb9a5294e23cc118f9e647e9728fc59ac99893c7bcfd38bb421fb220bceae9c3"
+    },
+    {
+      "url": "/preview/videos/read-the-water-cfd-still-03.png",
+      "bytes": 444311,
+      "sha256": "920f1fb8ee9c6a55b9fb1bf7e18c5873e9d7ef359b2c446f1570a65d299ca7f5"
     }
   ],
   "scope": "Only finished public films and their posters. No raw geometry or private production sources."
