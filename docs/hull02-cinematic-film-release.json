@@ -13,8 +13,8 @@
   "publicAssets": [
     {
       "url": "/preview/videos/feel-whats-next-hull02-film.mp4",
-      "bytes": 17360939,
-      "sha256": "2cb7500c7d7004acd196f56ef31ab9741c54c945e7984682b501a10d8913c43f"
+      "bytes": 17316154,
+      "sha256": "a9d139527385647c20e81d1634e3439db873137ddab04288c6c08caf3e9d2b71"
     },
     {
       "url": "/preview/videos/feel-whats-next-hull02-film.png",
@@ -50,5 +50,7 @@
   "websiteOnly": true,
   "instagramPosted": false,
   "journalDecision": "NO CHANGE: this is an editorial film, not a new engineering result. Existing Journal records retained.",
-  "activityDecision": "ADD current neutral action metadata at handoff through the existing authorized collector; no new technical acceptance milestone."
+  "activityDecision": "ADD current neutral action metadata at handoff through the existing authorized collector; no new technical acceptance milestone.",
+  "revision": 2,
+  "logoTreatment": "Clean original logo, no logo effects; moving water backplate."
 }
