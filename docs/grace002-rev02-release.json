@@ -62,23 +62,27 @@
     },
     {
       "url": "/preview/grace002-rev02/INSTAGRAM.txt",
-      "bytes": 1188,
-      "sha256": "d3b265421f4f10c0d1f2cd7068cdc09fcfafc2f962b588a78e0f1dda76d53eb8"
+      "bytes": 1173,
+      "sha256": "77c1fe43028b0e264de695c95db201a5948e06455af9c78785caee1e00ac7cc4",
+      "textIdentity": "UTF-8 canonical LF"
     },
     {
       "url": "/preview/grace002-rev02/LINKEDIN.txt",
-      "bytes": 1357,
-      "sha256": "b9776fe74b78aea6973588b39acf8ae8d857074fd37053cff2e1c85c0e3d9e2f"
+      "bytes": 1344,
+      "sha256": "bbd8a8294bbea93081978364d1a18e68ca45238a5fa52054ef8d3cd55b783a6a",
+      "textIdentity": "UTF-8 canonical LF"
     },
     {
       "url": "/preview/grace002-rev02/ALT_TEXT.json",
-      "bytes": 1239,
-      "sha256": "2097bfa953f23d6b6e8af96309c59f83ff5409f0283ec01bdae917c59a86fdf0"
+      "bytes": 1218,
+      "sha256": "efe22c35a23426a16dced9241bc7a4e5c2d2d71dd20f2b9cdfd15c4cb15ff97d",
+      "textIdentity": "UTF-8 canonical LF"
     },
     {
       "url": "/preview/grace002-rev02/SOURCES.txt",
-      "bytes": 914,
-      "sha256": "c095ec68672dbb161fa5d23f8c823f8042df6fe35e172c425a2cce6de10675ab"
+      "bytes": 907,
+      "sha256": "b1ae4e661d0f9c611a7ee72d2b46541014f792871e843092fe59993cb892689f",
+      "textIdentity": "UTF-8 canonical LF"
     },
     {
       "url": "/preview/grace002-rev02/GRACE002-REV02-CAROUSEL.zip",
@@ -87,5 +91,6 @@
     }
   ],
   "instagramPosted": false,
-  "linkedInPosted": false
+  "linkedInPosted": false,
+  "textIdentityNote": "Text download identities use canonical LF, as deployed from Git. Binary PNG and ZIP identities remain byte-exact."
 }
