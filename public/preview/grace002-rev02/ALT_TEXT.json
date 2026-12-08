@@ -1,0 +1,22 @@
+[
+  {
+    "card": 1,
+    "text": "Can our simulator pick the same exhaust design? Four previously unseen tuned-length factors,×0.96,×0.98,×1.02,×1.04,are shown. One speed; simulator comparison, physical testing open."
+  },
+  {
+    "card": 2,
+    "text": "Conceptual, not-to-scale gas-exchange schematic. An outgoing pressure pulse travels down the exhaust; a returning pressure pulse can help retain fresh charge before the port closes. This is not a pressure trace or CAD drawing."
+  },
+  {
+    "card": 3,
+    "text": "Four proportional factor bars:×0.96,×0.98,×1.02,×1.04.12,000RPM; Wahoo2TLab1.2.3,cold starts,tail and other inputs fixed. Sequence:predict,freeze,reference runs."
+  },
+  {
+    "card": 4,
+    "text": "Same order,same choice. A qualitative commercial-reference comparison accompanies Wahoo’s own tested order:×1.04,×1.02,×0.98,×0.96. ×1.04 is best of four tested and the upper boundary; the optimum remains unverified."
+  },
+  {
+    "card": 5,
+    "text": "A boundary,not an optimum. Four discrete tested points are shown with gaps. Advisory ranking is limited to these factors; intermediate factors,optimum,other speeds/operating points and physical engine testing remain open."
+  }
+]

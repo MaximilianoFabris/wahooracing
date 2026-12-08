@@ -53,7 +53,7 @@ const orderLock=JSON.parse(fs.readFileSync('docs/social-publication-order-lock.j
 assert.deepEqual(plan.entries.slice(0,orderLock.lockedKeys.length).map(e=>e.key),orderLock.lockedKeys,'Existing publication order is locked; append new posts only');
 for(const id of plan.retiredBatches){assert(!html.includes(`id="${id}"`));assert(!html.includes(`data-social-collection="${id}"`));}
 assert(html.includes('data-social-collection-filter')&&html.includes('data-social-category-filter'));
-assert.equal(entries.reduce((n,e)=>n+e.post.cards.length,0),g031Visible?408:405);
+assert.equal(entries.reduce((n,e)=>n+e.post.cards.length,0),g031Visible?406:403);
 assert(html.includes(markup));assert(html.includes('noindex, nofollow, noarchive'));assert(html.includes('class="site-header'));
 assert(!/[CW]:[\\/]|file:\/\/|Wahoo_Intelligence|Social_Media|source-manifest|source-provenance|"evidence"|"visual_approach"|"rider_meaning"/i.test(html));
 assert(!/[CW]:[\\/]|file:\/\/|Wahoo_Intelligence|Social_Media|source-manifest|source-provenance/i.test(raw.toString()));
@@ -66,7 +66,7 @@ for(const batch of projected.batches){
   if(fs.existsSync(sourceFile)){const sourceRaw=fs.readFileSync(sourceFile);assert.equal(hash(sourceRaw),source.sha256);const parsed=JSON.parse(sourceRaw);originals=Array.isArray(parsed)?parsed:parsed.posts;if(!originals&&parsed.caption&&parsed.cards){assert.equal(batch.posts.length,1);originals=[{...parsed,id:batch.posts[0].id}];}}
   for(const post of batch.posts){
     const active=activeKeys.has(batch.id+'-'+post.id);
-    keys(post,['id','title','format','cards','caption','hashtags','revision','reviewStatus']);assert.equal(post.reviewStatus,'OWNER_REVIEW');assert(post.caption.length>0);assert([1,3,5].includes(post.cards.length)||(batch.id==='follow-build-rev02'&&post.id==='FOLLOW-BUILD'&&post.cards.length===8)||(batch.id.startsWith('generative-learning')&&post.cards.length===6)||(batch.id.startsWith('cleo-')&&post.cards.length===6)||(batch.id==='r20-architecture-rev01'&&post.id==='R20-ARCHITECTURE-CAROUSEL'&&post.cards.length===6)||(batch.id.startsWith('independent-physics')&&post.cards.length===6)||(batch.id.startsWith('digital-two-stroke')&&post.cards.length===7)||(batch.id.startsWith('engine-discovery')&&post.cards.length===7)||(batch.id==='engineering-capabilities-rev02'&&post.cards.length===7)||(batch.id==='sticker-directions-rev01'&&post.cards.length===8)||(batch.id==='beyond28-rev01'&&post.id==='BEYOND28-CAROUSEL'&&post.cards.length===8)||(batch.id==='engineering-intelligence-rev01'&&[6,7].includes(post.cards.length))||(batch.id==='pulse-arrival-grace002-rev01'&&post.cards.length===7),'Standard formats or owner-requested campaign length');
+    keys(post,['id','title','format','cards','caption','hashtags','revision','reviewStatus']);assert.equal(post.reviewStatus,batch.id==='pulse-arrival-grace002-rev01'?'OWNER_AUTHORIZED_WEBSITE':'OWNER_REVIEW');assert(post.caption.length>0);assert([1,3,5].includes(post.cards.length)||(batch.id==='follow-build-rev02'&&post.id==='FOLLOW-BUILD'&&post.cards.length===8)||(batch.id.startsWith('generative-learning')&&post.cards.length===6)||(batch.id.startsWith('cleo-')&&post.cards.length===6)||(batch.id==='r20-architecture-rev01'&&post.id==='R20-ARCHITECTURE-CAROUSEL'&&post.cards.length===6)||(batch.id.startsWith('independent-physics')&&post.cards.length===6)||(batch.id.startsWith('digital-two-stroke')&&post.cards.length===7)||(batch.id.startsWith('engine-discovery')&&post.cards.length===7)||(batch.id==='engineering-capabilities-rev02'&&post.cards.length===7)||(batch.id==='sticker-directions-rev01'&&post.cards.length===8)||(batch.id==='beyond28-rev01'&&post.id==='BEYOND28-CAROUSEL'&&post.cards.length===8)||(batch.id==='engineering-intelligence-rev01'&&[6,7].includes(post.cards.length))||(batch.id==='pulse-arrival-grace002-rev01'&&post.cards.length===7),'Standard formats or owner-requested campaign length');
     if(active)assert(html.includes(`<div class="social-post-text" data-social-text>${esc(postText(post))}</div>`),'Visible text and clipboard text must be identical');
     else assert(!html.includes(`data-social-open="${batch.id}-${post.id}"`),'Retired design must not appear in gallery');
     const original=originals?.find(p=>p.id===post.id);
@@ -81,7 +81,7 @@ for(const batch of projected.batches){
     }
   }
 }
-assert.equal(count,g031Visible?461:458);assert.equal(receipt.files.length,461);
+assert.equal(count,g031Visible?459:456);assert.equal(receipt.files.length,459);
 function walk(folder){return fs.readdirSync(folder,{withFileTypes:true}).flatMap(f=>f.isDirectory()?walk(path.join(folder,f.name)):[path.join(folder,f.name)]);}
 const retained=receipt.retainedFiles||[];
 for(const record of retained){assert(!urls.has(record.imageURL));assert(/^\/preview\/social-cards\/images\/[a-z0-9-]+\/[A-Z0-9-]+\.png$/.test(record.imageURL));for(const base of ['public','dist']){const raw=fs.readFileSync(base+record.imageURL);assert.equal(raw.length,record.bytes);assert.equal(hash(raw),record.sha256,'Historical image URL changed');}}
@@ -171,4 +171,4 @@ assert.deepEqual(hull02.posts[1].cards.map(c=>path.basename(c.imageURL)),['EVERY
 assert.deepEqual(hull02.posts[2].cards.map(c=>path.basename(c.imageURL)),['COMPARE-01.png','COMPARE-02.png','COMPARE-03.png']);
 assert(!hull02.posts.some(p=>/cover/i.test(p.title)));
 
-const pulse=data.batches.find(b=>b.id==='pulse-arrival-grace002-rev01');assert.equal(pulse.posts.length,1);assert.equal(pulse.posts[0].cards.length,7);assert.equal(entries.find(e=>e.key==='pulse-arrival-grace002-rev01-PULSE-ARRIVAL').position,116);assert(pulse.posts[0].format.includes('1080 × 1350'));
+const pulse=data.batches.find(b=>b.id==='pulse-arrival-grace002-rev01');assert.equal(pulse.posts.length,1);assert.equal(pulse.posts[0].cards.length,5);assert.equal(entries.find(e=>e.key==='pulse-arrival-grace002-rev01-PULSE-ARRIVAL').position,116);assert(pulse.posts[0].format.includes('1080 × 1350'));

@@ -20,6 +20,10 @@
   "thumbnailAlt": "Wide Wahoo journal banner combining an actual software screenshot, a genuine source-defined port-opening curve and Engineering Our Own Intelligence typography. Independent numerical software; no fictional AI interface.",
   "sections": [
     {
+      "title": "7 December milestone · a four-design ranking qualification",
+      "text": "A narrower prospective comparison is now complete. Wahoo 2T Lab 1.2.3 and a commercial reference simulator gave the same ordering of four previously unseen R20 PIPE104 tuned-length designs at 12,000 RPM, using frozen cold-start predictions and fixed tail/other inputs. Leo independently reproduced the score; Isaac reviewed provenance and admission.</p><p>Max approved advisory ranking for exactly those four factors. The upper-boundary winner is best of four tested, not a located optimum. Intermediate factors, other operating points and physical engine testing remain open. Read the updated <a href=\"/journal/when-does-the-exhaust-pulse-arrive/\">exhaust-pulse and ranking investigation</a>. Earlier source reviews below retain their original scope."
+    },
+    {
       "title": "6 December source review · comparison tools keep evolving",
       "text": "A later source review identifies installed Wahoo 2T Lab v1.2.3. The newer comparison and ranking interface flags branch behaviour and sensitivity to the starting state. These software changes do not establish a new qualified design-ranking domain.</p><p>Claude’s source-only evaluator handoff describes an interface and a proposed future prospective qualification. The proposal is not a completed test or permission to use restricted references for training, calibration or optimizer fitness. The earlier 3 December snapshot below remains historical.</p><p>The completed <a href=\"/journal/testing-the-heat-loss-explanation/\">thermal diagnostic</a> and <a href=\"/journal/following-the-exhaust-pulse/\">station investigation</a> show why those distinctions matter."
     },
@@ -73,6 +77,6 @@
     "The reference-library snapshot contains harvested historical records with restrictions. No observed record was admitted for calibration, training or optimizer fitness, and an autonomous collection campaign is not established.",
     "Raw histories, private paths, original numerical dictionaries and internal engineering records are excluded from this publication."
   ],
-  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate. 6 December installed-version and evaluator-scope follow-up appended; 3 December snapshot retained.",
-  "updatedDate": "2026-12-06"
+  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate. 6 December installed-version and evaluator-scope follow-up appended; 3 December snapshot retained. 8 Dec 2026: added the 7 December independently verified, restricted four-design advisory-ranking milestone; earlier snapshots retained.",
+  "updatedDate": "2026-12-08"
 }

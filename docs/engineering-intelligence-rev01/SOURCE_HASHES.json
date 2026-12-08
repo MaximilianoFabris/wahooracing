@@ -15,7 +15,7 @@
     {
       "slug": "engineering-our-own-intelligence",
       "file": "content/engineering-our-own-intelligence.json",
-      "sha256": "3f16d453fdc05e0ef7c494c702e5f8889db26128c7a8df6c477978547053e16f",
+      "sha256": "bc4b591c9eeb517040beb92902bf68667d3bbbf0c13d1ec2ac1c0ccfa1115bd6",
       "hero": "engineering/engineering-intelligence-rev01/2t-lab-hero.png",
       "figures": [
         "engineering/engineering-intelligence-rev01/2t-lab-interface.png",
@@ -241,5 +241,20 @@
       "presentation_only": "Day text, lines and blue tokens adapted for contrast; no numerical sample or axis change"
     }
   ],
-  "followupNote": "6 December source-reviewed v1.2.3 scope update. Original release receipts preserved in the private editorial package; other articles unchanged."
+  "followupNote": "6 December source-reviewed v1.2.3 scope update. Original release receipts preserved in the private editorial package; other articles unchanged.",
+  "articleHistory": [
+    {
+      "slug": "engineering-our-own-intelligence",
+      "file": "content/engineering-our-own-intelligence.json",
+      "sha256": "3f16d453fdc05e0ef7c494c702e5f8889db26128c7a8df6c477978547053e16f",
+      "hero": "engineering/engineering-intelligence-rev01/2t-lab-hero.png",
+      "figures": [
+        "engineering/engineering-intelligence-rev01/2t-lab-interface.png",
+        "engineering/engineering-intelligence-rev01/2t-pressure-cycle.png",
+        "engineering/engineering-intelligence-rev01/2t-window-layout.png"
+      ],
+      "supersededOn": "2026-12-08",
+      "reason": "Source-reviewed GRACE-002 qualification crosslink update"
+    }
+  ]
 }

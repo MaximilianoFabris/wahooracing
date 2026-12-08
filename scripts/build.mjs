@@ -155,6 +155,7 @@ for(const n of ['hero','opening','paths','connections','hatch','context'])dayDra
 for(const n of ['passages','section'])dayDrawingPaths.push('/assets/engineering/a43-cnc-engine/'+n+'.png');
 for(const n of ["hero", "interference", "motion", "revised-case", "clearance", "next-interfaces"])dayDrawingPaths.push('/assets/engineering/a45-crankcase/'+n+'.png');
 dayDrawingPaths.push(...['hero','baseline-timing','baseline-imep','probe-reference'].map(n=>'/assets/engineering/grace002-pulse-arrival/'+n+'.png'));
+dayDrawingPaths.push(...['wahoo-imep','wahoo-timing'].map(n=>'/assets/engineering/grace002-rev02/'+n+'.png'));
 dayDrawingPaths.push(...['thermal','stations'].map(n=>'/assets/engineering/diagnostics-dec06/'+n+'-night.png'));
 await writeFile(path.join(out,'drawing-themes.js'),'window.wahooDayDrawings='+JSON.stringify(dayDrawingPaths.slice().sort())+';');
 

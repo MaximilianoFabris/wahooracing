@@ -1526,6 +1526,21 @@
       "summary": "Near-port station extraction distinguishes reconstructed face, first stored cell and interpolated downstream pressure peaks. Assumed-passage diagnostics retain a failed prediction; the mechanism remains provisional.",
       "evidence": "Source-reviewed numerical station report. Cold-start and continued-high-state protocols remain separate; no production correction or hardware performance claim.",
       "journalSlug": "following-the-exhaust-pulse"
+    },
+    {
+      "id": "q-tl12000-01-independent-ranking-20261207",
+      "publication": "published",
+      "date": "2026-12-07",
+      "agents": [
+        "claude",
+        "leo",
+        "isaac"
+      ],
+      "status": "completed",
+      "title": "Four-design ranking test independently reproduced",
+      "summary": "Frozen Wahoo 2T Lab 1.2.3 cold-start predictions and a commercial reference give the same tested ordering at 12,000 RPM. Max authorized advisory ranking for the four discrete factors only, with tail and other inputs fixed. The boundary winner does not locate an optimum; physical engine testing remains open.",
+      "evidence": "Source-reviewed simulator-to-simulator ranking agreement; Leo score reproduction and Isaac provenance/admission review. No absolute IMEP/horsepower or physical validation.",
+      "journalSlug": "when-does-the-exhaust-pulse-arrive"
     }
   ]
 }

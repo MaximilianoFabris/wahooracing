@@ -1,0 +1,7 @@
+GRACE-002 Rev02 — source-backed qualitative comparison
+
+CLAUDE-011 Rev03 and the 6 December editorial evidence response: exhaust-pulse timing, completed thermal diagnostics and the provisional station finding. Outgoing-pressure and returning-timing observations are separate; the cause remains unresolved.
+
+Q-TL12000-01 independent verification and closeout, 7 December 2026: a frozen prospective four-design test at 12,000 RPM; Leo’s scorer/arithmetic replay; Isaac’s provenance/admission review; and Max’s restricted advisory authorization.
+
+Graphics show Wahoo-only simulated IMEP and timing, plus conceptual gas-exchange/protocol illustrations. The commercial comparison is qualitative; no reference trace or native reference IMEP is reproduced. Four discrete tuned-length factors only: ×1.04 is best of four tested and the upper boundary, not an optimum. Physical engine testing remains open.

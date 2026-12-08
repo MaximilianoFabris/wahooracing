@@ -1,0 +1,15 @@
+Can our simulator pick the same exhaust design?
+
+We started by investigating where two simulators’ exhaust-pulse predictions diverged. Then we asked a narrower question: could Wahoo 2T Lab rank four previously unseen tuned-length designs at 12,000 RPM?
+
+Predictions frozen first. Reference runs afterwards.
+
+Our simulator and a commercial reference gave the same ordering of the four tested designs, with matching directions against baseline. Both simulators picked ×1.04: best of four tested, and the upper boundary of the test. The optimum and intermediate factors remain unverified.
+
+Leo independently reproduced the score. Isaac reviewed provenance and admission. Max approved advisory ranking for exactly these four factors using Wahoo 2T Lab 1.2.3, cold starts, the fixed R20 PIPE104 inputs and unchanged tail.
+
+This is simulator-to-simulator ranking agreement using simulated indicated mean effective pressure. It is not absolute engine accuracy or measured horsepower. Other operating points and physical engine testing remain open.
+
+Four designs. One bounded result. A clearer next question.
+
+#WahooRacing #TwoStroke #EngineDevelopment #Simulation #Engineering

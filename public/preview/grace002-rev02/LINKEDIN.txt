@@ -1,0 +1,13 @@
+A useful engine-simulation result begins with a question small enough to test.
+
+After investigating exhaust-pulse disagreements in CLAUDE-011, we ran Q-TL12000-01: four previously unseen R20 PIPE104 tuned-length factors at 12,000 RPM — ×0.96, ×0.98, ×1.02 and ×1.04. Wahoo 2T Lab 1.2.3 ran from cold starts; the tail and all other inputs stayed fixed. Predictions were frozen before the commercial reference calculations.
+
+The independently reproduced result: the same ordering of the four tested designs, matching baseline directions, and a shared ×1.04 pick. That is best of four tested, not a located optimum. ×1.04 is the tested upper boundary; intermediate factors and other operating points remain unverified.
+
+Leo replayed the frozen score and checked the arithmetic. Isaac reviewed provenance and admission. Max approved restricted advisory ranking for the exact four designs and protocol.
+
+The comparison ranks simulated indicated mean effective pressure. It does not establish absolute IMEP/horsepower accuracy, matching physical mechanisms or measured engine performance. The retrospective baseline is not a fifth prospective candidate; earlier diagnostic and prospective scores remain separate.
+
+Broader use needs new evidence. Physical engine testing remains open.
+
+#WahooRacing #Engineering #Simulation #EngineDevelopment

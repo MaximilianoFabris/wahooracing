@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-08",
+  "revision": 2,
+  "version": "qualitative/Wahoo-only",
+  "ownerAuthorized": true,
+  "articleSlug": "when-does-the-exhaust-pulse-arrive",
+  "existingSocialKey": "pulse-arrival-grace002-rev01-PULSE-ARRIVAL",
+  "position": 116,
+  "cards": 5,
+  "format": [
+    1080,
+    1350
+  ],
+  "journalDecision": "UPDATE: existing pulse article plus dated software-status crosslink;source milestones4–7December,publication8December.",
+  "activityDecision": "ADD: independently reviewed7December qualification;neutral detailed history sync at handoff.",
+  "sourceGraphics": "Only reviewed Wahoo-only images;main quantitative/named alternative remains private.",
+  "publicAssets": [
+    {
+      "url": "/assets/engineering/grace002-rev02/wahoo-imep.png",
+      "bytes": 49746,
+      "sha256": "26fe4f413801c9819b3308a7f695821667ad0480f8bdfb2b6bdbe8732f334f31"
+    },
+    {
+      "url": "/assets/day/engineering/grace002-rev02/wahoo-imep.png",
+      "bytes": 53150,
+      "sha256": "5959f724d2ddfca7b0dd480f53af8d12a7af0fe3bb44b03d4dcc599e57c13917"
+    },
+    {
+      "url": "/assets/engineering/grace002-rev02/wahoo-timing.png",
+      "bytes": 72489,
+      "sha256": "2f2d1faacdd543fb1db0701e8d3f0d89a5462f70a763faec0440a947494d9c2f"
+    },
+    {
+      "url": "/assets/day/engineering/grace002-rev02/wahoo-timing.png",
+      "bytes": 75544,
+      "sha256": "960f80f4f5ad122f7bcb01fccabd4d1eb224b7cb77cb7ecf7885fc3bf8a66025"
+    },
+    {
+      "url": "/preview/social-cards/images/pulse-arrival-grace002-rev02/GRACE002-R02-01.png",
+      "bytes": 94035,
+      "sha256": "9843a74d47dbb28a802e69eef395e2dcbc3584f2e75e2fc80ec227b6db54050a"
+    },
+    {
+      "url": "/preview/social-cards/images/pulse-arrival-grace002-rev02/GRACE002-R02-02.png",
+      "bytes": 88916,
+      "sha256": "c81b704d63cdfa90de2d9d46e6c1251bdaa04391095cec8a32d808dd23cf06db"
+    },
+    {
+      "url": "/preview/social-cards/images/pulse-arrival-grace002-rev02/GRACE002-R02-03.png",
+      "bytes": 79986,
+      "sha256": "05975cbb53e075f160b2cc2ed4d97021f763a00037fcb71c97ebfbc26b6f22ba"
+    },
+    {
+      "url": "/preview/social-cards/images/pulse-arrival-grace002-rev02/GRACE002-R02-04.png",
+      "bytes": 93323,
+      "sha256": "602a7b0d3037a02152ca14154e53b99fcc2c821614baa3a79516de4ff568e178"
+    },
+    {
+      "url": "/preview/social-cards/images/pulse-arrival-grace002-rev02/GRACE002-R02-05.png",
+      "bytes": 102474,
+      "sha256": "c7f7d0bf2b84765f6813f789f4ebe5c18921640f5c9645365a609960dc388064"
+    },
+    {
+      "url": "/preview/grace002-rev02/INSTAGRAM.txt",
+      "bytes": 1188,
+      "sha256": "d3b265421f4f10c0d1f2cd7068cdc09fcfafc2f962b588a78e0f1dda76d53eb8"
+    },
+    {
+      "url": "/preview/grace002-rev02/LINKEDIN.txt",
+      "bytes": 1357,
+      "sha256": "b9776fe74b78aea6973588b39acf8ae8d857074fd37053cff2e1c85c0e3d9e2f"
+    },
+    {
+      "url": "/preview/grace002-rev02/ALT_TEXT.json",
+      "bytes": 1239,
+      "sha256": "2097bfa953f23d6b6e8af96309c59f83ff5409f0283ec01bdae917c59a86fdf0"
+    },
+    {
+      "url": "/preview/grace002-rev02/SOURCES.txt",
+      "bytes": 914,
+      "sha256": "c095ec68672dbb161fa5d23f8c823f8042df6fe35e172c425a2cce6de10675ab"
+    },
+    {
+      "url": "/preview/grace002-rev02/GRACE002-REV02-CAROUSEL.zip",
+      "bytes": 423158,
+      "sha256": "f21b8d4fb6213f6748055a4981847f84142dd988ed47b608a88eacbd5f3c726b"
+    }
+  ],
+  "instagramPosted": false,
+  "linkedInPosted": false
+}
