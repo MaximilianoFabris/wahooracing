@@ -4,8 +4,8 @@
   "version": "qualitative/Wahoo-only",
   "ownerAuthorized": true,
   "articleSlug": "when-does-the-exhaust-pulse-arrive",
-  "existingSocialKey": "pulse-arrival-grace002-rev01-PULSE-ARRIVAL",
-  "position": 116,
+  "existingSocialKey": "pulse-arrival-grace002-rev02-DESIGN-RANKING",
+  "position": 119,
   "cards": 5,
   "format": [
     1080,
@@ -92,5 +92,6 @@
   ],
   "instagramPosted": false,
   "linkedInPosted": false,
-  "textIdentityNote": "Text download identities use canonical LF, as deployed from Git. Binary PNG and ZIP identities remain byte-exact."
+  "textIdentityNote": "Text download identities use canonical LF, as deployed from Git. Binary PNG and ZIP identities remain byte-exact.",
+  "sequenceCorrection": "Post116 original restored byte-for-byte from prior deployed source; Rev02 milestone appended after118 as119. Replaces the initial mistaken in-place deployment; original release evidence retained privately."
 }

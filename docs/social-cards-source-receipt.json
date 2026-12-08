@@ -2755,6 +2755,48 @@
       "source": "Social_Media/Instagram/GRACE002_Rev02_PRIVATE_20261208/public_safe/exports/GRACE002_R02_05.png",
       "bytes": 102474,
       "sha256": "c7f7d0bf2b84765f6813f789f4ebe5c18921640f5c9645365a609960dc388064"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-01.png",
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_01.png",
+      "bytes": 104016,
+      "sha256": "a8ab4bc843e56fdc430f085c42feb4621dae5dd280315931c4252bac8b4771e6"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-02.png",
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_02.png",
+      "bytes": 80777,
+      "sha256": "637c0e3b661031dcd933f6aab676d93d4e00f5b77e95d0eefc93761ff7d82b41"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-03.png",
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_03.png",
+      "bytes": 99189,
+      "sha256": "b3182ad7b914517fe06cf89b86c0ff889e0a2d0c106967431517a2ca71e32dd7"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-04.png",
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_04.png",
+      "bytes": 97763,
+      "sha256": "bbcad15f8521066eb1d06c9540ff4ec7841ee543f3b1b773b3034da0ce393f07"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-05.png",
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_05.png",
+      "bytes": 96340,
+      "sha256": "2c1971e34667a7f5d8f2c898bb92187b5be8a3a90542d2bd586bfd874f312b84"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-06.png",
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_06.png",
+      "bytes": 101504,
+      "sha256": "4abe13a89b98549532ee99d9673f02f1e94023cb51dfe31ba9a4e1d043aa4e6e"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-07.png",
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_07.png",
+      "bytes": 99255,
+      "sha256": "99d62b5be776a023b7338229b8ab73a777ac5bde63f2dc2cf6a1f2bdbf76a0a9"
     }
   ],
   "sources": [
@@ -3110,16 +3152,21 @@
     },
     {
       "batch": "pulse-arrival-grace002-rev01",
-      "source": "Social_Media/Instagram/GRACE002_Rev02_RELEASE_20261208/source/PUBLIC_SOCIAL_POST.json",
-      "sha256": "0dad2a438ae8c49c555866025d733e448f385a206b40230d7721fdd91edb2cfe"
+      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/source/PUBLIC_POST.json",
+      "sha256": "c8d248a1b7d48200a05f03540e94fb2646875b86077a0c78a1affa6e3dd72743"
     },
     {
       "batch": "engine-diagnostics-dec06-rev01",
       "source": "Social_Media/Instagram/Engineering_Updates_Rev01_PRIVATE_20261206/copy/SOCIAL_BATCH.json",
       "sha256": "c46ce45d874f8c0578158de45861fd09581d2c7b665086eb60d58381a35e2390"
+    },
+    {
+      "batch": "pulse-arrival-grace002-rev02",
+      "source": "Social_Media/Instagram/GRACE002_Rev02_SEQUENCE_CORRECTION_20261208/source/PUBLIC_SOCIAL_POST.json",
+      "sha256": "3f7f5d1ae3c5b59f0da67c69041e06c0eaf0187ff44cbd2d58af6e85692bb679"
     }
   ],
-  "projectionSha256": "33a0c200e9e5664b88f20a906a7d27e63c701a89731e2054c8e6d28cd318190a",
+  "projectionSha256": "c0f26e1bf5a935c63f1ab39f98e909ca8929b56dff618dd2977a22b18befb2ca",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3612,48 +3659,6 @@
       "source": "Social_Media/Instagram/Engineering_Intelligence_Rev01_PRIVATE_20261203/exports/c03-cover.png",
       "bytes": 749345,
       "sha256": "41d7b7f8c5f1f2a5a17c3565602416db7054a952fecd5ce9907d3e10f0f540b1"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-01.png",
-      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_01.png",
-      "bytes": 104016,
-      "sha256": "a8ab4bc843e56fdc430f085c42feb4621dae5dd280315931c4252bac8b4771e6"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-02.png",
-      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_02.png",
-      "bytes": 80777,
-      "sha256": "637c0e3b661031dcd933f6aab676d93d4e00f5b77e95d0eefc93761ff7d82b41"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-03.png",
-      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_03.png",
-      "bytes": 99189,
-      "sha256": "b3182ad7b914517fe06cf89b86c0ff889e0a2d0c106967431517a2ca71e32dd7"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-04.png",
-      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_04.png",
-      "bytes": 97763,
-      "sha256": "bbcad15f8521066eb1d06c9540ff4ec7841ee543f3b1b773b3034da0ce393f07"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-05.png",
-      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_05.png",
-      "bytes": 96340,
-      "sha256": "2c1971e34667a7f5d8f2c898bb92187b5be8a3a90542d2bd586bfd874f312b84"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-06.png",
-      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_06.png",
-      "bytes": 101504,
-      "sha256": "4abe13a89b98549532ee99d9673f02f1e94023cb51dfe31ba9a4e1d043aa4e6e"
-    },
-    {
-      "imageURL": "/preview/social-cards/images/pulse-arrival-grace002-rev01/PULSE-07.png",
-      "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_07.png",
-      "bytes": 99255,
-      "sha256": "99d62b5be776a023b7338229b8ab73a777ac5bde63f2dc2cf6a1f2bdbf76a0a9"
     }
   ],
   "updatedDate": "2026-12-08"
