@@ -5172,6 +5172,42 @@
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
+    },
+    {
+      "id": "evolutionary-design-rev01",
+      "title": "Evolutionary Design",
+      "revision": "Rev01 · 10 Dec 2026",
+      "posts": [
+        {
+          "id": "EVOLUTIONARY-DESIGN",
+          "title": "Evolutionary Design.",
+          "format": "Carousel · 3 cards · 1080 × 1440",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/evolutionary-design-rev01/EVOLUTION-01.png",
+              "alt": "Evolutionary Design. Inspired by evolution, driven by engineering. A new conceptual branching diagram highlights one path among alternatives. Generate, simulate, select, evolve. The paths are illustrative, not data or a biological lineage."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/evolutionary-design-rev01/EVOLUTION-02.png",
+              "alt": "Variation with a purpose. Create options, compare them, carry useful changes forward. A four-stage generate, simulate, select, evolve loop surrounds defined objectives. Illustrated workflow, not test data."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/evolutionary-design-rev01/EVOLUTION-03.png",
+              "alt": "The model is a beginning. The next questions are physical. A new orthographic line drawing uses native Hull02 geometry. Future questions are fit: check system fit; build: make a prototype; test: test on hardware. Physical validation remains open."
+            }
+          ],
+          "caption": "Good design evolves.\n\nA promising idea is a starting point. Create variations, compare them against defined objectives, and carry useful changes into the next iteration. That is the idea behind Evolutionary Design.\n\nAt Wahoo, engine simulations help us explore candidates and decide what to investigate next. The aim is to support the jetboard’s development while keeping the difference between a numerical result and a physical result clear.\n\nA better result in a model still leaves real questions: integration, manufacturing and testing on hardware. Physical validation remains open.\n\nThe branching paths and workflow are illustrations, not test data or a literal biological family tree.\n\nWatch the film: https://www.wahooracing.com/preview/videos/#evolutionary-design-hull02-film",
+          "hashtags": [
+            "#WahooRacing",
+            "#EvolutionaryDesign",
+            "#EngineDevelopment",
+            "#DigitalTwin",
+            "#EngineeringDesign"
+          ],
+          "revision": "Rev01 · 10 Dec 2026",
+          "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
+        }
+      ]
     }
   ]
 }

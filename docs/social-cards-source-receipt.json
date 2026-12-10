@@ -2797,6 +2797,24 @@
       "source": "Social_Media/Instagram/GRACE002_Pulse_Arrival_Rev01_PRIVATE_20261205/exports/GRACE002_07.png",
       "bytes": 99255,
       "sha256": "99d62b5be776a023b7338229b8ab73a777ac5bde63f2dc2cf6a1f2bdbf76a0a9"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolutionary-design-rev01/EVOLUTION-01.png",
+      "source": "Social_Media/Instagram/Evolutionary_Design_Social_Rev01_20261210/exports/EVOLUTION-01.png",
+      "bytes": 177690,
+      "sha256": "2e1efd2258fc4eb6b3f7ba411610d817776b79ad8cedf731300be0ec42fdf630"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolutionary-design-rev01/EVOLUTION-02.png",
+      "source": "Social_Media/Instagram/Evolutionary_Design_Social_Rev01_20261210/exports/EVOLUTION-02.png",
+      "bytes": 170016,
+      "sha256": "34ab4d0fc29c91dffa326af72cf38547e57b71fcd055124bcfc3e576cca42d05"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolutionary-design-rev01/EVOLUTION-03.png",
+      "source": "Social_Media/Instagram/Evolutionary_Design_Social_Rev01_20261210/exports/EVOLUTION-03.png",
+      "bytes": 285089,
+      "sha256": "fc7ad9be9fb50f50d911105d3ef224f33b3bf414af1173a4efd2ef0fd08a735b"
     }
   ],
   "sources": [
@@ -3164,9 +3182,14 @@
       "batch": "pulse-arrival-grace002-rev02",
       "source": "Social_Media/Instagram/GRACE002_Rev02_SEQUENCE_CORRECTION_20261208/source/PUBLIC_SOCIAL_POST.json",
       "sha256": "3f7f5d1ae3c5b59f0da67c69041e06c0eaf0187ff44cbd2d58af6e85692bb679"
+    },
+    {
+      "batch": "evolutionary-design-rev01",
+      "source": "Social_Media/Instagram/Evolutionary_Design_Social_Rev01_20261210/copy/POST.json",
+      "sha256": "52154cacd032a2b8ea113386d7a117fce9d89f30f803df152ccd7964dc1e8de4"
     }
   ],
-  "projectionSha256": "c0f26e1bf5a935c63f1ab39f98e909ca8929b56dff618dd2977a22b18befb2ca",
+  "projectionSha256": "c0666a9360767a7d9d2c997773d806bf0bc8196df380558e3bbcfb32608cdbae",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3661,5 +3684,5 @@
       "sha256": "41d7b7f8c5f1f2a5a17c3565602416db7054a952fecd5ce9907d3e10f0f540b1"
     }
   ],
-  "updatedDate": "2026-12-08"
+  "updatedDate": "2026-12-10"
 }
