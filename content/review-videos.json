@@ -180,6 +180,23 @@
         "/preview/videos/hull02-feel-next-still-02.png",
         "/preview/videos/hull02-feel-next-still-03.png"
       ]
+    },
+    {
+      "id": "evolutionary-design-hull02-film",
+      "title": "Evolutionary Design.",
+      "url": "/preview/videos/evolutionary-design-hull02-film.mp4",
+      "poster": "/preview/videos/evolutionary-design-hull02-film.png",
+      "thumbnail": "/preview/videos/evolutionary-design-hull02-film-thumb.png",
+      "publication": "published",
+      "seconds": 45,
+      "width": 1080,
+      "height": 1440,
+      "aspectLabel": "3:4",
+      "hasAudio": true,
+      "description": "Hull 02 becomes digital. Look inside, follow an evolutionary metaphor, then enter a moving field of simulated engine candidates. A 45-second film with native CAD, particle animation and an original Wahoo score.",
+      "scope": "Native Hull02 visualization with source-derived historical engine packaging moved coherently to Max’s approved forward presentation position. Actual shaft datum, clearances and installation fit remain unverified. Candidate07 cylinder and WIS-B3-001 exhaust are separate independently scaled studies, not an installed or final FIGM assembly. The 522 cases are recorded simulations; repeated CAD illustrates exploration, not separately evaluated geometries. Biological evolution is an editorial metaphor. No measured or installed power, manufacturing readiness or physical validation is claimed. Integration and physical testing remain open. Original AI-generated Wahoo music with illustrative editorial sound design; not a Wahoo engine recording.",
+      "transcript": "0–3s: native Hull02 moves through a smooth opening. 3–10s: a digital scan reveals source-derived historical engine and ancillary packaging in the owner-approved forward position; fit remains unverified. 10–14s: independent cylinder and internal-stinger exhaust studies appear separately. 14–22s: cell, fish, primate, human and Leo form an explicitly labelled Evolutionary Design metaphor. 22–32s: a conceptual candidate field accompanies 522 recorded simulated engine cases; selection remains under review. 32–36s: return to Hull02. 36–45s: moving Hull02 closes with Evolutionary Design; Generate. Simulate. Select. Evolve. Next: physical validation.",
+      "postText": "EVOLUTIONARY DESIGN.\n\nGenerate. Simulate. Select. Evolve.\n\nHull02 becomes a digital space for an engineering search. The cell, fish, primate, human and Leo are a visual metaphor connecting evolution to design, not a literal biological lineage.\n\n522 recorded simulated engine cases. A selected candidate remains under review. Repeated CAD instances illustrate candidate exploration; they are not nine separately evaluated geometry models or a literal replay of the campaign.\n\nThe board uses native Hull02 geometry. Engine, crankcase, tank, battery, ECU, starter and other retained components come from a coherent historical CAD packaging study. Leo checked the source identities and units; the earlier proxy-position review is retained as historical evidence. The current Hull02 presentation follows Max's annotated red-to-green forward placement correction. The moved components retain their relative spacing; the stern bilge, native pump/silencer and pipe reference remain fixed. Actual shaft datum, clearances and installation fit remain unverified. The historical external-stinger pipe and old pump are excluded.\n\nThe current Candidate07 cylinder and WIS-B3-001 internal-stinger exhaust appear separately in their own source frames, with independent editorial display scales. They do not represent a verified coupled installation or final FIGM assembly. Gas/fluid domains are excluded from the metal render. Hardware envelopes, materials and colors remain CAD presentation references.\n\nSimulated development is distinct from measured or installed power. No physical engine power, manufacturing readiness, complete installation or physical validation is claimed. Integration and physical testing remain open.\n\nMusic created in collaboration with ElevenLabs / Eleven Music, re-editing Wahoo's original score. Editorial sound effects are illustrative; no Wahoo engine recording is claimed.\n\nwahooracing.com\n\n#WahooRacing #EvolutionaryDesign #Hull02 #EngineeringDesign #DigitalTwin #EngineDevelopment"
     }
   ]
 }

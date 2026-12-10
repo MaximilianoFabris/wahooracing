@@ -169,6 +169,21 @@
       "url": "/preview/videos/hull02-feel-next-still-03.png",
       "bytes": 530035,
       "sha256": "78302e21fc4fea59952ad8de3607594c41184e3c3015ad793ddc47df7f6c1ef0"
+    },
+    {
+      "url": "/preview/videos/evolutionary-design-hull02-film.mp4",
+      "bytes": 21967012,
+      "sha256": "7f776035af1a70c99f79d200b0ce1a1f4bb3be65e25c99adea7e96f09d7de0dc"
+    },
+    {
+      "url": "/preview/videos/evolutionary-design-hull02-film.png",
+      "bytes": 654542,
+      "sha256": "fa588cb3620dcbb780f68c98abf2aa820322c948fa38a81220a9742cde43e8b4"
+    },
+    {
+      "url": "/preview/videos/evolutionary-design-hull02-film-thumb.png",
+      "bytes": 121343,
+      "sha256": "00ca141d0c9b65098c692b7b9228cb97b17cbe7e4abd503804027cba8a63bfea"
     }
   ],
   "scope": "Only finished public films and their posters. No raw geometry or private production sources."
