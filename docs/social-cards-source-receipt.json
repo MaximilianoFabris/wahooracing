@@ -2815,6 +2815,36 @@
       "source": "Social_Media/Instagram/Evolutionary_Design_Social_Rev01_20261210/exports/EVOLUTION-03.png",
       "bytes": 285089,
       "sha256": "fc7ad9be9fb50f50d911105d3ef224f33b3bf414af1173a4efd2ef0fd08a735b"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-01.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev01_20261210/exports/EVOLVE-01.png",
+      "bytes": 850636,
+      "sha256": "916be40757a5790d6a3576dfbc9c2b908c6c8df356e6663407ad951e1b81d98c"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-02.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev01_20261210/exports/EVOLVE-02.png",
+      "bytes": 630976,
+      "sha256": "c86e6765e4aa9181a361cb1596a1bbf57006b94d738e430bc00f12d0f4cde646"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-03.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev01_20261210/exports/EVOLVE-03.png",
+      "bytes": 835543,
+      "sha256": "e7af0ddebf2cfceabd5ef0b2cdefae1d4d84a4ed3bb70741f48c878791fbb771"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-04.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev01_20261210/exports/EVOLVE-04.png",
+      "bytes": 418590,
+      "sha256": "25f7940b732222d61c737b67f816548f4d0d9ba893ccf4b802ad87ce2a597ee8"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev01_20261210/exports/EVOLVE-05.png",
+      "bytes": 552796,
+      "sha256": "89308c7c023e96d94912ade924840c6391f284a0674343df65a80d62af26d9cc"
     }
   ],
   "sources": [
@@ -3187,9 +3217,14 @@
       "batch": "evolutionary-design-rev01",
       "source": "Social_Media/Instagram/Evolutionary_Design_Social_Rev01_20261210/copy/POST.json",
       "sha256": "52154cacd032a2b8ea113386d7a117fce9d89f30f803df152ccd7964dc1e8de4"
+    },
+    {
+      "batch": "evolution-to-ride-rev01",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev01_20261210/copy/POST.json",
+      "sha256": "16801db39f75cecb8c3a6cd8dc4d3361dd3c9a689c2ce09e9e424b1464961bd6"
     }
   ],
-  "projectionSha256": "c0666a9360767a7d9d2c997773d806bf0bc8196df380558e3bbcfb32608cdbae",
+  "projectionSha256": "bbde4ae728502c4a8ead25814b5a5cbbfcad62a9cbce14a58b0a8cb6596f892e",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",

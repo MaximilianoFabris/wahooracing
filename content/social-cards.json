@@ -5208,6 +5208,50 @@
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
+    },
+    {
+      "id": "evolution-to-ride-rev01",
+      "title": "From evolution to the next ride",
+      "revision": "Rev01 · 10 Dec 2026",
+      "posts": [
+        {
+          "id": "EVOLUTION-TO-RIDE",
+          "title": "Everything evolves.",
+          "format": "Carousel · 5 cards · 1080 × 1440",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-01.png",
+              "alt": "Evolutionary Design. From simple beginnings to new possibilities. A luminous cell-inspired digital sculpture floats on graphite. The sequence is a visual metaphor, not a biological lineage."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-02.png",
+              "alt": "Adapt. A new question, another direction. A complete silver-blue digital fish made from luminous points and fine polygon connections swims right. Conceptual illustration."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-03.png",
+              "alt": "Try. Learn. Evolve. A luminous digital nonhuman primate moves toward the right. Keep asking a better question. Editorial evolution metaphor, not scientific lineage."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-04.png",
+              "alt": "Turn ideas into engineering. A stylized digital adult human walks toward the right beside Generate, Simulate, Select, Evolve. Human form is conceptual artwork, not an identified person."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05.png",
+              "alt": "Imagine the next ride. Human curiosity, digital exploration. Leo, Wahoo’s fictional AI character, balances in a surfing pose on a newly rendered native Hull02 above an illustrative digital-water grid. Concept scene; physical validation remains open."
+            }
+          ],
+          "caption": "Everything evolves. So can the way we design.\n\nA cell. A fish. A primate. A human. Leo.\n\nFive images for one engineering idea: explore variations, evaluate them, and use what you learn to shape the next iteration.\n\nThis is our visual metaphor for Evolutionary Design, not a literal biological lineage or a claim that AI is the next stage of human evolution. Human questions and judgment remain part of the process.\n\nThe final scene imagines Leo, Wahoo’s fictional AI character, surfing a digital Hull 02. The board comes from our native model; Leo and the water are conceptual artwork. It is not physical Hull 02 testing, CFD evidence or proof of performance. Physical validation remains open.\n\nImagine the next ride.\nwahooracing.com",
+          "hashtags": [
+            "#WahooRacing",
+            "#EvolutionaryDesign",
+            "#Hull02",
+            "#DigitalTwin",
+            "#DesignExploration"
+          ],
+          "revision": "Rev01 · 10 Dec 2026",
+          "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
+        }
+      ]
     }
   ]
 }
