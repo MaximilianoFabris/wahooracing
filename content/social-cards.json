@@ -5212,7 +5212,7 @@
     {
       "id": "evolution-to-ride-rev01",
       "title": "From evolution to the next ride",
-      "revision": "Rev01 · 10 Dec 2026",
+      "revision": "Rev02 · 11 Dec 2026 · Card 5 correction",
       "posts": [
         {
           "id": "EVOLUTION-TO-RIDE",
@@ -5236,8 +5236,8 @@
               "alt": "Turn ideas into engineering. A stylized digital adult human walks toward the right beside Generate, Simulate, Select, Evolve. Human form is conceptual artwork, not an identified person."
             },
             {
-              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05.png",
-              "alt": "Imagine the next ride. Human curiosity, digital exploration. Leo, Wahoo’s fictional AI character, balances in a surfing pose on a newly rendered native Hull02 above an illustrative digital-water grid. Concept scene; physical validation remains open."
+              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R02.png",
+              "alt": "Imagine the next ride. Leo and a smaller Hull02 appear as luminous digital wireframe sculptures over illustrative water lines. Footpads are omitted from this conceptual display. Wahoo’s fictional AI character and source-derived digital board do not establish physical fit, testing or performance; physical validation remains open."
             }
           ],
           "caption": "Everything evolves. So can the way we design.\n\nA cell. A fish. A primate. A human. Leo.\n\nFive images for one engineering idea: explore variations, evaluate them, and use what you learn to shape the next iteration.\n\nThis is our visual metaphor for Evolutionary Design, not a literal biological lineage or a claim that AI is the next stage of human evolution. Human questions and judgment remain part of the process.\n\nThe final scene imagines Leo, Wahoo’s fictional AI character, surfing a digital Hull 02. The board comes from our native model; Leo and the water are conceptual artwork. It is not physical Hull 02 testing, CFD evidence or proof of performance. Physical validation remains open.\n\nImagine the next ride.\nwahooracing.com",
@@ -5248,7 +5248,7 @@
             "#DigitalTwin",
             "#DesignExploration"
           ],
-          "revision": "Rev01 · 10 Dec 2026",
+          "revision": "Rev02 · 11 Dec 2026 · Card 5 correction",
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
