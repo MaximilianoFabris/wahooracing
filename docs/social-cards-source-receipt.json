@@ -2841,10 +2841,10 @@
       "sha256": "25f7940b732222d61c737b67f816548f4d0d9ba893ccf4b802ad87ce2a597ee8"
     },
     {
-      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R02.png",
-      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev02_20261211/exports/EVOLVE-05-R02.png",
-      "bytes": 695568,
-      "sha256": "fdbc0cd5d5eb912e111126e233de70c58d28ac143622977b022d13bd15ecca6e"
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R03.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev03_20261211/exports/EVOLVE-05-R03.png",
+      "bytes": 533444,
+      "sha256": "c8e6b326a0c9d798148dd1ceb6c2df14671a3b08d1a270fa65a2842bb12f6d38"
     }
   ],
   "sources": [
@@ -3220,11 +3220,11 @@
     },
     {
       "batch": "evolution-to-ride-rev01",
-      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev02_20261211/copy/POST.json",
-      "sha256": "40c52bf57e60d8f9c0abcfaf4ae0d2b2185def437a71b688308fe0c572fbeb75"
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev03_20261211/copy/POST.json",
+      "sha256": "fc6088107679234c475ddec2e6326d5df5e81d2af14863dc0ece057f2328563b"
     }
   ],
-  "projectionSha256": "df51174705b2fa62e73eb410571eb44fa2b3328b0db826def0aab460b0978e1d",
+  "projectionSha256": "d0fc68716840a8f061f377d0eb88b06fb9feae0e567ede73a94235a098a97ee9",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3723,6 +3723,12 @@
       "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev01_20261210/exports/EVOLVE-05.png",
       "bytes": 552796,
       "sha256": "89308c7c023e96d94912ade924840c6391f284a0674343df65a80d62af26d9cc"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R02.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev02_20261211/exports/EVOLVE-05-R02.png",
+      "bytes": 695568,
+      "sha256": "fdbc0cd5d5eb912e111126e233de70c58d28ac143622977b022d13bd15ecca6e"
     }
   ],
   "updatedDate": "2026-12-11"
