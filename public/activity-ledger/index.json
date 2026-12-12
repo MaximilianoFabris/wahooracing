@@ -1,7 +1,7 @@
 {
   "schema": "wahoo.activity-public/1",
-  "generatedAt": "2026-12-12T00:55:16.135323Z",
-  "historySyncedAt": "2026-12-12T00:55:13.271798Z",
+  "generatedAt": "2026-12-12T02:55:18.042977Z",
+  "historySyncedAt": "2026-12-12T02:55:15.333410Z",
   "totalEvents": 103714,
   "coverage": {
     "label": "Recovered activity, with known history gaps",
