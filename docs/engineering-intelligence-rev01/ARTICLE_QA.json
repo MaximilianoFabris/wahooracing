@@ -8,7 +8,7 @@
       "all_approved_paragraphs_retained": true,
       "private_editorial_notes_excluded": true,
       "images_decode": true,
-      "sha256": "757d75d6a9a2fc03f385d5c19f9e149eb0d9d7ff5490a8e313cb68a6e07fa32f",
+      "sha256": "d4ff6ffb661cee86a3f222efa7c82abe6e527530a79e8ee94e1270b13230c37e",
       "reviewed_sha256_before_git_normalization": "fb118d0a680c67bf6425ee94a54c3aa4e43003ef7b1c58ab58faeab1df8bf103"
     },
     {
@@ -53,5 +53,6 @@
       "supersededOn": "2026-12-08",
       "reason": "Source-reviewed GRACE-002 qualification crosslink update"
     }
-  ]
+  ],
+  "followup20261212": "Qualitative owner-requested follow-up appended to engine genealogy; historical article sections and figures unchanged."
 }

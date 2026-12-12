@@ -57,6 +57,14 @@
     {
       "title": "Keeping the alternative open",
       "text": "WR20_M2A02 explores a main exhaust with two auxiliary windows, retaining PIPE104 pipe components. WNG_A2 follows that branch with a pipe-path compensation hypothesis. Compatibility and physical holds remain; neither has an eligible commercial power result. The architecture comparison is consequently a nonspatial diagram of numerical roles, not a manufactured cylinder or a performance prediction.</p><p>Forty mechanical hp remains a numerical development objective. The next direction is to resolve the model questions, compare controlled hypotheses and retain source traceability as the family grows. The wider ambition—connecting engine, propulsion and hull development—is described in <a href=\"/journal/the-wahoo-digital-twin/\">The Wahoo Digital Twin</a>. A stronger engineering programme is one that can explain its promising branch, its held branch and its counterexample with the same care."
+    },
+    {
+      "title": "12 December follow-up: from genealogy to evolutionary search",
+      "text": "The family tree above preserves its 3 December source cutoff. A later campaign used selection, crossover and mutation to explore descendants of the B3 starting definition. Max brought the evolutionary-design direction; Claude ran the reported search with a separate engine simulator. Leo’s input comparison and independent review distinguished recorded numerical evidence from unresolved cylinder, exhaust and installation questions.</p><p>The search continued after the first editorial handoff, so the earlier selected candidate is a dated stage rather than a final product specification. New power headlines are not reproduced here while their verification and public reuse remain unresolved. A promising simulation still leaves manufacturing, the required complete exhaust system, ignition and fuel assumptions, and physical testing to establish."
+    },
+    {
+      "title": "Selecting the question as well as the candidate",
+      "text": "Later diagnostics add an important lesson: the highest sampled peak and the stronger response across a chosen speed band can favour different settings. That reference-engine study is separate from the latest evolutionary candidate. It does not settle the cooling arrangement or the installed performance of Hull 02.</p><p>Evolutionary Design therefore starts with the objective. What engine-speed range will the propulsion system actually need? Which constraints must a candidate satisfy? What evidence would justify carrying it forward? Read the <a href=\"/journal/following-the-exhaust-pulse/\">dated exhaust-study follow-up</a>, explore the <a href=\"/preview/social-cards/#pipe-operating-range-rev01-OPERATING-RANGE\">new three-card story</a>, or watch the <a href=\"/preview/videos/#evolutionary-design-hull02-film\">Evolutionary Design film</a>. These illustrations communicate the process; they are not physical test evidence."
     }
   ],
   "sources": [
@@ -64,7 +72,10 @@
     "Eligible R20/B-family points remain numerical output with model warnings. E05 retains exploratory-stage acceptance. Physical performance is not established.",
     "B1 at 13,000 RPM is the highest eligible sampled power in this frozen reviewed set. B3 at 12,500 RPM is separately admitted; B3 at 13,000 was not established at the cutoff.",
     "The PIPE104 coordinate display preserves numerical window contours around a reference bore. Its displayed azimuths are illustrative; it is not complete cylinder hardware or a manufacturing drawing.",
-    "Raw histories, private paths, original numerical dictionaries and internal engineering records are excluded from this publication."
+    "Raw histories, private paths, original numerical dictionaries and internal engineering records are excluded from this publication.",
+    "CLAUDE-019 day-three addendum, 11 December 2026, and prior independent editorial/input review: continued evolutionary search; qualitative process only here.",
+    "CLAUDE-020 completed C10 diagnostic report, 12 December 2026: reference-engine cooling, tuned-length and operating-band tradeoff, with prescribed wall temperatures and physical-validation limits."
   ],
-  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate."
+  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate. 12 Dec 2026: appended a qualitative evolutionary-search and operating-objective follow-up; preserved the frozen 3 December genealogy, figures and original conclusions. No new third-party numerical outputs or physical acceptance claim.",
+  "updatedDate": "2026-12-12"
 }

@@ -44,13 +44,28 @@
     {
       "title": "A narrower question, not a finished answer",
       "text": "The remaining question links the blowdown source, the near-port representation and pulse propagation. The present diagnostics do not isolate one unique physical mechanism, and their individual effects must not be added into a proven causal percentage.</p><p>No production model term changed. Read <a href=\"/journal/testing-the-heat-loss-explanation/\">Testing the Heat-Loss Explanation</a> for the completed thermal test, and <a href=\"/journal/when-does-the-exhaust-pulse-arrive/\">When Does the Exhaust Pulse Arrive?</a> for the earlier timing question."
+    },
+    {
+      "title": "12 December follow-up: preserve the comparison",
+      "text": "The reference archive now includes completed speed curves, one-factor variations, blind designs and additional pressure stations. Claude’s completion addendum supersedes the earlier missing-case note. Preserving these records makes later checks possible; it does not itself establish a new ranking qualification or repair Wahoo 2T Lab.</p><p>The independently verified four-design result remains limited to its original factors, engine family, operating point and cold-start protocol. The new archive is a basis for separately defined comparisons. Diagnostic experiments, retrospective observations and prospective qualification scores remain distinct."
+    },
+    {
+      "title": "Cooling changes the tuning question",
+      "text": "A separate completed study varied prescribed exhaust-wall temperature and tuned length on a reference engine. It suggests that a thermal assumption and the length selected for tuning must be considered together. Within that sampled study, the highest peak and the stronger response across the chosen speed band favoured different settings.</p><p>Those wall temperatures were model inputs, not temperatures predicted for a particular water jacket. The study used a different engine from the latest evolutionary candidate. It does not release a jacket design, establish the best length for Hull 02, or show physical knock-free operation. A simulator flag is a numerical indicator, not a measured safety margin."
+    },
+    {
+      "title": "Keep the model question open",
+      "text": "The earlier Wahoo cooling comparison and the later reference study used different engine definitions, operating conditions and thermal models. Their quantitative differences cannot be assigned to one cause from that comparison alone. The source report identifies further model work, rather than a verified production correction.</p><p>For the jetboard, the useful next question is how the engine’s operating range, the complete exhaust and the propulsion system work together. Explore the <a href=\"/preview/social-cards/#pipe-operating-range-rev01-OPERATING-RANGE\">three-card operating-range story</a> and the <a href=\"/journal/evolution-of-an-engine/\">updated engine-evolution chapter</a>. Hardware and on-water performance remain to be measured."
     }
   ],
   "sources": [
     "Claude Code, CLAUDE-015 station report and numerical tables, 6 December 2026. Provisional causal analysis.",
     "Wahoo 2T Lab v1.2.3, R20 PIPE104. Public plots show Wahoo output only. The 12,500 rpm case uses the cold-start protocol; the 13,500 rpm case uses high-state continuation.",
-    "Reconstructed face, first stored cell and interpolated downstream stations are distinct model representations. Assumed passage lengths are diagnostic inputs, not released physical geometry."
+    "Reconstructed face, first stored cell and interpolated downstream stations are distinct model representations. Assumed passage lengths are diagnostic inputs, not released physical geometry.",
+    "CLAUDE-020 reference-archive report and completion addendum, 12 December 2026: completed archived evidence; no new Wahoo qualification score.",
+    "CLAUDE-020 C10 completed diagnostic report, 12 December 2026: prescribed-wall-temperature and tuned-length study on E23_01; separate from the latest evolutionary candidate. Qualitative summary only; original third-party figures and numerical outputs are not reproduced."
   ],
-  "changes": "New source-reviewed Journal follow-up. Failed prediction and unresolved mechanism retained. Commercial traces, private source files and numerical source-replay details remain private.",
-  "heroCaption": "Wahoo-only outgoing static-pressure peaks - 12,500 rpm - cold-start protocol - face and downstream stations distinguished."
+  "changes": "New source-reviewed Journal follow-up. Failed prediction and unresolved mechanism retained. Commercial traces, private source files and numerical source-replay details remain private. 12 Dec 2026: appended qualitative C8 archive and C10 operating-band follow-up. Original station observations/plots retained. No new numerical traces, physical design choice or wider qualification claimed.",
+  "heroCaption": "Wahoo-only outgoing static-pressure peaks - 12,500 rpm - cold-start protocol - face and downstream stations distinguished.",
+  "updatedDate": "2026-12-12"
 }

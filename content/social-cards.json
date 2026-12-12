@@ -5252,6 +5252,42 @@
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
+    },
+    {
+      "id": "pipe-operating-range-rev01",
+      "title": "Design for the whole ride",
+      "revision": "Rev01 · 12 Dec 2026",
+      "posts": [
+        {
+          "id": "OPERATING-RANGE",
+          "title": "Design for the whole ride.",
+          "format": "Carousel · 3 cards · 1080 × 1440",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/pipe-operating-range-rev01/RANGE-01.png",
+              "alt": "Design for the whole ride. One peak does not tell the whole story. Native Hull02 orthographic edges appear diagonally on a pale background. Look at the useful operating range. Simulation study; physical tests ahead. Slide 1 of 3."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pipe-operating-range-rev01/RANGE-02.png",
+              "alt": "Three things. One question. Cooling, tuned length and operating speed form a connected three-part conceptual diagram. Compare them together. This is an explanatory relationship, not numerical results or a physical pipe design. Slide 2 of 3."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/pipe-operating-range-rev01/RANGE-03.png",
+              "alt": "The next generation needs evidence. Compare: look beyond a single peak. Integrate: check the complete system. Test: measure on real hardware. Simulation study; physical tests ahead. Slide 3 of 3."
+            }
+          ],
+          "caption": "A peak is a point. The ride needs a range.\n\nOur latest exhaust study asks a more useful design question: how do cooling, tuned length and operating speed work together?\n\nIn a bounded simulation study, the length favoured by the highest sampled peak differed from the length favoured across the chosen speed band. That is why selecting an engine setup takes more than chasing the largest number.\n\nThese diagnostics used a separate reference engine. They do not establish a cooling choice for the latest evolutionary candidate or a finished Hull 02 installation. Simulation flags are not measured safety margins; physical engine and on-water testing remain ahead.\n\nEvolutionary Design means improving the questions as well as the candidates.\n\nRead the dated Journal follow-up: https://www.wahooracing.com/journal/following-the-exhaust-pulse/",
+          "hashtags": [
+            "#WahooRacing",
+            "#EvolutionaryDesign",
+            "#EngineDevelopment",
+            "#Jetboard",
+            "#DigitalTwin"
+          ],
+          "revision": "Rev01 · 12 Dec 2026",
+          "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
+        }
+      ]
     }
   ]
 }

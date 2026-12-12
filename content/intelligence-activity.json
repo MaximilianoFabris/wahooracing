@@ -1541,6 +1541,19 @@
       "summary": "Frozen Wahoo 2T Lab 1.2.3 cold-start predictions and a commercial reference give the same tested ordering at 12,000 RPM. Max authorized advisory ranking for the four discrete factors only, with tail and other inputs fixed. The boundary winner does not locate an optimum; physical engine testing remains open.",
       "evidence": "Source-reviewed simulator-to-simulator ranking agreement; Leo score reproduction and Isaac provenance/admission review. No absolute IMEP/horsepower or physical validation.",
       "journalSlug": "when-does-the-exhaust-pulse-arrive"
+    },
+    {
+      "id": "claude-editorial-followup-20261212",
+      "publication": "published",
+      "date": "2026-12-12",
+      "agents": [
+        "grace"
+      ],
+      "status": "completed",
+      "title": "Latest engine-search and exhaust reports reviewed for the Journal",
+      "summary": "Grace reviewed the saved evolutionary-search addendum and completed reference-archive and cooling-study reports. Two dated Journal follow-ups and a new operating-range carousel distinguish historical genealogy, later search and reference-engine diagnostics. Existing post order is preserved.",
+      "evidence": "Editorial source review, not an independent numerical reproduction or physical validation. Third-party quantitative outputs and private engineering definitions are excluded.",
+      "journalSlug": "following-the-exhaust-pulse"
     }
   ]
 }

@@ -4,7 +4,7 @@
     {
       "slug": "evolution-of-an-engine",
       "file": "content/evolution-of-an-engine.json",
-      "sha256": "757d75d6a9a2fc03f385d5c19f9e149eb0d9d7ff5490a8e313cb68a6e07fa32f",
+      "sha256": "d4ff6ffb661cee86a3f222efa7c82abe6e527530a79e8ee94e1270b13230c37e",
       "hero": "engineering/engineering-intelligence-rev01/engine-family-hero.png",
       "figures": [
         "engineering/engineering-intelligence-rev01/engine-family-dark.png",
@@ -256,5 +256,6 @@
       "supersededOn": "2026-12-08",
       "reason": "Source-reviewed GRACE-002 qualification crosslink update"
     }
-  ]
+  ],
+  "followup20261212": "Qualitative owner-requested follow-up appended to engine genealogy; historical article sections and figures unchanged."
 }

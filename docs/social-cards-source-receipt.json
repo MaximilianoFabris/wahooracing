@@ -2845,6 +2845,24 @@
       "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev03_20261211/exports/EVOLVE-05-R03.png",
       "bytes": 533444,
       "sha256": "c8e6b326a0c9d798148dd1ceb6c2df14671a3b08d1a270fa65a2842bb12f6d38"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pipe-operating-range-rev01/RANGE-01.png",
+      "source": "Social_Media/Instagram/Pipe_Operating_Range_Rev01_20261212/exports/RANGE-01.png",
+      "bytes": 471051,
+      "sha256": "5ebbb38ead5f9c9cc722a36117c9eed81150113f14d9817d2467958bfc8ae488"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pipe-operating-range-rev01/RANGE-02.png",
+      "source": "Social_Media/Instagram/Pipe_Operating_Range_Rev01_20261212/exports/RANGE-02.png",
+      "bytes": 159984,
+      "sha256": "77e98af4801a21ffa78ea0985a6286c0dd5bc10b53470940e059ee424eb0a0b9"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/pipe-operating-range-rev01/RANGE-03.png",
+      "source": "Social_Media/Instagram/Pipe_Operating_Range_Rev01_20261212/exports/RANGE-03.png",
+      "bytes": 131226,
+      "sha256": "1be80ce37a83da2b6a9170a8e38723cd1b92228c308613bd80ae3da3c5963b44"
     }
   ],
   "sources": [
@@ -3222,9 +3240,14 @@
       "batch": "evolution-to-ride-rev01",
       "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev03_20261211/copy/POST.json",
       "sha256": "fc6088107679234c475ddec2e6326d5df5e81d2af14863dc0ece057f2328563b"
+    },
+    {
+      "batch": "pipe-operating-range-rev01",
+      "source": "Social_Media/Instagram/Pipe_Operating_Range_Rev01_20261212/copy/POST.json",
+      "sha256": "f31dcaf6612897d0c12a7a311ecae62bcd93f538749be2493cf51672bae35a63"
     }
   ],
-  "projectionSha256": "d0fc68716840a8f061f377d0eb88b06fb9feae0e567ede73a94235a098a97ee9",
+  "projectionSha256": "36755ae532bcf774bd56e2ee35bc1a9e5c72ab34b521e4922849149d849ac43f",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3731,5 +3754,5 @@
       "sha256": "fdbc0cd5d5eb912e111126e233de70c58d28ac143622977b022d13bd15ecca6e"
     }
   ],
-  "updatedDate": "2026-12-11"
+  "updatedDate": "2026-12-12"
 }
