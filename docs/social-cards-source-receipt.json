@@ -2863,6 +2863,90 @@
       "source": "Social_Media/Instagram/Pipe_Operating_Range_Rev01_20261212/exports/RANGE-03.png",
       "bytes": 131226,
       "sha256": "1be80ce37a83da2b6a9170a8e38723cd1b92228c308613bd80ae3da3c5963b44"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-01.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/TECHNICAL-01.png",
+      "bytes": 143120,
+      "sha256": "7760ced3118389ba95db7a243ae6e286fb96dc0b52011b27ea742bdc6d6cf697"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-02.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/TECHNICAL-02.png",
+      "bytes": 151975,
+      "sha256": "f562cfd7705efbe7b7835a7de6b45584551e512883aba73e901e209ec532dab6"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-03.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/TECHNICAL-03.png",
+      "bytes": 137567,
+      "sha256": "520b2c739593af8781e503db25ac611a9764f29a8f1bbfdd75ff2978d08fdf1a"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-04.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/TECHNICAL-04.png",
+      "bytes": 159819,
+      "sha256": "7bf08342e53ebeb68dd085db2cc8b931b431b98b1dd3459b83c6ad7dad392985"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-05.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/TECHNICAL-05.png",
+      "bytes": 143985,
+      "sha256": "ef16d5cfd42a78f82631a7d5e2c15b17e01802979613ee191b932bead3cf3ed1"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-06.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/TECHNICAL-06.png",
+      "bytes": 136348,
+      "sha256": "069a5477166a082383d00b027109184d7b9f3b33f925e132879cee9049a501f0"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-01.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/FAMILIES-01.png",
+      "bytes": 113612,
+      "sha256": "2562be1fd78622106bf436e825638e186b83bf607a0fd3d3c732db269646bf21"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-02.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/FAMILIES-02.png",
+      "bytes": 131175,
+      "sha256": "3c8b3e7cead13f9311e691787fbb668eba08d6491858a70115399383219582a1"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-03.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/FAMILIES-03.png",
+      "bytes": 141026,
+      "sha256": "766fabe85d70d336394de9c9ab07e082393b10fdcbd0e866b0d04d60d5e24a50"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-04.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/FAMILIES-04.png",
+      "bytes": 142301,
+      "sha256": "09306f87986a8e98e7068f0ddb9fa8551e32bc0cf51c09048b1ef39b366540a5"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-05.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/FAMILIES-05.png",
+      "bytes": 151360,
+      "sha256": "31ff3ed4c74a224bb784c130667afd2b4f789c33585bdfb09169299cd7217f8a"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-01.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/HERO-01.png",
+      "bytes": 232244,
+      "sha256": "56207892beafa7af3b2b0be9b277eb07342f75f67415911bcade2728158a0461"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-02.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/HERO-02.png",
+      "bytes": 109927,
+      "sha256": "4579619a425f689e7aa0aa90ad332d14fda5013befd605313b6eb799b58e26ab"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-03.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/HERO-03.png",
+      "bytes": 409719,
+      "sha256": "2082824c72b2460127515d5baa4514a9c5af0febae3d00d7ceb83930b34c3f7c"
     }
   ],
   "sources": [
@@ -3245,9 +3329,14 @@
       "batch": "pipe-operating-range-rev01",
       "source": "Social_Media/Instagram/Pipe_Operating_Range_Rev01_20261212/copy/POST.json",
       "sha256": "f31dcaf6612897d0c12a7a311ecae62bcd93f538749be2493cf51672bae35a63"
+    },
+    {
+      "batch": "engine-evolution-public-rev02",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/copy/POSTS.json",
+      "sha256": "c464dcc649ef8a41b9bfa5c68a33473a7310707eec5a22bae513308da5ef2e66"
     }
   ],
-  "projectionSha256": "36755ae532bcf774bd56e2ee35bc1a9e5c72ab34b521e4922849149d849ac43f",
+  "projectionSha256": "8cb64768946fc9fb2b3883dd5d1536cee6e65c1a982a65c00f9f3e2b320b476a",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3754,5 +3843,5 @@
       "sha256": "fdbc0cd5d5eb912e111126e233de70c58d28ac143622977b022d13bd15ecca6e"
     }
   ],
-  "updatedDate": "2026-12-12"
+  "updatedDate": "2026-12-13"
 }

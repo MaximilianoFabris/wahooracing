@@ -8,7 +8,7 @@
       "all_approved_paragraphs_retained": true,
       "private_editorial_notes_excluded": true,
       "images_decode": true,
-      "sha256": "d4ff6ffb661cee86a3f222efa7c82abe6e527530a79e8ee94e1270b13230c37e",
+      "sha256": "8f65fbf9b1a956abcae652fc397913d6a24bf066873f6af24c1f440ba4ec541b",
       "reviewed_sha256_before_git_normalization": "fb118d0a680c67bf6425ee94a54c3aa4e43003ef7b1c58ab58faeab1df8bf103"
     },
     {
@@ -54,5 +54,6 @@
       "reason": "Source-reviewed GRACE-002 qualification crosslink update"
     }
   ],
-  "followup20261212": "Qualitative owner-requested follow-up appended to engine genealogy; historical article sections and figures unchanged."
+  "followup20261212": "Qualitative owner-requested follow-up appended to engine genealogy; historical article sections and figures unchanged.",
+  "followup20261213": "Owner Deploys all instruction: qualitative engine-evolution story and C11 follow-up appended; historical sections preserved."
 }

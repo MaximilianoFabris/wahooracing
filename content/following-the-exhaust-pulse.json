@@ -56,6 +56,10 @@
     {
       "title": "Keep the model question open",
       "text": "The earlier Wahoo cooling comparison and the later reference study used different engine definitions, operating conditions and thermal models. Their quantitative differences cannot be assigned to one cause from that comparison alone. The source report identifies further model work, rather than a verified production correction.</p><p>For the jetboard, the useful next question is how the engine’s operating range, the complete exhaust and the propulsion system work together. Explore the <a href=\"/preview/social-cards/#pipe-operating-range-rev01-OPERATING-RANGE\">three-card operating-range story</a> and the <a href=\"/journal/evolution-of-an-engine/\">updated engine-evolution chapter</a>. Hardware and on-water performance remain to be measured."
+    },
+    {
+      "title": "13 December follow-up: testing the evolved candidate",
+      "text": "After the C10 reference-engine study, the completed C11 report examined additional prescribed wall conditions and exhaust adjustments on FJ3_9_07. This extends the evidence beyond the separate-engine comparison described in the 12 December section. Thermal conditions, tuned length and outlet sizing are coupled in this numerical study.</p><p>The late report addendum includes further retuning and changes the earlier operating-band comparison. That history stays visible: one earlier peak is not the final answer. Wall conditions were still prescribed, rather than predicted for a particular jacket. The record does not establish real cooling performance, an installed-system choice, an actual knock margin or measured jetboard output. The <a href=\"/journal/evolution-of-an-engine/\">expanded evolution story and three carousels</a> explain how the search and these checks fit together."
     }
   ],
   "sources": [
@@ -63,9 +67,10 @@
     "Wahoo 2T Lab v1.2.3, R20 PIPE104. Public plots show Wahoo output only. The 12,500 rpm case uses the cold-start protocol; the 13,500 rpm case uses high-state continuation.",
     "Reconstructed face, first stored cell and interpolated downstream stations are distinct model representations. Assumed passage lengths are diagnostic inputs, not released physical geometry.",
     "CLAUDE-020 reference-archive report and completion addendum, 12 December 2026: completed archived evidence; no new Wahoo qualification score.",
-    "CLAUDE-020 C10 completed diagnostic report, 12 December 2026: prescribed-wall-temperature and tuned-length study on E23_01; separate from the latest evolutionary candidate. Qualitative summary only; original third-party figures and numerical outputs are not reproduced."
+    "CLAUDE-020 C10 completed diagnostic report, 12 December 2026: prescribed-wall-temperature and tuned-length study on E23_01; separate from the latest evolutionary candidate. Qualitative summary only; original third-party figures and numerical outputs are not reproduced.",
+    "Completed C11 report and 12 December late addendum; qualitative source review 13 December 2026. Candidate-specific prescribed-wall diagnostics, not cooling-hardware validation."
   ],
-  "changes": "New source-reviewed Journal follow-up. Failed prediction and unresolved mechanism retained. Commercial traces, private source files and numerical source-replay details remain private. 12 Dec 2026: appended qualitative C8 archive and C10 operating-band follow-up. Original station observations/plots retained. No new numerical traces, physical design choice or wider qualification claimed.",
+  "changes": "New source-reviewed Journal follow-up. Failed prediction and unresolved mechanism retained. Commercial traces, private source files and numerical source-replay details remain private. 12 Dec 2026: appended qualitative C8 archive and C10 operating-band follow-up. Original station observations/plots retained. No new numerical traces, physical design choice or wider qualification claimed. 13 Dec 2026: appended completed C11 and late-addendum scope, superseding the 12 December current-record limitation without rewriting the earlier dated snapshot.",
   "heroCaption": "Wahoo-only outgoing static-pressure peaks - 12,500 rpm - cold-start protocol - face and downstream stations distinguished.",
-  "updatedDate": "2026-12-12"
+  "updatedDate": "2026-12-13"
 }

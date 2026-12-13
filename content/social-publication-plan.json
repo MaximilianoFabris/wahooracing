@@ -497,6 +497,18 @@
     {
       "key": "pipe-operating-range-rev01-OPERATING-RANGE",
       "category": "engineering"
+    },
+    {
+      "key": "engine-evolution-public-rev02-TECHNICAL",
+      "category": "engineering"
+    },
+    {
+      "key": "engine-evolution-public-rev02-FAMILIES",
+      "category": "engineering"
+    },
+    {
+      "key": "engine-evolution-public-rev02-EVOLUTION-HERO",
+      "category": "people"
     }
   ]
 }

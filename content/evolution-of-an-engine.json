@@ -65,6 +65,27 @@
     {
       "title": "Selecting the question as well as the candidate",
       "text": "Later diagnostics add an important lesson: the highest sampled peak and the stronger response across a chosen speed band can favour different settings. That reference-engine study is separate from the latest evolutionary candidate. It does not settle the cooling arrangement or the installed performance of Hull 02.</p><p>Evolutionary Design therefore starts with the objective. What engine-speed range will the propulsion system actually need? Which constraints must a candidate satisfy? What evidence would justify carrying it forward? Read the <a href=\"/journal/following-the-exhaust-pulse/\">dated exhaust-study follow-up</a>, explore the <a href=\"/preview/social-cards/#pipe-operating-range-rev01-OPERATING-RANGE\">new three-card story</a>, or watch the <a href=\"/preview/videos/#evolutionary-design-hull02-film\">Evolutionary Design film</a>. These illustrations communicate the process; they are not physical test evidence."
+    },
+    {
+      "title": "13 December: the evolutionary-design story",
+      "text": "Max had already spent years improving engines before this search began. Evolutionary Design adds a systematic way to explore around an engineered starting point; it does not erase that experience. In the recorded campaign, selected candidates supplied parameter combinations for later generations, while mutation opened alternative directions. Claude performed the reported search, the commercial simulator supplied the numerical physics, and the engineering review kept input correspondence separate from physical feasibility.",
+      "figure": {
+        "image": "engineering/evolution-story-dec13/evolution-wide.png",
+        "alt": "Conceptual cell, fish, primate, human and fictional Leo illustrate Evolutionary Design. This is a visual metaphor, not biological lineage, a ranking of people or engineering test data.",
+        "caption": "Evolutionary Design: a playful metaphor for variation and selection. The engineering history branches; it is not a single biological march."
+      }
+    },
+    {
+      "title": "Why the branches matter",
+      "text": "The historical search explored pipe, port, intake, reed, coupled geometry and ignition questions. Some branches received no further generations after their sampled results fell behind. That is a bounded decision, not proof that an architecture cannot work. A useful feature from intake-and-reed exploration could inform the deeper geometry line without making that branch its file parent.</p><p>The scoring objective and acceptance screen also matter. A sharp peak is different from mean response across a selected speed band. Warning-bearing candidates can require rejection even when their predicted output is attractive. Controls, lower results and unsuccessful probes remain part of the evidence. Sensitivity checks around one candidate do not establish combined manufacturing tolerances or physical robustness."
+    },
+    {
+      "title": "13 December: the next thermal comparison is now recorded",
+      "text": "The completed C11 report now includes thermal and exhaust-retuning diagnostics on the FJ3_9_07 candidate. This is later evidence than the C10 source cutoff used in the 12 December follow-up above. The candidate has therefore been studied under additional prescribed wall conditions; the earlier separate-engine limitation must not be read as the current extent of the record.</p><p>The later study again shows that thermal conditions, tuned length and outlet sizing need to be considered together. Its late addendum records further retuning that changes the operating-band tradeoff. These are conditional model results, not a validated cooling jacket, a released production choice or measured safe operation. Full system packaging, cooling hardware, the required exhaust topology and physical tests remain open. Read the <a href=\"/journal/following-the-exhaust-pulse/\">dated exhaust follow-up</a> for the scope."
+    },
+    {
+      "title": "The complete visual story",
+      "text": "The <a href=\"/preview/social-cards/#engine-evolution-public-rev02-TECHNICAL\">six-card technical carousel</a> explains the method and evidence. The <a href=\"/preview/social-cards/#engine-evolution-public-rev02-FAMILIES\">five-card families carousel</a> follows the branches. The <a href=\"/preview/social-cards/#engine-evolution-public-rev02-EVOLUTION-HERO\">three-card evolution story</a> connects the metaphor to a digital Hull 02 ride. Each card is available at its full resolution, with captions and alt text.</p><p>The current <a href=\"/preview/videos/#evolutionary-design-hull02-film\">Evolutionary Design film</a> remains the approved final version. New technical findings do not turn its conceptual installation into a verified engine-to-hull fit.</p><p>Download the <a href=\"/preview/evolution-story-dec13/WAHOO-ENGINE-EVOLUTION-REV02-CARDS-AND-CAPTIONS.zip\">complete fourteen-card package with Instagram and LinkedIn captions, alt text and source notes</a>, or the <a href=\"/assets/engineering/evolution-story-dec13/evolution-wide.png\">wide evolution artwork</a>."
     }
   ],
   "sources": [
@@ -74,8 +95,10 @@
     "The PIPE104 coordinate display preserves numerical window contours around a reference bore. Its displayed azimuths are illustrative; it is not complete cylinder hardware or a manufacturing drawing.",
     "Raw histories, private paths, original numerical dictionaries and internal engineering records are excluded from this publication.",
     "CLAUDE-019 day-three addendum, 11 December 2026, and prior independent editorial/input review: continued evolutionary search; qualitative process only here.",
-    "CLAUDE-020 completed C10 diagnostic report, 12 December 2026: reference-engine cooling, tuned-length and operating-band tradeoff, with prescribed wall temperatures and physical-validation limits."
+    "CLAUDE-020 completed C10 diagnostic report, 12 December 2026: reference-engine cooling, tuned-length and operating-band tradeoff, with prescribed wall temperatures and physical-validation limits.",
+    "CLAUDE-019 historical editorial package and independent input/evidence review, 10 December 2026; later candidate addendum, 11 December 2026. Qualitative process and dated family relationships only.",
+    "Completed C11 diagnostic report and late 12 December addendum, source-reviewed 13 December 2026. Prescribed thermal conditions and retuning; physical validation remains open."
   ],
-  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate. 12 Dec 2026: appended a qualitative evolutionary-search and operating-objective follow-up; preserved the frozen 3 December genealogy, figures and original conclusions. No new third-party numerical outputs or physical acceptance claim.",
-  "updatedDate": "2026-12-12"
+  "changes": "New owner-approved Engineering Intelligence chapter. Earlier articles, source dates and conclusions remain preserved. Publication approved 3 December 2026; social-account posting remains separate. 12 Dec 2026: appended a qualitative evolutionary-search and operating-objective follow-up; preserved the frozen 3 December genealogy, figures and original conclusions. No new third-party numerical outputs or physical acceptance claim. 13 Dec 2026: owner authorized all current engine-evolution public deliverables. Added qualitative method/family story, conceptual hero and C11 follow-up; previous sections and figures retained.",
+  "updatedDate": "2026-12-13"
 }

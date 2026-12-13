@@ -5288,6 +5288,120 @@
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
+    },
+    {
+      "id": "engine-evolution-public-rev02",
+      "title": "Engineered. Then evolved.",
+      "revision": "Rev02 · 13 Dec 2026",
+      "posts": [
+        {
+          "id": "TECHNICAL",
+          "title": "Can an engine evolve?",
+          "format": "Carousel · 6 cards · 1080 × 1440",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-01.png",
+              "alt": "Can an engine evolve? Generate, select, repeat. Explore candidates and carry useful changes forward. A qualitative introduction to a simulated evolutionary search; no performance number is shown. Slide 1 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-02.png",
+              "alt": "Variation creates alternatives; comparison evaluates a defined objective; inheritance combines and changes selected traits. This is an illustrated method, not a numerical record of one generation. Slide 2 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-03.png",
+              "alt": "Keep the whole history: controls, lower results and warnings. These are evidence categories, not plotted numerical results. Retaining unsuccessful evidence helps explain later selections. Slide 3 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-04.png",
+              "alt": "A warning changes the search. The screen became stricter. A promising candidate can still need rejection. A model warning is an indicator, not a measured knock limit. No warning counts or numerical safety margin are shown. Slide 4 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-05.png",
+              "alt": "What still needs proof: cylinder feasibility, the complete installed exhaust system, ignition hardware and fuel assumptions, and measurements on a physical engine. No manufacturing or installation acceptance is claimed. Slide 5 of 6."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/TECHNICAL-06.png",
+              "alt": "Evolved in simulation. Next: prove it. Verify inputs and model limits, integrate the complete engine system, and measure in a physical test programme. Slide 6 of 6."
+            }
+          ],
+          "caption": "Can an engine evolve?\n\nMax brought the evolutionary-design direction. Starting from an engineered baseline, Claude explored candidates through selection, crossover and mutation, using a separate engine simulator to compare them.\n\nThe objective matters. A single peak, response across a speed band and a model warning tell different parts of the story. Controls, lower results and rejected candidates belong in the record too.\n\nLeo’s historical input/evidence check was not a fresh independent solver reproduction. The complete cylinder, exhaust, ignition and installation still need engineering verification and physical testing. A numerical candidate is a starting point.\n\nEvolved in simulation. Next: prove it.\n\nhttps://www.wahooracing.com/journal/evolution-of-an-engine/",
+          "hashtags": [
+            "#WahooRacing",
+            "#EvolutionaryDesign",
+            "#EngineDevelopment",
+            "#DigitalTwin",
+            "#Jetboard"
+          ],
+          "revision": "Rev02 · 13 Dec 2026",
+          "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
+        },
+        {
+          "id": "FAMILIES",
+          "title": "Not a ladder. A family tree.",
+          "format": "Carousel · 5 cards · 1080 × 1440",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-01.png",
+              "alt": "Not a ladder. A family tree. B3 is the engineered starting point, connected to a search branch. This introduces historical recorded genealogy without performance figures. Slide 1 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-02.png",
+              "alt": "The first broad search considered pipe, port, intake and reed choices. These labels identify explored parameter families, not a manufactured component or an isolated performance benefit. Slide 2 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-03.png",
+              "alt": "Historical source relationships connect family E to triple-exhaust, high-rpm, intake/reed, deep-geometry and single-change-probe branches. Counts and scores are omitted. This is a dated search chapter, not a complete current catalogue. Slide 3 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-04.png",
+              "alt": "A trait can outlive a branch. An intake-and-reed contribution connects INT with DEEP as information carried forward. The caption distinguishes a trait contribution from recorded family parentage; no claim that the entire branch won. Slide 4 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/FAMILIES-05.png",
+              "alt": "Chosen for the next check, not a finished engine. Geometry, ignition and bounded sensitivity exercises are distinct stages. A numerical sensitivity probe does not establish production tolerances or physical robustness. Slide 5 of 5."
+            }
+          ],
+          "caption": "The real evolution story is a tree.\n\nThe B3 starting definition led into a branching search through pipe, ports, intake, reed, geometry and ignition choices. Some lines stopped receiving generations; useful traits informed later exploration. Stopping a short branch does not prove its architecture can never work.\n\nThese diagrams describe a dated chapter in the recorded search. Trait contributions and family parentage are different relationships. Later runs continued; this is not a complete current catalogue or a ranking of physically tested engines.\n\nA sensitivity probe is not a manufacturing tolerance, and a selected candidate is not a finished engine. Physical validation remains open.\n\nhttps://www.wahooracing.com/journal/evolution-of-an-engine/",
+          "hashtags": [
+            "#WahooRacing",
+            "#EvolutionaryDesign",
+            "#EngineDevelopment",
+            "#DigitalTwin",
+            "#Jetboard"
+          ],
+          "revision": "Rev02 · 13 Dec 2026",
+          "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
+        },
+        {
+          "id": "EVOLUTION-HERO",
+          "title": "Engineered. Then evolved.",
+          "format": "Carousel · 3 cards · 1080 × 1440",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-01.png",
+              "alt": "Engineered. Then evolved. Evolutionary Design. A conceptual cell, fish, primate and anonymous human lead to fictional Leo. The sequence is a metaphor for a branching engineering search, not a biological lineage or ranking of people. Slide 1 of 3."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-02.png",
+              "alt": "Evolution branches. A conceptual three-way branching diagram connects B3 and search with explore, learn and revisit. This is an explanatory metaphor, not a scored genealogy or a measured engineering result. Slide 2 of 3."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-03.png",
+              "alt": "Imagine the next ride. Fictional digital Leo rides native digital Hull02 in the owner-approved reference crouch and relative scale. No footpads. The flexible tether is illustrative. Concept scene, not physical riding, installation validation or a test result. Slide 3 of 3."
+            }
+          ],
+          "caption": "Engineered. Then evolved.\n\nA cell, a fish, a primate, a human and Leo make a visual metaphor for Evolutionary Design: explore variations, compare them and carry useful changes forward. The actual engineering process branches. It is not a literal biological lineage or a ranking of people, and AI is not presented as a replacement for human judgment.\n\nThe last card imagines fictional Leo riding a digital Hull 02, using the approved reference pose and relative scale. Native board geometry and conceptual rider artwork remain distinct from physical tests or installed-system validation.\n\nImagine the next ride.\n\nhttps://www.wahooracing.com/journal/evolution-of-an-engine/",
+          "hashtags": [
+            "#WahooRacing",
+            "#EvolutionaryDesign",
+            "#EngineDevelopment",
+            "#DigitalTwin",
+            "#Jetboard"
+          ],
+          "revision": "Rev02 · 13 Dec 2026",
+          "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
+        }
+      ]
     }
   ]
 }

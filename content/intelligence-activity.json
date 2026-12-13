@@ -1554,6 +1554,19 @@
       "summary": "Grace reviewed the saved evolutionary-search addendum and completed reference-archive and cooling-study reports. Two dated Journal follow-ups and a new operating-range carousel distinguish historical genealogy, later search and reference-engine diagnostics. Existing post order is preserved.",
       "evidence": "Editorial source review, not an independent numerical reproduction or physical validation. Third-party quantitative outputs and private engineering definitions are excluded.",
       "journalSlug": "following-the-exhaust-pulse"
+    },
+    {
+      "id": "evolution-story-public-release-20261213",
+      "publication": "published",
+      "date": "2026-12-13",
+      "agents": [
+        "grace"
+      ],
+      "status": "completed",
+      "title": "Complete engine-evolution visual story prepared for public release",
+      "summary": "Released technical, families and evolution carousels with dated Journal follow-ups. The latest completed thermal-study addendum is distinguished from earlier reference-engine work. Existing publishing order and the approved final film are preserved.",
+      "evidence": "Qualitative editorial source review; no fresh solver reproduction, physical engine test or installed-system acceptance.",
+      "journalSlug": "evolution-of-an-engine"
     }
   ]
 }
