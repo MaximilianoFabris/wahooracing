@@ -1567,6 +1567,20 @@
       "summary": "Released technical, families and evolution carousels with dated Journal follow-ups. The latest completed thermal-study addendum is distinguished from earlier reference-engine work. Existing publishing order and the approved final film are preserved.",
       "evidence": "Qualitative editorial source review; no fresh solver reproduction, physical engine test or installed-system acceptance.",
       "journalSlug": "evolution-of-an-engine"
+    },
+    {
+      "id": "engine-explorer-catalogue-release-20261214",
+      "date": "2026-12-14",
+      "agents": [
+        "grace",
+        "leo",
+        "claude"
+      ],
+      "status": "completed",
+      "publication": "published",
+      "title": "Engine simulation atlas compiled",
+      "summary": "Reconciled available Codex and Claude engine simulation records into a permanent family atlas, searchable result catalogue and sampled comparison view.",
+      "evidence": "Saved simulation metadata and source-reviewed scalar summaries. Variants, evidence status and missing ancestry retained; no new numerical or physical testing."
     }
   ]
 }
