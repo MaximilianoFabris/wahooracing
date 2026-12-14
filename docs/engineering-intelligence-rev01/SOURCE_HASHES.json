@@ -4,7 +4,7 @@
     {
       "slug": "evolution-of-an-engine",
       "file": "content/evolution-of-an-engine.json",
-      "sha256": "163b4e90e2fe4504b8b686595bee3d8d5460f59759c54761ef028cab4b0073af",
+      "sha256": "50db3ff7d66efea6b62810b00ff27fc7e93ac9e582c58eb78d0ce96784ab5964",
       "hero": "engineering/engineering-intelligence-rev01/engine-family-hero.png",
       "figures": [
         "engineering/engineering-intelligence-rev01/engine-family-dark.png",
@@ -261,6 +261,12 @@
       "date": "2026-12-14",
       "note": "Added permanent Engine Explorer crosslink; earlier source-cutoff chapters retained.",
       "sha256": "163b4e90e2fe4504b8b686595bee3d8d5460f59759c54761ef028cab4b0073af"
+    },
+    {
+      "slug": "evolution-of-an-engine",
+      "date": "2026-12-14",
+      "note": "Owner visual correction: slightly taller Leo in conceptual lineup; updated wide artwork and corrected download bundle.",
+      "sha256": "50db3ff7d66efea6b62810b00ff27fc7e93ac9e582c58eb78d0ce96784ab5964"
     }
   ],
   "followup20261212": "Qualitative owner-requested follow-up appended to engine genealogy; historical article sections and figures unchanged.",

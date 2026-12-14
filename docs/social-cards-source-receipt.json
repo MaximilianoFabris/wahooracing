@@ -2841,10 +2841,10 @@
       "sha256": "25f7940b732222d61c737b67f816548f4d0d9ba893ccf4b802ad87ce2a597ee8"
     },
     {
-      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R03.png",
-      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev03_20261211/exports/EVOLVE-05-R03.png",
-      "bytes": 533444,
-      "sha256": "c8e6b326a0c9d798148dd1ceb6c2df14671a3b08d1a270fa65a2842bb12f6d38"
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R04.png",
+      "source": "Social_Media/Instagram/Evolution_Artwork_Correction_Rev04_20261214/exports/EVOLVE-05-R04.png",
+      "bytes": 494868,
+      "sha256": "e058a19d71e881d5be1cddbfd1f1b259dc0d73beb286dd65659ea8eb0af1aca6"
     },
     {
       "imageURL": "/preview/social-cards/images/pipe-operating-range-rev01/RANGE-01.png",
@@ -2931,10 +2931,10 @@
       "sha256": "31ff3ed4c74a224bb784c130667afd2b4f789c33585bdfb09169299cd7217f8a"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-01.png",
-      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/HERO-01.png",
-      "bytes": 232244,
-      "sha256": "56207892beafa7af3b2b0be9b277eb07342f75f67415911bcade2728158a0461"
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-01-R04.png",
+      "source": "Social_Media/Instagram/Evolution_Artwork_Correction_Rev04_20261214/exports/HERO-01-R04.png",
+      "bytes": 235816,
+      "sha256": "100015ff6377b3768550adb00a91480a3864df4b77cb6be179b692320b3e27a8"
     },
     {
       "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-02.png",
@@ -2943,10 +2943,10 @@
       "sha256": "4579619a425f689e7aa0aa90ad332d14fda5013befd605313b6eb799b58e26ab"
     },
     {
-      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-03.png",
-      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/HERO-03.png",
-      "bytes": 409719,
-      "sha256": "2082824c72b2460127515d5baa4514a9c5af0febae3d00d7ceb83930b34c3f7c"
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-03-R04.png",
+      "source": "Social_Media/Instagram/Evolution_Artwork_Correction_Rev04_20261214/exports/HERO-03-R04.png",
+      "bytes": 351986,
+      "sha256": "8f16a10e1526bd7e76742c7f4dc1b5c1ca707ed7172b0e198968fa96aab9e0ca"
     }
   ],
   "sources": [
@@ -3322,8 +3322,8 @@
     },
     {
       "batch": "evolution-to-ride-rev01",
-      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev03_20261211/copy/POST.json",
-      "sha256": "fc6088107679234c475ddec2e6326d5df5e81d2af14863dc0ece057f2328563b"
+      "source": "Social_Media/Instagram/Evolution_Artwork_Correction_Rev04_20261214/copy/POST121.json",
+      "sha256": "eb02f73fbe13e4192e38c6be522ceeac6e77fa99526835a3c241d2d5196b03b7"
     },
     {
       "batch": "pipe-operating-range-rev01",
@@ -3332,11 +3332,11 @@
     },
     {
       "batch": "engine-evolution-public-rev02",
-      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/copy/POSTS.json",
-      "sha256": "c464dcc649ef8a41b9bfa5c68a33473a7310707eec5a22bae513308da5ef2e66"
+      "source": "Social_Media/Instagram/Evolution_Artwork_Correction_Rev04_20261214/copy/POSTS123-125.json",
+      "sha256": "cbb3940e3a3ee668fa757e4ae82953c66922131328500e4caecb0d37dc658aac"
     }
   ],
-  "projectionSha256": "8cb64768946fc9fb2b3883dd5d1536cee6e65c1a982a65c00f9f3e2b320b476a",
+  "projectionSha256": "6c00fb6bfad471222b3f5b0917b0ab1970f0d8bd888b1725738a96ed69c68fee",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3841,7 +3841,25 @@
       "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev02_20261211/exports/EVOLVE-05-R02.png",
       "bytes": 695568,
       "sha256": "fdbc0cd5d5eb912e111126e233de70c58d28ac143622977b022d13bd15ecca6e"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R03.png",
+      "source": "Social_Media/Instagram/Evolution_To_Ride_Social_Rev03_20261211/exports/EVOLVE-05-R03.png",
+      "bytes": 533444,
+      "sha256": "c8e6b326a0c9d798148dd1ceb6c2df14671a3b08d1a270fa65a2842bb12f6d38"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-01.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/HERO-01.png",
+      "bytes": 232244,
+      "sha256": "56207892beafa7af3b2b0be9b277eb07342f75f67415911bcade2728158a0461"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-03.png",
+      "source": "Social_Media/Instagram/CLAUDE019_Engine_Evolution_Rev02_PUBLIC_20261213/exports/HERO-03.png",
+      "bytes": 409719,
+      "sha256": "2082824c72b2460127515d5baa4514a9c5af0febae3d00d7ceb83930b34c3f7c"
     }
   ],
-  "updatedDate": "2026-12-13"
+  "updatedDate": "2026-12-14"
 }

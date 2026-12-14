@@ -5212,7 +5212,7 @@
     {
       "id": "evolution-to-ride-rev01",
       "title": "From evolution to the next ride",
-      "revision": "Rev03 · 11 Dec 2026 · Reference pose correction",
+      "revision": "Rev04 · 14 Dec 2026 · Owner scale, control and digital side-view correction",
       "posts": [
         {
           "id": "EVOLUTION-TO-RIDE",
@@ -5236,8 +5236,8 @@
               "alt": "Turn ideas into engineering. A stylized digital adult human walks toward the right beside Generate, Simulate, Select, Evolve. Human form is conceptual artwork, not an identified person."
             },
             {
-              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R03.png",
-              "alt": "Imagine the next ride. Digital Leo follows the owner-reference side-on crouch, raised front knee and lowered rear arm on a diagonally tilted native Hull02. Board and rider share reference-based relative scale and placement. Footpads remain omitted in this concept display; the flexible tether is illustrative. Physical validation remains open."
+              "imageURL": "/preview/social-cards/images/evolution-to-ride-rev01/EVOLVE-05-R04.png",
+              "alt": "Imagine the next ride. Recognizable digital Leo stands in the owner-reference wide surfing stance on a flat orthographic side view of digital native Hull02. His hand visibly grips the black rider control and an illustrative tether connects toward the board. No footpads. Concept scene; physical validation remains open."
             }
           ],
           "caption": "Everything evolves. So can the way we design.\n\nA cell. A fish. A primate. A human. Leo.\n\nFive images for one engineering idea: explore variations, evaluate them, and use what you learn to shape the next iteration.\n\nThis is our visual metaphor for Evolutionary Design, not a literal biological lineage or a claim that AI is the next stage of human evolution. Human questions and judgment remain part of the process.\n\nThe final scene imagines Leo, Wahoo’s fictional AI character, surfing a digital Hull 02. The board comes from our native model; Leo and the water are conceptual artwork. It is not physical Hull 02 testing, CFD evidence or proof of performance. Physical validation remains open.\n\nImagine the next ride.\nwahooracing.com",
@@ -5248,7 +5248,7 @@
             "#DigitalTwin",
             "#DesignExploration"
           ],
-          "revision": "Rev03 · 11 Dec 2026 · Reference pose correction",
+          "revision": "Rev04 · 14 Dec 2026 · Owner scale, control and digital side-view correction",
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
@@ -5292,7 +5292,7 @@
     {
       "id": "engine-evolution-public-rev02",
       "title": "Engineered. Then evolved.",
-      "revision": "Rev02 · 13 Dec 2026",
+      "revision": "Rev04 · 14 Dec 2026 · Owner scale, control and digital side-view correction",
       "posts": [
         {
           "id": "TECHNICAL",
@@ -5378,16 +5378,16 @@
           "format": "Carousel · 3 cards · 1080 × 1440",
           "cards": [
             {
-              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-01.png",
-              "alt": "Engineered. Then evolved. Evolutionary Design. A conceptual cell, fish, primate and anonymous human lead to fictional Leo. The sequence is a metaphor for a branching engineering search, not a biological lineage or ranking of people. Slide 1 of 3."
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-01-R04.png",
+              "alt": "Engineered. Then evolved. Evolutionary Design. A conceptual cell, fish, primate, anonymous human and fictional Leo stand on a shared visual baseline. Leo is slightly taller than the human. This is an editorial metaphor for a branching engineering search, not a biological lineage or ranking of people. Slide 1 of 3."
             },
             {
               "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-02.png",
               "alt": "Evolution branches. A conceptual three-way branching diagram connects B3 and search with explore, learn and revisit. This is an explanatory metaphor, not a scored genealogy or a measured engineering result. Slide 2 of 3."
             },
             {
-              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-03.png",
-              "alt": "Imagine the next ride. Fictional digital Leo rides native digital Hull02 in the owner-approved reference crouch and relative scale. No footpads. The flexible tether is illustrative. Concept scene, not physical riding, installation validation or a test result. Slide 3 of 3."
+              "imageURL": "/preview/social-cards/images/engine-evolution-public-rev02/HERO-03-R04.png",
+              "alt": "Imagine the next ride. Fictional digital Leo in the owner-reference wide stance grips the handheld control on a flat orthographic side view of digital native Hull02 with blue mesh linework. No footpads. The tether is illustrative; this is not physical riding, installed-system validation or a test result. Slide 3 of 3."
             }
           ],
           "caption": "Engineered. Then evolved.\n\nA cell, a fish, a primate, a human and Leo make a visual metaphor for Evolutionary Design: explore variations, compare them and carry useful changes forward. The actual engineering process branches. It is not a literal biological lineage or a ranking of people, and AI is not presented as a replacement for human judgment.\n\nThe last card imagines fictional Leo riding a digital Hull 02, using the approved reference pose and relative scale. Native board geometry and conceptual rider artwork remain distinct from physical tests or installed-system validation.\n\nImagine the next ride.\n\nhttps://www.wahooracing.com/journal/evolution-of-an-engine/",
@@ -5398,7 +5398,7 @@
             "#DigitalTwin",
             "#Jetboard"
           ],
-          "revision": "Rev02 · 13 Dec 2026",
+          "revision": "Rev04 · 14 Dec 2026 · Owner scale, control and digital side-view correction",
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
