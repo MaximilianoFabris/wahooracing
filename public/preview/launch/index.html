@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/brand/wahoo-symbol-white.png"><title>Hull 02 — Wahoo Racing</title>
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/brand/wahoo-symbol-white.png"><meta name="description" content="Rotate the Wahoo Hull 02 racing jetboard, explore the engineering and watch the 45-second Evolutionary Design film."><title>Hull 02 — Wahoo Racing</title>
 <link rel="preload" href="view0.webp" as="image"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="launch.css">
 <script type="module" src="launch.js"></script></head>
 <body>
@@ -19,11 +19,11 @@
 <h1>Hull <em>02</em></h1>
 <p>We’re building a jetboard you can race, maintain and make your own.</p>
 <div class="actions"><button id="enter" class="primary"><svg viewBox="0 0 24 24"><path d="M12 1.8 22 7.3v10L12 23 2 17.3v-10ZM2 7.3 12 13l10-5.7M12 13v10"/></svg><span>Explore in 3D</span></button>
-<button id="film"><span class="play">▶</span>Watch film</button></div>
+<button id="film" aria-haspopup="dialog" aria-label="Watch Evolutionary Design, 45 seconds"><span class="play">▶</span>Watch film</button></div>
 </div>
 <button hidden id="scan" aria-pressed="false">Digital mesh</button><div id="notice" role="status"></div>
 <div class="rail"><a href="#build" class="scroll"><span>↓</span> Scroll to discover</a>
-<div class="angles" aria-label="Board views"><button aria-pressed="true">Perspective</button><button aria-pressed="false">Deck</button><button aria-pressed="false">Profile</button></div>
+<div class="angles" role="group" aria-label="Board views"><button aria-pressed="true">Perspective</button><button aria-pressed="false">Deck</button><button aria-pressed="false">Profile</button></div>
 <button id="pause" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button></div>
 </section>
 <section id="build">
@@ -41,6 +41,5 @@
 <section id="story"><div class="eyebrow"><b></b> Our story</div><h2>It started<br>with a ride.</h2><a class="primary" href="/history/">Meet Wahoo &nbsp; ↗</a></section>
 <footer><a href="/">Wahoo Racing</a><a href="/journal/">Engineering Journal ↗</a><a href="#main">Back to top ↑</a></footer>
 </main>
-<dialog aria-label="Evolutionary Design"><button aria-label="Close film">×</button><video controls playsinline preload="none" src="/preview/videos/evolutionary-design-hull02-film.mp4"></video></dialog>
+<dialog aria-label="Evolutionary Design"><button aria-label="Close film">×</button><video aria-label="Evolutionary Design, 45 seconds" controls playsinline preload="none" src="/preview/videos/evolutionary-design-hull02-film.mp4"></video></dialog>
 </body></html>
-
