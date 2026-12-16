@@ -1,8 +1,8 @@
 {
   "schema": "wahoo.activity-public/1",
-  "generatedAt": "2026-12-16T06:55:17.401862Z",
-  "historySyncedAt": "2026-12-16T06:55:14.658382Z",
-  "totalEvents": 105689,
+  "generatedAt": "2026-12-16T08:55:15.864960Z",
+  "historySyncedAt": "2026-12-16T08:55:13.139857Z",
+  "totalEvents": 105693,
   "coverage": {
     "label": "Recovered activity, with known history gaps",
     "limitations": [
@@ -106,9 +106,9 @@
   "months": [
     {
       "id": "2026-12",
-      "count": 23915,
+      "count": 23919,
       "url": "/activity-ledger/2026-12.json",
-      "sha256": "f61c9e3954623ce1a9ecfe67df65b92962521954d6ed1e07deace148a1290490"
+      "sha256": "29a9890d4c46e6aa649458d180607bc36c803deb52f3a913bfa493003a61455d"
     },
     {
       "id": "2026-11",
