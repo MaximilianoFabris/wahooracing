@@ -2947,6 +2947,36 @@
       "source": "Social_Media/Instagram/Evolution_Artwork_Correction_Rev04_20261214/exports/HERO-03-R04.png",
       "bytes": 351986,
       "sha256": "8f16a10e1526bd7e76742c7f4dc1b5c1ca707ed7172b0e198968fa96aab9e0ca"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-01.png",
+      "source": "Social_Media/EngineLight/lean/LIGHT-01.png",
+      "bytes": 573435,
+      "sha256": "455897c4fca2f6469906f926eaea54ebd1f11a75dbdc7adb020c99230189fab9"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-02.png",
+      "source": "Social_Media/EngineLight/lean/LIGHT-02.png",
+      "bytes": 399591,
+      "sha256": "048e4ec8ecc4cbe9edf4439ea7c70e02f0bb8e4d1eea1117c74ded51d41c40b5"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-03.png",
+      "source": "Social_Media/EngineLight/lean/LIGHT-03.png",
+      "bytes": 590144,
+      "sha256": "5d799c067a39d5ca57e913e56e4d8b214f9fb7469673fae71b6fb68ad0345f8f"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-04.png",
+      "source": "Social_Media/EngineLight/lean/LIGHT-04.png",
+      "bytes": 316448,
+      "sha256": "b41f18ee50ac1d1fae1ec100d57f03ab0fe79178654c74bec6cd20b9727686ff"
+    },
+    {
+      "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-05.png",
+      "source": "Social_Media/EngineLight/lean/LIGHT-05.png",
+      "bytes": 727478,
+      "sha256": "d40b3dd4987499ed83fb40ace669eb396433e6be6a167837d0793dac24641dce"
     }
   ],
   "sources": [
@@ -3334,9 +3364,14 @@
       "batch": "engine-evolution-public-rev02",
       "source": "Social_Media/Instagram/Evolution_Artwork_Correction_Rev04_20261214/copy/POSTS123-125.json",
       "sha256": "cbb3940e3a3ee668fa757e4ae82953c66922131328500e4caecb0d37dc658aac"
+    },
+    {
+      "batch": "inside-125-rev01",
+      "source": "Social_Media/EngineLight/post.json",
+      "sha256": "4f3480933bfd658f3cb3fe4caa6be26ffd3ad094e2e569334f47a952afee74e9"
     }
   ],
-  "projectionSha256": "6c00fb6bfad471222b3f5b0917b0ab1970f0d8bd888b1725738a96ed69c68fee",
+  "projectionSha256": "ac8a1d35d8005a6a66e95f3359bdc39876045b777c1fc12114dce1d7405ebd8d",
   "retainedFiles": [
     {
       "imageURL": "/preview/social-cards/images/relaunch-rev03/P01-04.png",
@@ -3861,5 +3896,5 @@
       "sha256": "2082824c72b2460127515d5baa4514a9c5af0febae3d00d7ceb83930b34c3f7c"
     }
   ],
-  "updatedDate": "2026-12-14"
+  "updatedDate": "2027-01-02"
 }

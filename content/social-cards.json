@@ -5402,6 +5402,50 @@
           "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
         }
       ]
+    },
+    {
+      "id": "inside-125-rev01",
+      "title": "Inside the Wahoo 125",
+      "revision": "Rev01 · 2 Jan 2027",
+      "posts": [
+        {
+          "id": "ENGINE",
+          "title": "Inside the Wahoo 125",
+          "format": "Carousel · 5 cards · 1080 × 1440",
+          "cards": [
+            {
+              "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-01.png",
+              "alt": "The assembled R01B jetboard engine in blue studio light, with a curved black intake below the crankcase. Slide 1 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-02.png",
+              "alt": "The R01B parts separate around the crankshaft. The piston floats to the right and the starter sits lower left. Slide 2 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-03.png",
+              "alt": "The dark cooling shell lifts above the separate cylinder head clamps and copper-coloured rings. Slide 3 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-04.png",
+              "alt": "A silver piston, wrist pin, connecting rod, crankshaft and two bearings shown apart. Slide 4 of 5."
+            },
+            {
+              "imageURL": "/preview/social-cards/images/inside-125-rev01/LIGHT-05.png",
+              "alt": "The R02 installation study places the cylinder horizontally. The black cooling shell faces right. Slide 5 of 5."
+            }
+          ],
+          "caption": "What can you take off a jetboard engine without disturbing the cylinder head?\n\nLook for the black cap on the Wahoo 125. In our R01B design, that cap is the cooling shell. It lifts away while a separate set of clamps holds the head in place. That gives us a way to study access to the cooling system in the tight space under a board’s deck.\n\nSwipe to the last image for a different approach to space. In the R02 study for Hull 02, the cylinder lies on its side.\n\nThese are digital design studies. We still need to check fit, sealing and service access on hardware.\n\nWatch the parts come apart and return at https://www.wahooracing.com/preview/videos/#inside-125",
+          "hashtags": [
+            "#WahooRacing",
+            "#TwoStroke",
+            "#Jetboard",
+            "#EngineDesign",
+            "#Blender3D"
+          ],
+          "revision": "Rev01 · 2 Jan 2027",
+          "reviewStatus": "OWNER_AUTHORIZED_WEBSITE"
+        }
+      ]
     }
   ]
 }
